@@ -18,6 +18,11 @@ To be extended.
 | Output  | HtmlWriter        | Completed   | None         |                            |
 | Output  | LogFileOutputter  | Completed   | None         |                            |
 | Output  | ConsoleOutputter  | Completed   | None         |                            |
+|         |                   |             |              |                            |
+| Results | Result            | In Progress | Unneeded (a) |                            |
+| Results | LineResult        | In Progress | None         |                            |
+| Results | OutputResult      | In Progress | None         |                            |
+| Results | More to come?     | Inexistent  | None         |                            |
 
 (a) This is an interface which is tested through inherited objects
 
