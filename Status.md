@@ -13,12 +13,12 @@ To be extended.
 | Parsing | Parser            | Completed   | Unneeded (a) |                            |
 | Parsing | ConfigFileManager | Inexistent  | None         |                            |
 |         |                   |             |              |                            |
-| Output  | Outputter         | Completed   | Unneeded (a) | To be extended             |
-| Output  | HtmlOutputter     | Completed   | None         | To be extended             |
-| Output  | HtmlWriter        | Completed   | None         |                            |
-| Output  | LogFileOutputter  | Completed   | None         | To be extended             |
-| Output  | ConsoleOutputter  | Completed   | None         | To be extended             |
-| Output  | VoiceOutputter    | Inexistent  | None         | Use espeak                 |
+| Output  | Outputter         | Completed   | Unneeded (a) |                            |
+| Output  | HtmlOutputter     | In Progress | None         |                            |
+| Output  | HtmlWriter        | In Progress | None         |                            |
+| Output  | LogFileOutputter  | In Progress | None         |                            |
+| Output  | ConsoleOutputter  | In Progress | None         |                            |
+| Output  | VoiceOutputter    | In Progress | None         |                            |
 |         |                   |             |              |                            |
 | Results | Result            | In Progress | Unneeded (a) |                            |
 | Results | LineResult        | In Progress | None         |                            |
