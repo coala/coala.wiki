@@ -4,7 +4,7 @@ To be extended.
 | ------- | ----------------- | ----------- | ------------ | -------------------------- |
 |         |                   |             |              |                            |
 | Build   | setup(.py)        | In Progress | None         |                            |
-| Build   | UnitTests         | In Progress | Unneeded     | Problems with travis (1)   |
+| Build   | UnitTests         | Completed   | Unneeded     |                            |
 | Build   | i18n              | In Progress | None         | Works w/o installation     |
 |         |                   |             |              |                            |
 | Parsing | LineParser        | Completed   | Partial      |                            |
@@ -13,11 +13,12 @@ To be extended.
 | Parsing | Parser            | Completed   | Unneeded (a) |                            |
 | Parsing | ConfigFileManager | Inexistent  | None         |                            |
 |         |                   |             |              |                            |
-| Output  | Outputter         | Completed   | Unneeded (a) |                            |
-| Output  | HtmlOutputter     | Completed   | None         |                            |
+| Output  | Outputter         | Completed   | Unneeded (a) | To be extended             |
+| Output  | HtmlOutputter     | Completed   | None         | To be extended             |
 | Output  | HtmlWriter        | Completed   | None         |                            |
-| Output  | LogFileOutputter  | Completed   | None         |                            |
-| Output  | ConsoleOutputter  | Completed   | None         |                            |
+| Output  | LogFileOutputter  | Completed   | None         | To be extended             |
+| Output  | ConsoleOutputter  | Completed   | None         | To be extended             |
+| Output  | VoiceOutputter    | Inexistent  | None         | Use espeak                 |
 |         |                   |             |              |                            |
 | Results | Result            | In Progress | Unneeded (a) |                            |
 | Results | LineResult        | In Progress | None         |                            |
@@ -25,5 +26,3 @@ To be extended.
 | Results | More to come?     | Inexistent  | None         |                            |
 
 (a) This is an interface which is tested through inherited objects
-
-(1) Unit test framework is ready and works locally for me (sils)
