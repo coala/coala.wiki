@@ -24,5 +24,10 @@ To be extended.
 | Results | LineResult        | In Progress | None         |                            |
 | Results | OutputResult      | In Progress | None         |                            |
 | Results | More to come?     | Inexistent  | None         |                            |
+|         |                   |             |              |                            |
+|Modifying| Merger            | Completed   | Partial      |                            |
+|Modifying| Writer            | Planned     | None         | Dependent on Settings      |
+|         |                   |             |              |                            |
+|Logo     | Coala Mascot      | Completed   | Unneeded     |                            |
 
 (a) This is an interface which is tested through inherited objects
