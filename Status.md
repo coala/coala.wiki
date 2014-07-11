@@ -13,7 +13,7 @@ To be extended.
 |           |                   |             |              |                            |
 | Parsing   | LineParser        | Completed   | Partial      |                            |
 | Parsing   | ConfParser        | Completed   | None         |                            |
-| Parsing   | CLIParser         | Completed   | None         |                            |
+| Parsing   | CLIParser         | Completed   | None         | Needs design!              |
 | Parsing   | Parser            | Completed   | Unneeded (a) |                            |
 | Parsing   | ConfigFileManager | Inexistent  | None         |                            |
 |           |                   |             |              |                            |
