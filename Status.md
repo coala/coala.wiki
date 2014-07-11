@@ -7,6 +7,10 @@ To be extended.
 | Build     | UnitTests         | Completed   | Unneeded     |                            |
 | Build     | i18n              | In Progress | None         | Works w/o installation     |
 |           |                   |             |              |                            |
+| Filters   | FilterBase        | In Progress | None         | Output related things TODO |
+| Filters   | GlobalFilter      | Completed   | None         |                            |
+| Filters   | LocalFilter       | Completed   | None         |                            |
+|           |                   |             |              |                            |
 | Parsing   | LineParser        | Completed   | Partial      |                            |
 | Parsing   | ConfParser        | Completed   | None         |                            |
 | Parsing   | CLIParser         | Completed   | None         |                            |
@@ -28,7 +32,7 @@ To be extended.
 | Modifying | Merger            | Completed   | Partial      |                            |
 | Modifying | Writer            | Planned     | None         | Dependent on Settings      |
 |           |                   |             |              |                            |
-|Misc       | Coala Mascot      | Completed   | Unneeded     |                            |
-|Misc       | LogMessage        | Completed   | Done         |                            |
+| Misc      | Coala Mascot      | Completed   | Unneeded     |                            |
+| Misc      | LogMessage        | Completed   | Done         | Nice little class :)       |
 
 (a) This is an interface which is tested through inherited objects
