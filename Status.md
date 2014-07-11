@@ -32,6 +32,9 @@ To be extended.
 | Modifying | Merger            | Completed   | Partial      |                            |
 | Modifying | Writer            | Planned     | None         | Dependent on Settings      |
 |           |                   |             |              |                            |
+| Settings  | Setting           | In Progress | None         |                            |
+| Settings  | Settings          | In Progress | None         |                            |
+|           |                   |             |              |                            |
 | Misc      | Coala Mascot      | Completed   | Unneeded     |                            |
 | Misc      | LogMessage        | Completed   | Done         | Nice little class :)       |
 
