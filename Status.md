@@ -7,7 +7,7 @@ To be extended.
 | Build     | UnitTests         | Completed   | Unneeded     |                            |
 | Build     | i18n              | In Progress | None         | Works w/o installation     |
 |           |                   |             |              |                            |
-| Filters   | FilterBase        | In Progress | None         | Output related things TODO |
+| Filters   | FilterBase        | In Progress | None         | Output things TODO         |
 | Filters   | GlobalFilter      | Completed   | None         |                            |
 | Filters   | LocalFilter       | Completed   | None         |                            |
 |           |                   |             |              |                            |
