@@ -1,4 +1,4 @@
-To be extended.
+This page is not up to date. Sorry :/ ask us if you need anything. Mail adresses are in the README.
 
 | Package   | Class/Feature     | Status      | UnitTests    | Note                       |
 | --------- | ----------------- | ----------- | ------------ | -------------------------- |
