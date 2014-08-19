@@ -1,4 +1,3 @@
-# CLI parameters
 Coala should offer sane parameters for the command line to enable users to control the programs flow gradually on and around the paths layed out by configuration files.
 
 This is an overview over the cli parameters that should be offered by coala:  
