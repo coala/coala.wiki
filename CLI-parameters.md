@@ -21,6 +21,3 @@ This is an overview over the cli parameters that should be offered by coala:
 |"        |--save             |-s |save                 |  ?  | Save changes to config? (arg for new config)
 |Operation|--job-count        |-j |job_count            |  1  | Max. number of worker processes
 |"        |--apply-changes    |-C |apply_changes        |  1  | Automatically apply changes? (yes/no/ask)
-
-Changelog:
-[19.08.14] Fabian: proposed first example
