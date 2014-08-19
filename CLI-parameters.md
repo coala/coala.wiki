@@ -1,0 +1,27 @@
+# CLI parameters
+Coala should offer sane parameters for the command line to enable users to control the programs flow gradually on and around the paths layed out by configuration files.
+
+This is an overview over the cli parameters that should be offered by coala:  
+
+|  Topic  |     Parameter     |-p |    Setting name     |nargs| help  
+|---------|-------------------|:-:|---------------------|:---:|---
+|Files    |--files            |-f |allowed_files        |  +  | Target files
+|"        |--flat-dirs        |-D |flat_directories     |  +  | Target directories without sub directories
+|"        |--rec-dirs         |-d |recursive_directories|  +  | Target directories with sub directories
+|"        |--allowed          |-t |allowed_file_types   |  +  | Types of files to be checked
+|"        |--forbidden        |-F |forbidden_file_types |  +  | Types of files not to be checked
+|"        |--ignored          |-i |ignored_paths        |  +  | Files or directories to ignore
+|Analyzers|--analyzer-dirs    |-A |analyzer_directories |  +  | Directories to look in for Analyzers
+|"        |--analyzers        |-a |analyzers            |  +  | Analyzers to use
+|"        |--ignored-analyzers|-I |ignored_analyzers    |  +  | Analysers not to use
+|"        |--regex-analyzers  |-r |regex_analyzers      |  +  | Regular Expression matching Analysers to use
+|Output   |--log              |-l |log_type             |  1  | Type of logging (console/txt/html)
+|"        |--log-level        |-L |log_level            |  1  | Level of logging (err/warn/info/debug)
+|"        |--output           |-o |output               |  1  | Output directory of log
+|Config   |--config           |-c |config               |  +  | Config (default: .coalafile, ~/.coalafile)
+|"        |--save             |-s |save                 |  ?  | Save changes to config? (arg for new config)
+|Operation|--job-count        |-j |job_count            |  1  | Max. number of worker processes
+|"        |--apply-changes    |-C |apply_changes        |  1  | Automatically apply changes? (yes/no/ask)
+
+Changelog:
+[19.08.14] Fabian: proposed first example
