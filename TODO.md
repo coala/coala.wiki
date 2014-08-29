@@ -1,10 +1,10 @@
 We need to:
 * [ ] Parse CLI (CliParser, TODO)
-* [ ] Parse settings (ConfParser, done)
+* [x] Parse settings (ConfParser, done)
 For each section:
   * [ ] Collect Filters (FilterCollector, in review process)
   * [ ] Retrieve needed settings and ask for missing settings (SettingsFiller, TODO)
-  * [ ] Save Settings if wanted (ConfWriter, done)
+  * [x] Save Settings if wanted (ConfWriter, done)
   * [ ] Run all filters (ProcessManager, TODO)
   * [ ] Output results ordered (TODO)
 
