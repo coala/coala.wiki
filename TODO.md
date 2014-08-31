@@ -7,7 +7,8 @@ For each section:
  * [ ] Retrieve needed settings and ask for missing settings (SettingsFiller, TODO)
  * [x] Save Settings if wanted (ConfWriter, done)
  * [ ] Run all filters (ProcessManager, TODO)
- * [ ] Output results ordered (TODO)
+ * [ ] Filter out results that affect only lines with noinspection comments for that filter (ResultFilter, TODO)
+ * [ ] Output results ordered (TODO, Outputter)
 
 ```
 AnnotationResult
