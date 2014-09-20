@@ -7,7 +7,7 @@ For each section:
  * [ ] Retrieve needed settings and ask for missing settings (SettingsFiller, #85 )
  * [x] Save Settings if wanted (ConfWriter, done)
  * [ ] Run all filters (ProcessManager, TODO)
- * [ ] Filter out results that affect only lines with noinspection comments for that filter (ResultFilter, WIP)
+ * [ ] Filter out results that affect only lines with noinspection comments for that filter (ResultFilter, concept needed)
  * [ ] Output results ordered (Outputter, TODO)
 
 ```
