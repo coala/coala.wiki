@@ -1,5 +1,5 @@
 We need to:
-* [ ] Parse CLI (CliParser, WIP)
+* [ ] Parse CLI (CliParser, WIP?)
 * [x] Parse settings (ConfParser, done)
 
 For each section:
