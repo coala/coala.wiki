@@ -4,9 +4,10 @@ We need to:
 
 For each section:
  * [x] Collect Filters (FilterCollector, done)
- * [ ] Retrieve needed settings and ask for missing settings (SettingsFiller, #85 )
+ * [ ] Retrieve needed settings and ask for missing settings (SettingsFiller, #87 )
  * [x] Save Settings if wanted (ConfWriter, done)
- * [ ] Run all filters (ProcessManager, TODO)
+ * [ ] One of the processes (AnalyzerRunProcess, #87 )
+ * [ ] Run all analyzers (ProcessRunner, TODO)
  * [ ] Filter out results that affect only lines with noinspection comments for that filter (ResultFilter, concept needed)
  * [ ] Output results ordered (Outputter, TODO)
 
