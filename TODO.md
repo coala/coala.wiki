@@ -7,7 +7,7 @@ For each section:
  * [ ] Retrieve needed settings and ask for missing settings (SettingsFiller, #87 )
  * [x] Save Settings if wanted (ConfWriter, done)
  * [ ] One of the processes (AnalyzerRunProcess, #87 )
- * [ ] Run all analyzers (ProcessRunner, TODO)
+ * [ ] Run all analyzers (ProcessSpawner, #87 )
  * [ ] Filter out results that affect only lines with noinspection comments for that filter (ResultFilter, concept needed)
  * [ ] Output results ordered (Outputter, TODO)
 
