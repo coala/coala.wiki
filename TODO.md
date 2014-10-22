@@ -4,7 +4,7 @@ We need to:
 
 For each section:
  * [x] Collect Filters (FilterCollector, done)
- * [ ] Retrieve needed settings and ask for missing settings (SettingsFiller, #87 )
+ * [x] Retrieve needed settings and ask for missing settings (SettingsFiller, done)
  * [x] Save Settings if wanted (ConfWriter, done)
  * [ ] One of the processes (AnalyzerRunProcess, #87 )
  * [ ] Run all analyzers (ProcessSpawner, #87 )
@@ -13,7 +13,6 @@ For each section:
 
 ```
 AnnotationResult
-ProcessManager (Based on work present on new branch, manages a process pool)
 CliParser
   SettingsManager
 ```
