@@ -1,4 +1,4 @@
-This page is not up to date. Sorry :/ ask us if you need anything. Mail adresses are in the README.
+This page is not up to date. Sorry :/ Look at the TODO page instead or ask us if you need anything. Mail adresses are in the README.
 
 | Package   | Class/Feature     | Status      | UnitTests    | Note                       |
 | --------- | ----------------- | ----------- | ------------ | -------------------------- |
