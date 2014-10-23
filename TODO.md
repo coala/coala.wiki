@@ -8,7 +8,6 @@ For each section:
  * [x] Save Settings if wanted (ConfWriter, done)
  * [ ] One of the processes (AnalyzerRunProcess, #87 )
  * [ ] Run all analyzers (ProcessSpawner, #87 )
- * [ ] Filter out results that affect only lines with noinspection comments for that filter (ResultFilter, concept needed)
  * [ ] Output results ordered (Outputter, TODO)
 
 ```
