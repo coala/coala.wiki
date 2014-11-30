@@ -10,10 +10,10 @@ This is an overview over the cli parameters that should be offered by coala:
 |"        |--allowed          |-t |allowed_file_types   |  +  | Types of files to be checked
 |"        |--forbidden        |-F |forbidden_file_types |  +  | Types of files not to be checked
 |"        |--ignored          |-i |ignored_paths        |  +  | Files or directories to ignore
-|Analyzers|--analyzer-dirs    |-A |analyzer_directories |  +  | Directories to look in for Analyzers
-|"        |--analyzers        |-a |analyzers            |  +  | Analyzers to use
-|"        |--ignored-analyzers|-I |ignored_analyzers    |  +  | Analysers not to use
-|"        |--regex-analyzers  |-r |regex_analyzers      |  +  | Regular Expression matching Analysers to use
+|Bears    |--bear-dirs        |-B |bear_directories     |  +  | Directories to look in for bears
+|"        |--bears            |-b |bears                |  +  | Names of bears to use
+|"        |--ignored-bears    |-I |ignored_bears        |  +  | Names of bears not to use
+|"        |--regex-bears      |-r |regex_bears          |  +  | Regular expressions matching bears to use
 |Output   |--log              |-l |log_type             |  1  | Type of logging (console/txt/html)
 |"        |--log-level        |-L |log_level            |  1  | Level of logging (err/warn/info/debug)
 |"        |--output           |-o |output               |  1  | Output directory of log
@@ -25,3 +25,4 @@ This is an overview over the cli parameters that should be offered by coala:
 
 ###Changelog:
 [19.08.14] Fabian: proposed first example
+[30.11.14] Lasse: changed analyzers to bears
