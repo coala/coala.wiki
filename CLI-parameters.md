@@ -11,7 +11,8 @@ This is an overview over the cli parameters that should be offered by coala:
 |"        |--forbidden        |-F |forbidden_file_types |  +  | Types of files not to be checked
 |"        |--ignored          |-i |ignored_files        |  +  | Files to ignore
 |"        |--ignored          |-p |ignored_dirs         |  +  | Directories to ignore
-|Bears    |--bear-dirs        |-B |bear_directories     |  +  | Directories to look in for bears
+|Bears    |--bear-dirs        |-B |flat_bear_directories|  +  | Directories to look in for bears (flat)
+|"        |--rec-bear-dirs    |-R |rec_bear_directories |  +  | Directories to look in for bears (recursive)
 |"        |--bears            |-b |bears                |  +  | Names of bears to use
 |"        |--ignored-bears    |-I |ignored_bears        |  +  | Names of bears not to use
 |"        |--regex-bears      |-r |regex_bears          |  +  | Regular expressions matching bears to use
@@ -28,3 +29,4 @@ This is an overview over the cli parameters that should be offered by coala:
  * [19.08.14] Fabian: proposed first example
  * [30.11.14] Lasse: changed analyzers to bears
  * [04.12.14] Lasse: split ignored_paths into dirs and files
+ * [04.12.14] Lasse: split bear directories in recursive and flat ones
