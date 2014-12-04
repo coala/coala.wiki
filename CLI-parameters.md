@@ -9,7 +9,8 @@ This is an overview over the cli parameters that should be offered by coala:
 |"        |--rec-dirs         |-d |recursive_directories|  +  | Target directories with sub directories
 |"        |--allowed          |-t |allowed_file_types   |  +  | Types of files to be checked
 |"        |--forbidden        |-F |forbidden_file_types |  +  | Types of files not to be checked
-|"        |--ignored          |-i |ignored_paths        |  +  | Files or directories to ignore
+|"        |--ignored          |-i |ignored_files        |  +  | Files to ignore
+|"        |--ignored          |-i |ignored_dirs         |  +  | Directories to ignore
 |Bears    |--bear-dirs        |-B |bear_directories     |  +  | Directories to look in for bears
 |"        |--bears            |-b |bears                |  +  | Names of bears to use
 |"        |--ignored-bears    |-I |ignored_bears        |  +  | Names of bears not to use
@@ -24,5 +25,6 @@ This is an overview over the cli parameters that should be offered by coala:
 |Settings |{}                 |{} |{}                   |  *  | Set a setting as keyword argument: "Section.Setting=Value"
 
 ###Changelog:
-[19.08.14] Fabian: proposed first example
-[30.11.14] Lasse: changed analyzers to bears
+ * [19.08.14] Fabian: proposed first example
+ * [30.11.14] Lasse: changed analyzers to bears
+ * [04.12.14] Lasse: split ignored_paths into dirs and files
