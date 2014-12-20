@@ -5,7 +5,7 @@ This is an overview over the cli parameters that should be offered by coala:
 |  Topic  |     Parameter     |-p | Setting name |nargs| help  
 |---------|-------------------|:-:|--------------|:---:|---
 |Files    |--files            |-f |files         |  +  | Target files
-|"        |--files-regex      |-r |files_regex   |  +  | Directories to ignore
+|"        |--files-regex      |-r |files_regex   |  +  | Regex for additional target files
 |"        |--flat-dirs        |-d |flat_dirs     |  +  | Target directories without sub directories
 |"        |--rec-dirs         |-D |recursive_dirs|  +  | Target directories with sub directories
 |"        |--ignored-dirs     |-i |ignored_dirs  |  +  | Directories to ignore
