@@ -14,9 +14,9 @@ This is an overview over the cli parameters that should be offered by coala:
 |"        |--ignored-bear-dirs|-I |ignored_bear_dirs|  +  | Directories to ignore for bears
 |"        |--bears            |-b |bears         |  +  | Names of bears to use
 |"        |--bears-regex      |-R |bears_regex   |  +  | Regular expressions matching bears to use
-|Output   |--log              |-l |log_type      |  1  | Type of logging (console/txt/html)
-|"        |--log-level        |-L |log_level     |  1  | Level of logging (err/warn/info/debug)
-|"        |--output           |-o |output        |  1  | Output directory of log
+|Output   |--log              |-l |log_type      |  1  | Type of logging (console/any filename)
+|"        |--log-level        |-L |log_level     |  1  | Level of logging (debug/warning/error)
+|"        |--output           |-o |output        |  1  | Type of output (console/any filename)
 |Config   |--config           |-c |config        |  +  | Config (default: .coalafile, ~/.coalafile)
 |"        |--save             |-s |save          |  ?  | Save changes to config? (arg for new config)
 |Operation|--job-count        |-j |job_count     |  1  | Max. number of worker processes
