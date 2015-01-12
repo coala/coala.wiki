@@ -18,7 +18,8 @@ This is an overview over the cli parameters that should be offered by coala:
 |"        |--log-level        |-L |log_level     |  1  | Level of logging (debug/warning/error)
 |"        |--output           |-o |output        |  1  | Type of output (console/any filename)
 |Config   |--config           |-c |config        |  +  | Config (default: .coalafile, ~/.coalafile)
-|"        |--save             |-s |save          |  ?  | Save changes to config? (arg for new config)
+|"        |--save             |-s |save          |  ?  | Save changes to config (arg for new config), this setting will not be saved!
+|"        |<none>             |   |save_always   |  ?  | Save changes to config (arg for new config)
 |Operation|--job-count        |-j |job_count     |  1  | Max. number of worker processes
 |"        |--apply-changes    |-a |apply_changes |  1  | Automatically apply changes? (yes/no/ask)
 |Settings |--setting          |-S |{}            |  *  | Set settings as keyword argument: Section.Setting=Value"
