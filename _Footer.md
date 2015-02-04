@@ -1,2 +1,0 @@
-***
-These pages affect coala, currently developed on master which is a complete rewrite of codec from scratch. If you have any ideas or thoughts you want to contribute go forward - we appreciate any help.
