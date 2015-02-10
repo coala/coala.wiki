@@ -19,9 +19,9 @@ This includes:
 
 coala needs user documentation. This includes mainly:
 
- * Addition of man pages
- * Addition of more in-code documentation
- * Finding a way to get some in-code documentation translated
+ * Addition of man pages (https://github.com/coala-analyzer/coala/issues/68)
+ * Addition of more in-code documentation (https://github.com/coala-analyzer/coala/issues/182)
+ * Finding a way to get some in-code documentation translated (https://github.com/coala-analyzer/coala/issues/191)
 
 # GUI
 
@@ -35,5 +35,5 @@ Make coala usable via a GUI. coala internally supports 'pluggable' output object
 Make coala usable from an IDE. coala internally supports 'pluggable' output objects. This task would be to:
 
  * Make coala able to support asynchronous outputters (https://github.com/coala-analyzer/coala/issues/252)
- * Write an IDEOutput object that exposes coalas events and signals via dbus or so
+ * Write an IDEOutput object that exposes coalas events and signals via dbus or so (https://github.com/coala-analyzer/coala/issues/4)
  * Maybe integrate it with gnome-builder/LibIDE
