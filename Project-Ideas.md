@@ -27,13 +27,13 @@ coala needs user documentation. This includes mainly:
 
 Make coala usable via a GUI. coala internally supports 'pluggable' output objects. This task would be to:
 
- * Make coala able to support asynchronous outputters
- * Mockup and write a GUI output module using GTK
+ * Make coala able to support asynchronous outputters (https://github.com/coala-analyzer/coala/issues/252)
+ * Mockup and write a GUI output module (https://github.com/coala-analyzer/coala/issues/155)
 
 # IDEOutputter
 
 Make coala usable from an IDE. coala internally supports 'pluggable' output objects. This task would be to:
 
- * Make coala able to support asynchronous outputters
+ * Make coala able to support asynchronous outputters (https://github.com/coala-analyzer/coala/issues/252)
  * Write an IDEOutput object that exposes coalas events and signals via dbus or so
  * Maybe integrate it with gnome-builder/LibIDE
