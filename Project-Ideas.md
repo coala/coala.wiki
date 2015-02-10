@@ -29,3 +29,11 @@ Make coala usable via a GUI. coala internally supports 'pluggable' output object
 
  * Make coala able to support asynchronous outputters
  * Mockup and write a GUI output module using GTK
+
+# IDEOutputter
+
+Make coala usable from an IDE. coala internally supports 'pluggable' output objects. This task would be to:
+
+ * Make coala able to support asynchronous outputters
+ * Write an IDEOutput object that exposes coalas events and signals via dbus or so
+ * Maybe integrate it with gnome-builder/LibIDE
