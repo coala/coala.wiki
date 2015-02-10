@@ -15,6 +15,8 @@ This includes:
    * Checking identifiers with a regex
    * Checking if indentation is appropriate to scope
 
+See https://github.com/coala-analyzer/coala/issues/250
+
 # Documentation
 
 coala needs user documentation. This includes mainly:
