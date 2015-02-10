@@ -1,0 +1,24 @@
+# Language Independent Textual Parsing
+
+This project is about enabling coala to do some textual analysis almost independently from the programming language.
+
+This includes:
+
+ * Add ability to parse and access language settings (easy, parsing utilities are already capable of parsing settings from various sources)
+ * Add generic parsing methods for those simple things which are somewhat same in every language, for many a regexp with some language dependent values is enough:
+   * Comments
+   * Strings
+   * Identifiers (maybe differentiation: constants?)
+   * Scope level
+   * ...
+ * Write some useful bears with this. E.g.:
+   * Checking identifiers with a regex
+   * Checking if indentation is appropriate to scope
+
+# Documentation
+
+coala needs user documentation. This includes mainly:
+
+ * Addition of man pages
+ * Addition of more in-code documentation
+ * Finding a way to get some in-code documentation translated
