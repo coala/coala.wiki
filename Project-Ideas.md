@@ -28,4 +28,4 @@ coala needs user documentation. This includes mainly:
 Make coala usable via a GUI. coala internally supports 'pluggable' output objects. This task would be to:
 
  * Make coala able to support asynchronous outputters
- * Write a GUI output module using GTK
+ * Mockup and write a GUI output module using GTK
