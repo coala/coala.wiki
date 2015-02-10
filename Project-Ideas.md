@@ -22,3 +22,10 @@ coala needs user documentation. This includes mainly:
  * Addition of man pages
  * Addition of more in-code documentation
  * Finding a way to get some in-code documentation translated
+
+# GUI
+
+Make coala usable via a GUI. coala internally supports 'pluggable' output objects. This task would be to:
+
+ * Make coala able to support asynchronous outputters
+ * Write a GUI output module using GTK
