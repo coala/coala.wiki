@@ -32,6 +32,13 @@ Make coala usable via a GUI. coala internally supports 'pluggable' output object
  * Make coala able to support asynchronous outputters (https://github.com/coala-analyzer/coala/issues/252)
  * Mockup and write a GUI output module (https://github.com/coala-analyzer/coala/issues/155)
 
+# HTML Output
+
+This makes coala a suitable instrument for continous integration. Aim is to make coala generate HTML pages for results like https://scrutinizer-ci.com/g/coala-analyzer/coala/inspections/acb0f1d1-cfc2-40c0-babe-f12be39e439f/issues/?status=all. coala internally already supports 'pluggable' output objects. This task would be to:
+
+ * Make coala able to support asynchronous outputters (https://github.com/coala-analyzer/coala/issues/252)
+ * Mockup and write a HTML output module (https://github.com/coala-analyzer/coala/issues/277)
+
 # IDEOutputter
 
 Make coala usable from an IDE. coala internally supports 'pluggable' output objects. This task would be to:
