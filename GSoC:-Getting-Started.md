@@ -1,0 +1,41 @@
+This page describes the first steps to doing a contribution. It is mainly targeted for students seeking to apply for a SoC. If you want to get started, please get in touch with lasse.schuirmann@gmail.com. If you have any questions, please do the same.
+
+# Finding out what coala is
+
+Before you even think about doing a SoC on coala you should check if coala is an application you like and you find useful. In short coala is a free framework for language independent static code analysis.
+
+Please do the following steps:
+ * Clone the coala repository
+ * Read and execute our tutorial: https://github.com/coala-analyzer/coala/blob/master/TUTORIAL.md
+ * Read the resources at: https://github.com/coala-analyzer/coala/tree/master/doc/getting_involved
+ * Run our tests
+
+If you think we could improve anything on our tutorial or getting started resources, please file a bug for it!
+
+# Prerequisites
+
+ * Basic git knowledge is required. If you don't know about the basic usage of git, pease read a tutorial.
+ * Advenced git knowledge is useful. If you don't know about the git interactive rebase, read some docs about it. You will use it to edit your commits later.
+ * Python knowledge is highly recommended. Programming is done in python. If you don't know python yet, it's still time to get started because python is a very intuitive language.
+
+# Getting Started
+
+It's time to get started. You can look at the bugs tagged with the `easy` label:
+
+https://github.com/coala-analyzer/coala/issues?q=is%3Aopen+is%3Aissue+label%3Aeasy
+
+Fixing one of those is a good start to learn a bit about how the coala workflows are and what's required to get code into coala. If you decide to work on a bug, please self-assign to it.
+
+# Showing Off
+
+This section applies probably to every SoC application, not only for coala.
+
+An important part of your application will be the small contributions to the project - before the application. This will require you to work with the team, dive into our code and thus allow us to judge whether you are the most suitable candidate for the project.
+
+It is recommended to submit a fix to at least one bug that is not marked with the `easy` label or get started with some tasks related to your project.
+
+Everything you do is a contribution, not only the work that is landed on master! We are also interested in contributions to other free/open projects.
+
+# Defining the Project
+
+In the end it is up to you what you want to do during this summer. Our primary goal is that you have fun while getting a few things done. However please make sure the project is GNOME oriented (i.e. something specific to the GNOME platform) since coala is not (yet?) a GNOME application.
