@@ -52,3 +52,5 @@ In order to let coala execute this bear you need to let coala know where to
 find it. We can do that with the `-d` (`--bear-dirs`) argument:
 
 `coala -f src/*.c -d bears -b HelloWorldBear -L DEBUG`
+
+You should now see the debug message for our sample file.
