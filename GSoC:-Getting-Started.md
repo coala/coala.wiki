@@ -7,6 +7,7 @@ Before you even think about doing a SoC on coala you should check if coala is an
 Please do the following steps:
  * Clone the coala repository
  * Read and execute our tutorial: https://github.com/coala-analyzer/coala/blob/master/TUTORIAL.md
+ * Maybe use coala in your own project - being a user of what one develops usually helps designing the user interface the right way plus one finds bugs.
  * Read the resources at: https://github.com/coala-analyzer/coala/tree/master/doc/getting_involved
  * Run our tests
 
