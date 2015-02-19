@@ -51,4 +51,4 @@ This bear is stored at `./bears/HelloWorldBear`
 In order to let coala execute this bear you need to let coala know where to
 find it. We can do that with the `-d` (`--bear-dirs`) argument:
 
-`coala -f src/*.c -d bears -b HelloWorldBear`
+`coala -f src/*.c -d bears -b HelloWorldBear -L DEBUG`
