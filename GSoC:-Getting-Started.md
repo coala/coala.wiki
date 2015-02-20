@@ -10,6 +10,9 @@ Please do the following steps:
  * Maybe use coala in your own project - being a user of what one develops usually helps designing the user interface the right way plus one finds bugs.
  * Read the resources at: https://github.com/coala-analyzer/coala/tree/master/doc/getting_involved
  * Run our tests
+ * Optionally join our mailing lists
+ * Optionally join our gitter channel: https://gitter.im/coala-analyzer/coala
+ * Optionally watch the repository (prepare to get a few emails per day)
 
 If you think we could improve anything on our tutorial or getting started resources, please file a bug for it!
 
