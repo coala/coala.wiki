@@ -18,6 +18,7 @@ If you think we could improve anything on our tutorial or getting started resour
  * Basic git knowledge is required. If you don't know about the basic usage of git, pease read a tutorial.
  * Advenced git knowledge is useful. If you don't know about the git interactive rebase, read some docs about it. You will use it to edit your commits later.
  * Python knowledge is highly recommended. Programming is done in python. If you don't know python yet, it's still time to get started because python is a very intuitive language.
+ * Contact lasse.schuirmann@gmail.com and give him your github username so you can be added to a coala team to make you assignable to bugs.
 
 # Getting Started
 
