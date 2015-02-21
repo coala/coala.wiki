@@ -31,6 +31,21 @@ https://github.com/coala-analyzer/coala/issues?q=is%3Aopen+is%3Aissue+label%3Aea
 
 Fixing one of those is a good start to learn a bit about how the coala workflows are and what's required to get code into coala. If you decide to work on a bug, please self-assign to it.
 
+## A Little Git Advice
+
+Once you've forked coala, you need to keep it in sync with the coala main repository with `git remote add upstream https://github.com/coala-analyzer/coala`
+
+You can then update your master branch easily with:
+
+```
+git checkout master
+git pull upstream
+```
+
+It is recommended to develop fixes in an own branch so you now can rebase your changes with `git rebase master`.
+
+If you want to edit a batch of patches, try out `git rebase -i master` - its great!
+
 # Showing Off
 
 This section applies probably to every SoC application, not only for coala.
