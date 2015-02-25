@@ -1,6 +1,6 @@
 # Introduction
 
-This post tries to do a gentle introduction to git. While it is aimed to **newcomers** its also meant to give a rather **good overview and understanding** about what one can do with git and thus is extensive. It follows the premise: *If you know how a thing works, you can make it do what you want it to.* Please don't be afraid as I'm trying to use **light language** so you can **read fast** through it and understand anyway if I succeed.
+This post tries to do a gentle introduction to git. While it is aimed to **newcomers** its also meant to give a rather **good overview and understanding** about what one can do with git and thus is extensive. It follows the premise: *If you know how a thing works, you can make it do what you want it to.* Please don't be afraid as I'm trying to use **light language** and **many examples** so you can **read fast** through it and understand anyway if I succeed.
 
 At a later point, one may notice that the document is slightly targeted towards GNOME and thus focuses on a per patch reviewed workflow, efficient coding and highest quality commits. Another implication is that I won't explain merges since they are not needed in this kind of workflow. (We'll see later why we do it this way.) GNOME specific facts will be clearly highlighted as such. Some commands may be Linux specific, the git commands should be the same on every OS though.
 
