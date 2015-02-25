@@ -12,7 +12,7 @@ So go now, grasp a cup of coffee (or a hot chocolate), take your best keyboard a
 
 # What's Git for Anyway?
 
-Before we really get started it is important to know what git roughly does. Git is a program that allows you to manage files. To be more specific git allows you to share those files and to define changes on those files. In the end the data git produces is only a bunch of changes.
+Before we really get started it is important to know what git roughly does. Git is a program that allows you to **manage files**. To be more specific git allows you to **define changes on files**. In the end your repository is just a **bunch of changes**.
 
 # Create a Repository
 
