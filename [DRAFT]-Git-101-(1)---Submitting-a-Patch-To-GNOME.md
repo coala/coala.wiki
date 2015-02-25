@@ -8,7 +8,7 @@ Feel free to read it if you are a **GSoC** student but also if you are doing **d
 
 A short warning: If you ever really got the hang of git you will not be able to use something else without symptoms of frustration and disappointment - you'll end up writing every document versioned as an excuse to use git.
 
-So go now, gasp a cup of coffee (or a hot chocolate), take your best keyboard and open a terminal beneath this window!
+So go now, grasp a cup of coffee (or a hot chocolate), take your best keyboard and open a terminal beneath this window!
 
 # What's Git for Anyway?
 
