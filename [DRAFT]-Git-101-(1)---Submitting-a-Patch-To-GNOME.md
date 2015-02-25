@@ -15,9 +15,19 @@ So, lets get started - with nothing. Let's make an empty directory. You can do t
 ```
 $ mkdir git-tutorial
 $ cd git-tutorial
-$ ls -la
-total 8
-drwxr-xr-x  2 lasse lasse 4096 Feb 25 20:39 ./
-drwxr-xr-x 15 lasse lasse 4096 Feb 25 20:39 ../
+$ ls -a
+./  ../
+$
 ```
 
+So, lets do the first git command here:
+
+```
+$ git init
+Initialized empty Git repository in /home/lasse/prog/git-tutorial/.git/
+$ ls -a
+./  ../  .git/
+$
+```
+
+So now we've got the `.git` folder. Let's take a look at it, it will never look that sane again!
