@@ -117,7 +117,11 @@ $
 
 So obviously with `git add` we can **stage** files.
 
-Now we'll do something very special in git - creating the first commit!
+Now we'll do something very special in git - creating the first commit! (We'll pass the `-v` argument to get a bit more info from git on what we're doing.)
+
+```
+$ git commit -v
+```
 
 # TODO LATER
 
