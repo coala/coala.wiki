@@ -12,7 +12,7 @@ A short warning: If you ever really got the hang of git you will not be able to 
 
 A warning for windows users: you may need to use equivalent commands to some basic UNIX utilities or just install them with git. (Installer provides an option for that.)
 
-A warning for GUI users: Don't use your GUI. Be it the GitHub App or SourceTree or something else - they usually try to make things more abstract for us, thus they hinder us from understanding git and we can then not make git do what we want.
+A warning for GUI users: **Don't use your GUI**. Be it the GitHub App or SourceTree or something else - they usually try to make things more abstract for us, thus they hinder us from understanding git and we can then not make git do what we want. Being able to communicate **directly** with git is a great thing and really bumps **productivity**!
 
 So go now, grasp a cup of coffee (or any other drink), take your best keyboard and open a terminal beneath this window!
 
