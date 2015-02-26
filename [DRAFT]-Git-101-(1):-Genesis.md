@@ -4,7 +4,7 @@ This post tries to do a gentle introduction to git. While it is aimed to **newco
 
 > If you know how a thing works, you can make it do what you want it to.
 
-Please don't be afraid as I'm trying to use **light language** and **many examples** so you can **read fast** through it and understand anyway if I succeed.
+Please don't be afraid as I'm trying to use **light language** and **many examples** so you can **read fast** through it and understand anyway if I succeed. I'm also trying to highlight important things, at least for me this eases reading a bit.
 
 This tutorial is meant for everyone willing to learn git - it does not matter if you are a **developer** who never really got the hang of it or a **student** wanting to learn. Even if you are doing non coding tasks like **design** or **documentation** git can be a gift from heaven. This tutorial is for all of you - don't be scared by its length and believe me, **it pays off**! The only requirement is that you have git installed, know `cd`, `ls` and `mkdir` and something to commit - and who doesn't have any digital data!?
 
@@ -22,7 +22,7 @@ Before we really get started it is important to know what git roughly does: git 
 
 # Setting Up Git
 
-Before we can continue we'll have to set up a few tiny things for git. For this we will use the `git config --global` command which simply stores a key value pair into your user-global git configuration file.
+Before we can continue we'll have to set up a few tiny things for git. For this we will use the `git config --global` command which simply **stores** a **key value pair** into your **user-global git configuration file**.
 
 ## WHOAMI
 
