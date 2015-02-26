@@ -36,7 +36,7 @@ $ ls -a
 $
 ```
 
-So now we've got the `.git` folder. Since we just created a repository with `git init`, so we can deduce, that this hidden .git directory must in fact *be* the repository!
+So now we've got the `.git` folder. Since we just created a repository with `git init`, so we can deduce, that this **.git directory must in fact be the repository**!
 
 # Creating a God Commit
 
@@ -49,11 +49,11 @@ Hello World!
 $
 ```
 
-Since we know, that the .git directory is our repository, we also know that we did not add this file to our repository yet. So how do we do that?
+Since we know, that the .git directory is our repository, we also know that **we did not add this file to our repository** yet. So how do we do that?
 
-As I've hinted before, our git repository does not contain files but only changes - so how do we make a change out of our file?
+As I've hinted before, our git repository **does not contain files** but only **changes** - so how do we make a change out of our file?
 
-The answer lies in (1) `git add` and (2) `git commit` which allow us to (1) specify what files/file changes we want to add to the change and (2) that we want to pack those file changes into a so called commit. Git also offers a helper command so we can see what we already added to our commit: `git status`.
+The answer lies in (1) `git add` and (2) `git commit` which allow us to (1) specify what files/file changes we want to add to the change and (2) that we want to pack those file changes into a so called **commit**. Git also offers a helper command so we can see what we already added to our commit: `git status`.
 
 Let's try it out:
 
