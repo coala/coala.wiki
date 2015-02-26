@@ -85,7 +85,7 @@ Since we know, that the .git directory is our repository, we also know that **we
 
 As I've hinted before, our git repository **does not contain files** but only **changes** - so how do we make a change out of our file?
 
-The answer lies in (1) `git add` and (2) `git commit` which allow us to (1) specify what files/file changes we want to add to the change and (2) that we want to pack those file changes into a so called **commit**. Git also offers a helper command so we can see what we already added to our commit: `git status`.
+The answer lies in (1) `git add` and (2) `git commit` which allow us to (1) specify what files/file changes we want to add to the change and (2) that we want to pack those file changes into a so called **commit**. Git also offers a helper command so we can see what will be added to our commit: `git status`.
 
 Let's try it out:
 
@@ -117,7 +117,7 @@ $
 
 So obviously with `git add` we can **stage** files.
 
-Now we'll do something very special in git - creating the first commit! (We'll pass the `-v` argument to get a bit more info from git on what we're doing.)
+Now we'll do something very special in git - **creating the first commit**! (We'll pass the `-v` argument to get a bit more info from git on what we're doing.)
 
 ```
 $ git commit -v
@@ -134,7 +134,7 @@ You should now get your editor with contents similar to this:
 # Initial commit
 #
 # Changes to be committed:
-#>--new file:   README
+#   new file:   README
 #
 # ------------------------ >8 ------------------------
 # Do not touch the line above.
@@ -147,6 +147,8 @@ index 0000000..c57eff5
 @@ -0,0 +1 @@
 +Hello World!
 ```
+
+Since we're about to create a change
 
 # TODO LATER
 
