@@ -20,6 +20,32 @@ So go now, grasp a cup of coffee (or any other drink), take your best keyboard a
 
 Before we really get started it is important to know what git roughly does: git is a program that allows you to **manage files**. To be more specific git allows you to **define changes on files**. In the end your repository is just a **bunch of changes** that may be related to each other.
 
+# Setting Up Git
+
+Before we can continue we'll have to set up a few tiny things for git. For this we will use the `git config --global` command which simply stores a key value pair into your user-global git configuration file.
+
+## WHOAMI
+
+Let's tell git who we are! This is pretty straightforward:
+
+```
+$ git config --global user.name "John Doe"
+$ git config --global user.email johndoe@example.com
+```
+
+This makes git store values for "name" and "email" within the "user" section of the gitconfig.
+
+## Editor
+
+For some operations git will give you an editor so you can enter needed data. This editor is vim by default. Some people think vim is great (vim *is* great!), some do not. If you belong to the latter group or don't know what vim is and how to operate it, let's change the editor:
+
+```
+$ # Take an editor of your choice instead of nano
+$ git config --global core.editor nano 
+```
+
+Please make sure that the command you give to git always starts as an own process and ends only when you finished editing the file. (Some editors might detect running processes, pass the filename to them and exit immediately. Use `-s` argument for gedit, `--wait` argument for sublime.)
+
 # Create a Repository
 
 So, lets get started - with nothing. Let's make an empty directory. You can do that from your usual terminal:
@@ -89,7 +115,9 @@ Changes to be committed:
 $
 ```
 
-Now we'll do something very special in git - creating the first commit.
+So obviously with `git add` we can **stage** files.
+
+Now we'll do something very special in git - creating the first commit!
 
 # TODO LATER
 
