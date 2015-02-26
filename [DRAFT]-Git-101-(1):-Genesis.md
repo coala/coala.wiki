@@ -44,7 +44,7 @@ $ # Take an editor of your choice instead of nano
 $ git config --global core.editor nano 
 ```
 
-Please make sure that the command you give to git always starts as an own process and ends only when you finished editing the file. (Some editors might detect running processes, pass the filename to them and exit immediately. Use `-s` argument for gedit, `--wait` argument for sublime.)
+Please make sure that the command you give to git always starts as an own process and ends only when you finished editing the file. (Some editors might detect running processes, pass the filename to them and exit immediately. Use `-s` argument for gedit, `--wait` argument for sublime.) Please don't use notepad on windows, this program is a perfect example of a text editor which is too dumb to show text unless the text is written by itself.
 
 # Create a Repository
 
@@ -121,6 +121,31 @@ Now we'll do something very special in git - creating the first commit! (We'll p
 
 ```
 $ git commit -v
+```
+
+You should now get your editor with contents similar to this:
+
+```
+
+# Please enter the commit message for your changes. Lines starting
+# with '#' will be ignored, and an empty message aborts the commit.
+# On branch master
+#
+# Initial commit
+#
+# Changes to be committed:
+#>--new file:   README
+#
+# ------------------------ >8 ------------------------
+# Do not touch the line above.
+# Everything below will be removed.
+diff --git a/README b/README
+new file mode 100644
+index 0000000..c57eff5
+--- /dev/null
++++ b/README
+@@ -0,0 +1 @@
++Hello World!
 ```
 
 # TODO LATER
