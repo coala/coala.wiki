@@ -6,11 +6,11 @@ This post tries to do a gentle introduction to git. While it is aimed to **newco
 
 Please don't be afraid as I'm trying to use **light language** and **many examples** so you can **read fast** through it and understand anyway if I succeed.
 
-Feel free to read it if you are a **developer**, wanting to dive into git or a **GSoC** student - please consider also reading this if you are doing **design** or **documentation** and never really got the hang of git. This tutorial is for all of you - don't be scared by its length and believe me, **it pays off**! The only requirement is that you have git installed, know `cd`, `ls` and `mkdir` and something to commit - and who doesn't have digital data!?
+This tutorial is meant for everyone willing to learn git - it does not matter if you are a **developer** who never really got the hang of it or a **student** wanting to learn. Even if you are doing non coding tasks like **design** or **documentation** git can be a gift from heaven. This tutorial is for all of you - don't be scared by its length and believe me, **it pays off**! The only requirement is that you have git installed, know `cd`, `ls` and `mkdir` and something to commit - and who doesn't have any digital data!?
 
-A short warning: If you ever really got the hang of git you will not be able to use something else without symptoms of frustration and disappointment - you'll end up writing every document versioned as an excuse to use git.
+A short warning: If you ever really got the hang of git you will not be able to **use something else** without symptoms of **frustration and disappointment** - you'll end up writing every document versioned as an excuse to use git.
 
-A warning for windows users: you may need to use equivalent commands to some basic unix utilities or just install them with git. (Installer provides an option for that.)
+A warning for windows users: you may need to use equivalent commands to some basic UNIX utilities or just install them with git. (Installer provides an option for that.)
 
 A warning for GUI users: Don't use your GUI. Be it the GitHub App or SourceTree or something else - they usually try to make things more abstract for us, thus they hinder us from understanding git and we can then not make git do what we want.
 
