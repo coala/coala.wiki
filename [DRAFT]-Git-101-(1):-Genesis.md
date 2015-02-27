@@ -14,6 +14,8 @@ A warning for windows users: you may need to use equivalent commands to some bas
 
 A warning for GUI users: **Don't use your GUI**. Be it the GitHub App or SourceTree or something else - they usually try to make things more abstract for us, thus they hinder us from understanding git and we can then not make git do what we want. Being able to communicate **directly** with git is a great thing and really bumps **productivity**!
 
+I wrote this tutorial to the best of my knowledge and experience, if you spot an error, be sure to drop me a message!
+
 So go now, grasp a cup of coffee (or any other drink), take your best keyboard and open a terminal beneath this window!
 
 # What's Git for Anyway?
@@ -155,6 +157,33 @@ Since we passed the `-v` parameter, git also shows us below what will be include
 **Commit messages** are usually written in **present tense** and should follow certain guidelines. We'll come to this later.
 
 So, let's enter: `Add README` as our commit message, save and exit the editor.
+
+Now, let's take a look at what we've created:
+
+```
+$ git show
+commit ec6c903a0a18960cd73df18897e56738c4c6bb51
+Author: Lasse Schuirmann <lasse.schuirmann@gmail.com>
+Date:   Fri Feb 27 14:12:01 2015 +0100
+
+    Add README
+
+diff --git a/README b/README
+new file mode 100644
+index 0000000..980a0d5
+--- /dev/null
++++ b/README
+@@ -0,0 +1 @@
++Hello World!
+```
+
+So what do we see here:
+
+ * It seems that commits have an **ID**, in this case `ec6c903a0a18960cd73df18897e56738c4c6bb51`.
+ * Commits also have an **author** and a **creation date**.
+ * Of course they hold the **message** we wrote and **changes** to some files.
+
+What we see below the `diff ...` line is obviously the change. Let's take a look at it: since git can only describe changes, it takes `/dev/null` (which is a bit special, kind of an empty file), "renames" it to `README` and fills it with our contents.
 
 # TODO LATER
 
