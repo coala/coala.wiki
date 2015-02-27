@@ -158,7 +158,7 @@ Since we passed the `-v` parameter, git also shows us below what will be include
 
 So, let's enter: `Add README` as our commit message, save and exit the editor.
 
-Now, let's take a look at what we've created:
+Now, let's take a look at what we've created, `git show` is the command that shows us the most recent commit:
 
 ```
 $ git show
@@ -184,6 +184,8 @@ So what do we see here:
  * Of course they hold the **message** we wrote and **changes** to some files.
 
 What we see below the `diff ...` line is obviously the change. Let's take a look at it: since git can only describe changes, it takes `/dev/null` (which is a bit special, kind of an empty file), "renames" it to `README` and fills it with our contents.
+
+This is the reason why I called this initial commit a **god commit**: It exists purely on it's own, has no relations to any other commit (yet) and creates a file out of nothing.
 
 # TODO LATER
 
