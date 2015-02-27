@@ -279,7 +279,7 @@ index 980a0d5..c9b319e 100644
 +I'm happy to meet you.
 ```
 
-Let's commit it. However, since we're a bit lazy we **don't** want to **add** the README **manually** again; the commit command has an argument that allows you to **auto-stage all changes** to all files that are in our **repository**. (So if you added **another file** it **won't be staged**!)
+Let's commit it. However, since we're a bit lazy we **don't** want to **add** the README **manually** again; the commit command has an argument that allows you to **auto-stage all changes** to all files that are in our **repository**. (So if you added **another file** which is **not in the repository** yet it **won't be staged**!)
 
 ```
 git commit -a -v
