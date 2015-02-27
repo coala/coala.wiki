@@ -4,7 +4,7 @@ This post tries to do a gentle introduction to git. While it is aimed to **newco
 
 > If you know how a thing works, you can make it do what you want it to.
 
-Please don't be afraid as I'm trying to use **light language** and **many examples** so you can **read fast** through it and understand anyway if I succeed. I'm also trying to **highlight important things** at least for long texts to ease reading a bit more. I'm also trying to put a few easy tasks in for you.
+Please don't be afraid as I'm trying to use **light language** and **many examples** so you can **read fast** through it and understand anyway if I succeed. I'm also trying to **highlight important things** at least for long texts to ease reading a bit more.
 
 This tutorial is meant for everyone willing to learn git - it does not matter if you are a **developer** who never really got the hang of it or a **student** wanting to learn. Even if you are doing non coding tasks like **design** or **documentation** git can be a gift from heaven. This tutorial is **for everyone** - don't be scared by its length and believe me, **it pays off**! The only **requirement** is that you have **git installed**, know `cd`, `ls` and `mkdir` and **have something to commit** - and who doesn't have any digital data!?
 
@@ -24,7 +24,7 @@ Before we really get started it is important to know what git roughly does: git 
 
 # Setting Up Git
 
-Before we can continue we'll have to set up a few tiny things for git. For this we will use the `git config --global` command which simply **stores** a **key value pair** into your **user-global git configuration file**.
+Before we can continue we'll have to set up a few tiny things for git. For this we will use the `git config --global` command which simply **stores** a **key value pair** into your **user-global git configuration file** (usually stored at `~/.gitconfig`).
 
 ## WHOAMI
 
@@ -39,14 +39,14 @@ This makes git store values for "name" and "email" within the "user" section of 
 
 ## Editor
 
-For some operations git will give you an editor so you can enter needed data. This editor is vim by default. Some people think vim is great (vim *is* great!), some do not. If you belong to the latter group or don't know what vim is and how to operate it, let's change the editor:
+For some operations git will give you an **editor** so you can enter needed data. This editor is **vim by default**. Some people think vim is great (vim *is* great!), some do not. If you belong to the latter group or don't know what vim is and how to operate it, let's **change the editor**:
 
 ```
 $ # Take an editor of your choice instead of nano
 $ git config --global core.editor nano 
 ```
 
-Please make sure that the command you give to git always starts as an own process and ends only when you finished editing the file. (Some editors might detect running processes, pass the filename to them and exit immediately. Use `-s` argument for gedit, `--wait` argument for sublime.) Please don't use notepad on windows, this program is a perfect example of a text editor which is too dumb to show text unless the text is written by itself.
+Please make sure that the **command** you give to git always **starts as an own process** and ends only when you finished editing the file. (Some editors might detect running processes, pass the filename to them and exit immediately. Use `-s` argument for gedit, `--wait` argument for sublime.) Please **don't use notepad** on windows, this program is a perfect example of a text editor which is too dumb to show text unless the text is written by itself.
 
 # Create a Repository
 
@@ -279,13 +279,13 @@ index 980a0d5..c9b319e 100644
 +I'm happy to meet you.
 ```
 
-Let's commit it. However, since we're a bit lazy we don't want to add the README manually again, the commit command has an argument that allows you to auto-stage all changes to all files that are in our repository. (So if you added another file it won't be staged!)
+Let's commit it. However, since we're a bit lazy we **don't** want to **add** the README **manually** again, the commit command has an argument that allows you to **auto-stage all changes** to all files that are in our **repository**. (So if you added **another file** it **won't be staged**!)
 
 ```
 git commit -a -v
 ```
 
-Well, you know the game. Can you come up with a good message on your own?
+Well, you know the game. Can you come up with a **good message** on your own?
 
 ```
 $ git show
@@ -304,9 +304,7 @@ index 980a0d5..c9b319e 100644
 +I'm happy to meet you.
 ```
 
-So this commit obviously represents the change from a file named README which contents are stored in object `980a0d5` to a file also named README which contents are stored in object `c9b319e`.
-
-This way, if a commit doesn't change a file it doesn't have to write a new object.
+So this **commit** obviously represents the **change** from a file named README which **contents** are **stored in object** `980a0d5` to a file also named README which** contents** are **stored in object** `c9b319e`.
 
 # Conclusion
 
