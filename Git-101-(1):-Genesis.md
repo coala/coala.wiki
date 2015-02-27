@@ -1,3 +1,5 @@
+TODO: staging
+
 # Introduction
 
 This post tries to do a gentle introduction to git. While it is aimed to **newcomers** its also meant to give a rather **good overview and understanding** about what one can do with git and thus is extensive. It follows the premise:
