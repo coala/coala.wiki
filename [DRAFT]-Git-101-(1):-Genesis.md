@@ -320,3 +320,5 @@ We did some basic git commands:
  * `git commit`, writing staged changes to a commit
 
 We also learned how git organizes commit, how it stores files and that there's much referencing happening when doing something.
+
+I hope this helped you **understanding** a bit **what git does** and **what it is**. The next tutorial will hopefully cover all the basics. (Some were already hinted here.)
