@@ -236,7 +236,7 @@ That isn't so complicated at all, is it?
 
 ### Task 1 - Objects
 
-`git show` accepts a commit has as an argument. So you could e.g. do `git show ec6c903a0a18960cd73df18897e56738c4c6bb51`.
+`git show` accepts a commit has as an argument. So you could e.g. do `git show ec6c903a0a18960cd73df18897e56738c4c6bb51` instead of `git show` if this hash is the current commit.
 
 Investigate what the other two objects are, which are stored in the objects directory. (Ignore the info and pack subdirectory.)
 
