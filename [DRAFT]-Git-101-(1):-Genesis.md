@@ -304,7 +304,7 @@ index 980a0d5..c9b319e 100644
 +I'm happy to meet you.
 ```
 
-So this **commit** obviously represents the **change** from a file named README which **contents** are **stored in object** `980a0d5` to a file also named README which** contents** are **stored in object** `c9b319e`.
+So this **commit** obviously represents the **change** from a file named README which **contents** are **stored in object** `980a0d5` to a file also named README which **contents** are **stored in object** `c9b319e`.
 
 # Conclusion
 
