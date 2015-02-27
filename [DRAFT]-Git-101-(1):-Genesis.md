@@ -4,7 +4,7 @@ This post tries to do a gentle introduction to git. While it is aimed to **newco
 
 > If you know how a thing works, you can make it do what you want it to.
 
-Please don't be afraid as I'm trying to use **light language** and **many examples** so you can **read fast** through it and understand anyway if I succeed. I'm also trying to **highlight important things** at least for long texts to ease reading a bit more.
+Please don't be afraid as I'm trying to use **light language** and **many examples** so you can **read fast** through it and understand anyway if I succeed. I'm also trying to **highlight important things** at least for long texts to ease reading a bit more. I'm also trying to put a few easy tasks in for you.
 
 This tutorial is meant for everyone willing to learn git - it does not matter if you are a **developer** who never really got the hang of it or a **student** wanting to learn. Even if you are doing non coding tasks like **design** or **documentation** git can be a gift from heaven. This tutorial is **for everyone** - don't be scared by its length and believe me, **it pays off**! The only **requirement** is that you have **git installed**, know `cd`, `ls` and `mkdir` and **have something to commit** - and who doesn't have any digital data!?
 
@@ -57,7 +57,6 @@ $ mkdir git-tutorial
 $ cd git-tutorial
 $ ls -a
 ./  ../
-$
 ```
 
 So, lets do the first git command here:
@@ -67,7 +66,6 @@ $ git init
 Initialized empty Git repository in /home/lasse/prog/git-tutorial/.git/
 $ ls -a
 ./  ../  .git/
-$
 ```
 
 So now we've got the `.git` folder. Since we just created a repository with `git init`, so we can deduce, that this **.git directory must in fact be the repository**!
@@ -80,7 +78,6 @@ So, let's create some content we can manage with git:
 $ echo 'Hello World!' >> README
 $ cat README 
 Hello World!
-$
 ```
 
 Since we know, that the .git directory is our repository, we also know that **we did not add this file to our repository** yet. So how do we do that?
@@ -114,7 +111,6 @@ Changes to be committed:
 
 	new file:   README
 
-$
 ```
 
 So obviously with `git add` we can **stage** files.
@@ -137,7 +133,8 @@ You should now get your editor with contents similar to this:
 #
 # Changes to be committed:
 #   new file:   README
-#
+#ref: refs/heads/master
+
 # ------------------------ >8 ------------------------
 # Do not touch the line above.
 # Everything below will be removed.
@@ -233,7 +230,7 @@ $ ls .git/objects/ec
 6c903a0a18960cd73df18897e56738c4c6bb51
 ```
 
-So, when we create a commit, the contents (including metadata) are hashed and git stores it finely into the objects directory.
+So, when we create a commit, the contents (including metadata) are **hashed** and git stores it finely into the objects directory.
 
 That isn't so complicated at all, is it?
 
@@ -241,4 +238,87 @@ That isn't so complicated at all, is it?
 
 `git show` accepts a commit has as an argument. So you could e.g. do `git show ec6c903a0a18960cd73df18897e56738c4c6bb51`.
 
-Investigate what the other two objects are that are stored in the objects directory. (Ignore the info and pack subdirectory.)
+Investigate what the other two objects are, which are stored in the objects directory. (Ignore the info and pack subdirectory.)
+
+Do `git show` again and take a look at the line beginning with "index". I'm sure you can make sense out of it!
+
+## The HEAD File
+
+The HEAD file is here so git knows what the current commit is, i.e. with which objects it has to compare the files in the file system to e.g. generate a diff. Let's look into it:
+
+```
+$ cat .git/HEAD
+ref: refs/heads/master
+```
+
+So it actually only references to something else.
+
+So let's take a look into refs/heads/master - what ever this is:
+
+```
+$ cat .git/refs/heads/master
+ec6c903a0a18960cd73df18897e56738c4c6bb51
+```
+
+So this `HEAD` file refers to this `master` file which refers to our current commit. We'll see how that makes sense later.
+
+# Creating a Child Commit
+
+Now, let's go on and create another commit. Go and add the line "I'm happy to meet you." to our README.
+
+Let's see what we've done:
+
+```
+$ git diff
+diff --git a/README b/README
+index 980a0d5..c9b319e 100644
+--- a/README
++++ b/README
+@@ -1 +1,2 @@
+ Hello World!
++I'm happy to meet you.
+```
+
+Let's commit it. However, since we're a bit lazy we don't want to add the README manually again, the commit command has an argument that allows you to auto-stage all changes to all files that are in our repository. (So if you added another file it won't be staged!)
+
+```
+git commit -a -v
+```
+
+Well, you know the game. Can you come up with a good message on your own?
+
+```
+$ git show
+commit 7b4977cdfb3f304feffa6fc22de1007dd2bebf26
+Author: Lasse Schuirmann <lasse.schuirmann@gmail.com>
+Date:   Fri Feb 27 16:39:11 2015 +0100
+
+    README: Add friendly welcome message
+
+diff --git a/README b/README
+index 980a0d5..c9b319e 100644
+--- a/README
++++ b/README
+@@ -1 +1,2 @@
+ Hello World!
++I'm happy to meet you.
+```
+
+So this commit obviously represents the change from a file named README which contents are stored in object `980a0d5` to a file also named README which contents are stored in object `c9b319e`.
+
+This way, if a commit doesn't change a file it doesn't have to write a new object.
+
+# Conclusion
+
+So what did we learn?
+
+We did some basic git commands:
+
+ * `git config`, accessing git configuration
+ * `git init`, creating a repository
+ * `git status`, getting current status of files, staging and so on
+ * `git add`, staging files for the commit
+ * `git diff`, showing the difference between the current commit and what we have on our file system
+ * `git commit`, writing staged changes to a commit
+
+We also learned how git organizes commit, how it stores files and that there's much referencing happening when doing something.
