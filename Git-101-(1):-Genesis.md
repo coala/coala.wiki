@@ -1,5 +1,3 @@
-TODO: staging
-
 # Introduction
 
 This post tries to do a gentle introduction to git. While it is aimed to **newcomers** its also meant to give a rather **good overview and understanding** about what one can do with git and thus is extensive. It follows the premise:
@@ -115,7 +113,9 @@ Changes to be committed:
 
 ```
 
-So obviously with `git add` we can **stage** files.
+So obviously with `git add` we can **stage** files. What does that mean?
+
+As we know, when we're working in our directory **any actions on files won't affect our repository**. So in order to **add a file** to the repository, we'll have to **put it into a commit**. In order to do that, we need to **specify, what files/changes should go into our commit**, i.e. stage them. When we did `git add README`, we **staged** the file README, thus every change we did until now to it will be **included in our next commit**. (One can also partially stage files so if you edit README now the change won't be committed.)
 
 Now we'll do something very special in git - **creating the first commit**! (We'll pass the `-v` argument to get a bit more info from git on what we're doing.)
 
