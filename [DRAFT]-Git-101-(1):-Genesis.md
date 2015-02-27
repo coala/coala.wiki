@@ -183,34 +183,62 @@ So what do we see here:
  * Commits also have an **author** and a **creation date**.
  * Of course they hold the **message** we wrote and **changes** to some files.
 
-What we see below the `diff ...` line is obviously the change. Let's take a look at it: since git can only describe changes, it takes `/dev/null` (which is a bit special, kind of an empty file), "renames" it to `README` and fills it with our contents.
+What we see below the `diff ...` line is obviously the change. Let's take a look at it: since **git can only describe changes**, it takes `/dev/null` (which is a bit special, kind of an empty file), **renames** it to `README` and **fills** it with our contents.
 
-This is the reason why I called this initial commit a **god commit**: It exists purely on it's own, has no relations to any other commit (yet) and creates a file out of nothing.
+So, this commit is pretty godish: It exists purely on it's own, has no relations to any other commit (yet, it's based on an empty repository, right?) and **creates a file out of nothing** (/dev/null is somehow all *and* nothing, kind of a unix black hole).
 
-# TODO LATER
+# Inspecting What Happened
 
-Let's take a look at it, it will never look that sane again!
+So, let's look in our repository!
 
 ```
-$ cd .git
-$ ls -la
-total 40
-drwxr-xr-x 7 lasse lasse 4096 Feb 25 20:49 ./
-drwxr-xr-x 3 lasse lasse 4096 Feb 25 20:45 ../
-drwxr-xr-x 2 lasse lasse 4096 Feb 25 20:45 branches/
--rw-r--r-- 1 lasse lasse   92 Feb 25 20:45 config
--rw-r--r-- 1 lasse lasse   73 Feb 25 20:45 description
--rw-r--r-- 1 lasse lasse   23 Feb 25 20:45 HEAD
-drwxr-xr-x 2 lasse lasse 4096 Feb 25 20:45 hooks/
-drwxr-xr-x 2 lasse lasse 4096 Feb 25 20:45 info/
-drwxr-xr-x 4 lasse lasse 4096 Feb 25 20:45 objects/
-drwxr-xr-x 4 lasse lasse 4096 Feb 25 20:45 refs/
+$ ls -la .git
+total 52
+drwxrwxr-x. 8 lasse lasse 4096 Feb 27 16:05 ./
+drwxrwxr-x. 3 lasse lasse 4096 Feb 27 14:11 ../
+drwxrwxr-x. 2 lasse lasse 4096 Feb 27 14:11 branches/
+-rw-rw-r--. 1 lasse lasse  486 Feb 27 14:12 COMMIT_EDITMSG
+-rwxrw-r--. 1 lasse lasse   92 Feb 27 14:11 config*
+-rw-rw-r--. 1 lasse lasse   73 Feb 27 14:11 description
+-rw-rw-r--. 1 lasse lasse   23 Feb 27 14:11 HEAD
+drwxrwxr-x. 2 lasse lasse 4096 Feb 27 14:11 hooks/
+-rw-rw-r--. 1 lasse lasse  104 Feb 27 14:11 index
+drwxrwxr-x. 2 lasse lasse 4096 Feb 27 14:11 info/
+drwxrwxr-x. 3 lasse lasse 4096 Feb 27 14:12 logs/
+drwxrwxr-x. 7 lasse lasse 4096 Feb 27 14:12 objects/
+drwxrwxr-x. 4 lasse lasse 4096 Feb 27 14:11 refs/
 $
 ```
 
-That doesn't look so frightening, does it?
+Now let's look into it further to get to know what it is a bit more. I will try to cover only important parts here, if you're interested even deeper, you can try DuckDuckGo or take a look at this: http://git-scm.com/docs/gitrepository-layout
 
-Cool!
+## The config file
 
-Now let's look into it further to get to know what it is a bit more. I will try to cover only the important parts here, if you're interested even deeper, you can try DuckDuckGo or take a look at this: http://git-scm.com/docs/gitrepository-layout
+The **config file** is a similar file to the one where our **settings** in the beginning got stored. (User and editor configuration, remember?) You can use it to store settings **per repository**.
 
+## The objects directory
+
+The objects directory is an important one: It contains our commits.
+
+One could do a full tutorial on those things but that's not covered here. If you want that, check out: http://git-scm.com/book/en/v2/Git-Internals-Git-Objects
+
+We just saw the **ID** of the commit we made: ec6c903a0a18960cd73df18897e56738c4c6bb51
+
+Now let's see if we find it in the objects directory:
+
+```
+$ ls .git/objects 
+98/  b4/  ec/  info/  pack/
+$ ls .git/objects/ec
+6c903a0a18960cd73df18897e56738c4c6bb51
+```
+
+So, when we create a commit, the contents (including metadata) are hashed and git stores it finely into the objects directory.
+
+That isn't so complicated at all, is it?
+
+### Task 1 - Objects
+
+`git show` accepts a commit has as an argument. So you could e.g. do `git show ec6c903a0a18960cd73df18897e56738c4c6bb51`.
+
+Investigate what the other two objects are that are stored in the objects directory. (Ignore the info and pack subdirectory.)
