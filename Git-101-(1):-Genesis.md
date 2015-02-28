@@ -24,17 +24,37 @@ This tutorial, **Genesis (i.e. "Creation" or "Beginning")**, will cover some ver
  * **Creating** your git **repository** (play god once!)
  * **Creating** your first git **commits**.
  * **Learning** what the **repository** is and **where commits get stored**.
- * **Browsing** through **history**.
+ * **Browsing** through **history**. (TODO)
+ * **Ignoring files**. (TODO)
 
 ### Exodus
 
-**Exodus (i.e. "going out")** will probably cover:
+**Exodus (i.e. "going out")** will cover:
 
+ * **Store** temporary changes **without committing**.
  * **Navigating** commits in git.
  * **Sharing** commits to a **remote place**.
- * ?
+   * **Locally** (huh, that's sharing?)
+   * Via **email**
+   * To a **server**
+   * To a **client**
+ * Working **with others** (i.e. **non-linear**).
+   * **Join** things.
+   * **Linearize** things.
+ * **Writing good** commits.
+ * **Editing** commits. (Actually not editing but it feels like that.)
 
-###
+### Apocalypse
+
+**Apocalypse (i.e. "uncovering")** will try to uncover some more advanced features of git:
+
+ * **Finding more information** about code.
+ * **Finding causes of bugs** in git.
+ * **Reverting** commits.
+ * **Reviewing** commits.
+ * **Editing several** commits efficiently.
+ * **Getting back** lost things.
+ * Let git **do things automatically**.
 
 ## Some Warnings
 
@@ -339,6 +359,12 @@ index 980a0d5..c9b319e 100644
 ```
 
 So this **commit** obviously represents the **change** from a file named README which **contents** are **stored in object** `980a0d5` to a file also named README which **contents** are **stored in object** `c9b319e`.
+
+# TODO
+
+git log
+.gitignore
+configuring aliases
 
 # Conclusion
 
