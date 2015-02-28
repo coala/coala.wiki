@@ -321,6 +321,6 @@ We did some basic git commands:
  * `git diff`: showing the difference between the current commit and what we have on our file system
  * `git commit`: writing staged changes to a commit
 
-We also learned how git organizes commits, how it stores files and that there's much referencing happening when doing something.
+We also learned how git organizes commits, how it stores files.
 
 I hope this helped you **understanding** a bit **what git does** and **what it is**. The next tutorial will hopefully cover all the basics. (Some were already hinted here.)
