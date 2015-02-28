@@ -46,7 +46,7 @@ This tutorial, **Genesis (i.e. "Creation" or "Beginning")**, will cover some ver
 
 ### Apocalypse
 
-**Apocalypse (i.e. "uncovering")** will try to uncover some more advanced features of git:
+**Apocalypse (i.e. "uncovering")** will try to uncover some more advanced features of git, finally freeing your mind from your non-versioned filesystem:
 
  * **Finding more information** about code.
  * **Finding causes of bugs** in git.
