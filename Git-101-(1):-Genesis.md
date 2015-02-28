@@ -1,12 +1,42 @@
 # Introduction
 
+## What is This?
+
 This post tries to provide a gentle introduction to git. While it is aimed at **newcomers** it is also meant to give a rather **good overview and understanding** about what one can do with git and thus is extensive. It follows the premise:
 
 > If you know how a thing works, you can make it do what you want it to.
 
 Please don't be afraid as I'm trying to use **light language** and **many examples** so you can **read fast** through it and understand anyway if I succeed. I'm also trying to **highlight important things** at least for long texts to ease reading a bit more. However, at some points this tutorial may require you to **think for yourselves** a bit - it's not a feature, not a bug.
 
+## For Whom is This?
+
 This tutorial is meant for everyone willing to learn git - it does not matter if you are a **developer** who never really got the hang of it or a **student** wanting to learn. Even if you are doing non coding tasks like **design** or **documentation** git can be a gift from heaven. This tutorial is **for everyone** - don't be scared by its length and believe me, **it pays off**! The only **requirement** is that you have **git installed**, know `cd`, `ls` and `mkdir` and **have something to commit** - and who doesn't have any digital data!?
+
+## What's in There?
+
+This tutorial is the **first out of three** tutorials which are meant to **free your mind** from a **traditional view on filesystems**.
+
+### Genesis
+
+This tutorial, **Genesis (i.e. "Creation" or "Beginning")**, will cover some very basic things:
+
+ * **Configuring** git so you can use it how you want.
+ * **Creating** your git **repository** (play god once!)
+ * **Creating** your first git **commits**.
+ * **Learning** what the **repository** is and **where commits get stored**.
+ * **Browsing** through **history**.
+
+### Exodus
+
+**Exodus (i.e. "going out")** will probably cover:
+
+ * **Navigating** commits in git.
+ * **Sharing** commits to a **remote place**.
+ * ?
+
+###
+
+## Some Warnings
 
 A short warning: If you ever really got the hang of git you will not be able to **use something else** without symptoms of **frustration and disappointment** - you'll end up writing every document versioned as an excuse to use git.
 
@@ -15,6 +45,8 @@ A warning for windows users: you may need to use equivalent commands to some bas
 A warning for GUI users: **Don't use your GUI**. Be it the GitHub App or SourceTree or something else - they usually try to make things more abstract for us, thus they hinder us from understanding git and we can then not make git do what we want. Being able to communicate **directly** with git is a great thing and really bumps **productivity**!
 
 I wrote this tutorial to the best of my knowledge and experience, if you spot an error, be sure to drop me a message!
+
+## Preparation...
 
 So go now, grasp a cup of coffee (or any other drink), take your best keyboard and open a terminal beneath this window!
 
