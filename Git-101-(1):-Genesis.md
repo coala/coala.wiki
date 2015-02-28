@@ -1,10 +1,10 @@
 # Introduction
 
-This post tries to do a gentle introduction to git. While it is aimed to **newcomers** its also meant to give a rather **good overview and understanding** about what one can do with git and thus is extensive. It follows the premise:
+This post tries to provide a gentle introduction to git. While it is aimed at **newcomers** it is also meant to give a rather **good overview and understanding** about what one can do with git and thus is extensive. It follows the premise:
 
 > If you know how a thing works, you can make it do what you want it to.
 
-Please don't be afraid as I'm trying to use **light language** and **many examples** so you can **read fast** through it and understand anyway if I succeed. I'm also trying to **highlight important things** at least for long texts to ease reading a bit more. However at some points this tutorial may require you to **think for yourselves** a bit - it's not a feature, not a bug.
+Please don't be afraid as I'm trying to use **light language** and **many examples** so you can **read fast** through it and understand anyway if I succeed. I'm also trying to **highlight important things** at least for long texts to ease reading a bit more. However, at some points this tutorial may require you to **think for yourselves** a bit - it's not a feature, not a bug.
 
 This tutorial is meant for everyone willing to learn git - it does not matter if you are a **developer** who never really got the hang of it or a **student** wanting to learn. Even if you are doing non coding tasks like **design** or **documentation** git can be a gift from heaven. This tutorial is **for everyone** - don't be scared by its length and believe me, **it pays off**! The only **requirement** is that you have **git installed**, know `cd`, `ls` and `mkdir` and **have something to commit** - and who doesn't have any digital data!?
 
@@ -115,7 +115,7 @@ Changes to be committed:
 
 So obviously with `git add` we can **stage** files. What does that mean?
 
-As we know, when we're working in our directory **any actions on files won't affect our repository**. So in order to **add a file** to the repository, we'll have to **put it into a commit**. In order to do that, we need to **specify, what files/changes should go into our commit**, i.e. stage them. When we did `git add README`, we **staged** the file README, thus every change we did until now to it will be **included in our next commit**. (One can also partially stage files so if you edit README now the change won't be committed.)
+As we know, when we're working in our directory **any actions on files won't affect our repository**. So in order to **add a file** to the repository, we'll have to **put it into a commit**. In order to do that, we need to **specify, what files/changes should go into our commit**, i.e. stage them. When we did `git add README`, we **staged** the file README, thus every change we did until now to it will be **included in our next commit**. (You can also partially stage files so if you edit README now the change won't be committed.)
 
 Now we'll do something very special in git - **creating the first commit**! (We'll pass the `-v` argument to get a bit more info from git on what we're doing.)
 
@@ -182,7 +182,7 @@ So what do we see here:
  * Commits also have an **author** and a **creation date**.
  * Of course they hold the **message** we wrote and **changes** to some files.
 
-What we see below the `diff ...` line is obviously the change. Let's take a look at it: since **git can only describe changes**, it takes `/dev/null` (which is a bit special, kind of an empty file), **renames** it to `README` and **fills** it with our contents.
+What we see below the `diff ...` line is obviously the change. Let's take a look at it: since **git can only describe changes**, it takes `/dev/null` (which is a bit special, kind of an empty file, not important here), **renames** it to `README` and **fills** it with our contents.
 
 So, this commit is pretty godish: It exists purely on it's own, has no relations to any other commit (yet, it's based on an empty repository, right?) and **creates a file out of nothing** (/dev/null is somehow all *and* nothing, kind of a unix black hole).
 
@@ -221,7 +221,7 @@ The objects directory is an important one: It contains our commits.
 
 One could do a full tutorial on those things but that's not covered here. If you want that, check out: http://git-scm.com/book/en/v2/Git-Internals-Git-Objects
 
-We just saw the **ID** of the commit we made: ec6c903a0a18960cd73df18897e56738c4c6bb51
+We just saw the **ID** of the commit we made: `ec6c903a0a18960cd73df18897e56738c4c6bb51`
 
 Now let's see if we find it in the objects directory:
 
@@ -238,7 +238,7 @@ That isn't so complicated at all, is it?
 
 ### Task: Objects
 
-`git show` accepts a commit has as an argument. So you could e.g. do `git show ec6c903a0a18960cd73df18897e56738c4c6bb51` instead of `git show` if this hash is the current commit.
+`git show` accepts a commit ID as an argument. So you could e.g. do `git show ec6c903a0a18960cd73df18897e56738c4c6bb51` instead of `git show` if this hash is the current commit.
 
 Investigate what the other two objects are, which are stored in the objects directory. (Ignore the info and pack subdirectory.)
 
@@ -314,12 +314,12 @@ So what did we learn?
 
 We did some basic git commands:
 
- * `git config`, accessing git configuration
- * `git init`, creating a repository
- * `git status`, getting current status of files, staging and so on
- * `git add`, staging files for the commit
- * `git diff`, showing the difference between the current commit and what we have on our file system
- * `git commit`, writing staged changes to a commit
+ * `git config`: accessing git configuration
+ * `git init`: creating a repository
+ * `git status`: getting current status of files, staging and so on
+ * `git add`: staging files for the commit
+ * `git diff`: showing the difference between the current commit and what we have on our file system
+ * `git commit`: writing staged changes to a commit
 
 We also learned how git organizes commit, how it stores files and that there's much referencing happening when doing something.
 
