@@ -18,8 +18,8 @@ If you think we could improve anything on our tutorial or getting started resour
 
 # Prerequisites
 
- * Basic git knowledge is required. If you don't know about the basic usage of git, pease read a tutorial.
- * Advenced git knowledge is useful. Some mandatory information about this is given below.
+ * Basic git knowledge is required. If you don't know about the basic usage of git, please read a tutorial.
+ * Advanced git knowledge is useful. Some mandatory information about this is given below.
  * Python knowledge is highly recommended. Programming is done in python. If you don't know python yet, it's still time to get started because python is a very intuitive language.
  * Contact lasse.schuirmann@gmail.com and give him your github username so you can be added to a coala team to make you assignable to bugs.
 
