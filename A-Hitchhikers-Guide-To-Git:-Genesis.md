@@ -52,7 +52,7 @@ This tutorial, **Genesis (i.e. "Creation" or "Beginning")**, will cover some ver
  * **Finding causes of bugs** in git.
  * **Reverting** commits.
  * **Reviewing** commits.
- * **Editing several** commits efficiently.
+ * **Travelling though time** and **changing history** (you want me to believe you've never wanted to do that?)
  * **Getting back** lost things.
  * Let git **do things automatically**.
 
@@ -64,7 +64,7 @@ A warning for windows users: you may need to use equivalent commands to some bas
 
 A warning for GUI users: **Don't use your GUI**. Be it the GitHub App or SourceTree or something else - they usually try to make things more abstract for us, thus they hinder us from understanding git and we can then not make git do what we want. Being able to communicate **directly** with git is a great thing and really bumps **productivity**!
 
-I wrote this tutorial to the best of my knowledge and experience, if you spot an error, be sure to drop me a message!
+I wrote this tutorial to the best of my knowledge and experience, if you spot an error or find something important is missing, be sure to drop me a message!
 
 ## Preparation...
 
