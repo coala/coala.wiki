@@ -381,11 +381,29 @@ Date:   Fri Feb 27 14:12:01 2015 +0100
 
 That looks fairly easy. However I cannot withstand to point out that despite commits look so fine, linearly arranged here, they are actually **nothing more than commit objects, floating around** in the **.git/objects/ directory**. So `git log` just **looks where HEAD points to** and recursively asks each commit **what it's parent is** (if it has one).
 
+Since every good hitchhiker does know how to travel through time and change events, we'll learn to do that in the next chapter ;)
+
 # Configuring Git Even Better
 
 ## Better staging
 
-.gitignore
+It is worth to mention that `git add` also **accepts directories** as an argument. I.e. `git add .` **recursively adds all files** from the **current directory**.
+
+In order to generally ignore certain patterns of files (e.g. it's bad practice to commit any generated stuff), one can write a `.gitignore` file. This file can look as follows:
+
+```
+README~  # Ignore gedit temporary files
+*.o  # Ignore compiled object files
+```
+
+The exact pattern is described here: http://git-scm.com/docs/gitignore
+
+Files matching this pattern will:
+
+ * Not be added with `git add` unless forced with `-f`
+ * Not be shown in `git status` as unstaged
+
+It is usually a good idea to commit the `.gitignore` to the repository so all developers don't need to care about those files.
 
 ## Aliases
 
