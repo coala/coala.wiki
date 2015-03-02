@@ -6,7 +6,7 @@ This post tries to provide a **gentle introduction** to git. While it is aimed a
 
 > If you know how a thing works, you can make it do what you want it to.
 
-Please don't be afraid as I'm trying to use **light language** and **many examples** so you can **read fast** through it and understand anyway if I succeed. I'm also trying to **highlight important things** at least for long texts to ease reading a bit more. However, at some points this tutorial *may* require you to **think for yourselves** a bit - it's not a feature, not a bug.
+Please don't be afraid as I'm trying to use **light language** and **many examples** so you can **read fast** through it and understand anyway (if I succeed). I'm also trying to **highlight important things** at least for long texts to ease reading a bit more. However, at some points this tutorial *may* require you to **think for yourselves** a bit - it's not a feature, not a bug.
 
 ## For Whom is This?
 
@@ -68,7 +68,7 @@ I wrote this tutorial to the best of my knowledge and experience, if you spot an
 
 ## Preparation...
 
-So go now, grasp a cup of coffee (or any other drink), take your best keyboard and open a terminal beneath this window!
+So go now, grab a cup of coffee (or any other drink), a towel, take your best keyboard and open a terminal beneath this window!
 
 # What's Git for Anyway?
 
@@ -379,7 +379,7 @@ Date:   Fri Feb 27 14:12:01 2015 +0100
     Add README
 ```
 
-That looks fairly easy. However I cannot withstand to point out that despite commits look so fine, linearly arranged here, they are actually **nothing more than commit objects, floating around** in the **.git/objects/ directory**. So `git log` just **looks where HEAD points to** and recursively asks each commit **what it's parent is** (if it has one).
+That looks fairly easy. However I cannot withstand to point out that despite commits look so fine, linearly **arranged** here, they are actually **nothing more than commit objects, floating around** in the **.git/objects/ directory**. So `git log` just **looks where HEAD points to** and recursively asks each commit **what it's parent is** (if it has one).
 
 Since every good hitchhiker does know how to travel through time and change events, we'll learn to do that in the next chapter ;)
 
@@ -389,21 +389,21 @@ Since every good hitchhiker does know how to travel through time and change even
 
 It is worth to mention that `git add` also **accepts directories** as an argument. I.e. `git add .` **recursively adds all files** from the **current directory**.
 
-In order to generally ignore certain patterns of files (e.g. it's bad practice to commit any generated stuff), one can write a `.gitignore` file. This file can look as follows:
+In order to generally **ignore certain patterns** of files (e.g. it's **bad practice** to **commit any generated stuff**), one can write a `.gitignore` file. This file can look as follows:
 
 ```
 README~  # Ignore gedit temporary files
 *.o  # Ignore compiled object files
 ```
 
-The exact pattern is described here: http://git-scm.com/docs/gitignore
+The **exact pattern** is defined here: http://git-scm.com/docs/gitignore
 
 Files matching this pattern will:
 
  * Not be added with `git add` unless forced with `-f`
  * Not be shown in `git status` as unstaged
 
-It is usually a good idea to commit the `.gitignore` to the repository so all developers don't need to care about those files.
+It is usually a good idea to **commit** the `.gitignore` **to the repository** so all developers don't need to care about those files.
 
 ## Aliases
 
@@ -421,7 +421,8 @@ We did some basic git commands:
  * `git add`: staging files for the commit
  * `git diff`: showing the difference between the current commit and what we have on our file system
  * `git commit`: writing staged changes to a commit
+ * `git log`: browsing history
 
-We also learned how git organizes commits, how it stores files.
+We also learned how git organizes commits, how it stores files and how we can make git ignore files explicitly.
 
 I hope this helped you **understanding** a bit **what git does** and **what it is**. The next tutorial will hopefully cover all the basics. (Some were already hinted here.)
