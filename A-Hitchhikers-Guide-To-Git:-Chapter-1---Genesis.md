@@ -24,7 +24,7 @@ This tutorial, **Genesis (i.e. "Creation" or "Beginning")**, will cover some ver
  * **Creating** your git **repository** (play god once!)
  * **Creating** your first git **commits**.
  * **Learning** what the **repository** is and **where commits get stored**.
- * **Browsing** through **history**. (TODO)
+ * **Browsing** through **history**.
  * **Ignoring files**. (TODO)
 
 ### Exodus
@@ -360,10 +360,35 @@ index 980a0d5..c9b319e 100644
 
 So this **commit** obviously represents the **change** from a file named README which **contents** are **stored in object** `980a0d5` to a file also named README which **contents** are **stored in object** `c9b319e`.
 
-# TODO
+# A Glance At Our History
 
-git log
+Let's see a timeline of what we've done:
+
+```
+$ git log
+commit 7b4977cdfb3f304feffa6fc22de1007dd2bebf26
+Author: Lasse Schuirmann <lasse.schuirmann@gmail.com>
+Date:   Fri Feb 27 16:39:11 2015 +0100
+
+    README: Add friendly welcome message
+
+commit ec6c903a0a18960cd73df18897e56738c4c6bb51
+Author: Lasse Schuirmann <lasse.schuirmann@gmail.com>
+Date:   Fri Feb 27 14:12:01 2015 +0100
+
+    Add README
+```
+
+That looks fairly easy. However I cannot withstand to point out that despite commits look so fine, linearly arranged here, they are actually **nothing more than commit objects, floating around** in the **.git/objects/ directory**. So `git log` just **looks where HEAD points to** and recursively asks each commit **what it's parent is** (if it has one).
+
+# Configuring Git Even Better
+
+## Better staging
+
 .gitignore
+
+## Aliases
+
 configuring aliases
 
 # Conclusion
