@@ -60,7 +60,7 @@ This tutorial, **Genesis (i.e. "Creation" or "Beginning")**, will cover some ver
 
 A short warning: If you ever really got the hang of git you will not be able to **use something else** without symptoms of **frustration and disappointment** - you'll end up writing every document versioned as an excuse to use git.
 
-A warning for windows users: you may need to use equivalent commands to some basic UNIX utilities or just install them with git. (Installer provides an option for that.)
+A warning for windows users: you may need to use equivalent commands to some basic UNIX utilities or just install them with git. (Installer provides an option for that.) In general it's a bit like travelling with Vogons - avoid when possible.
 
 A warning for GUI users: **Don't use your GUI**. Be it the GitHub App or SourceTree or something else - they usually try to make things more abstract for us, thus they hinder us from understanding git and we can then not make git do what we want. Being able to communicate **directly** with git is a great thing and really bumps **productivity**!
 
