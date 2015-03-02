@@ -20,12 +20,12 @@ This tutorial is the **first out of three** tutorials which are meant to **free 
 
 This tutorial, **Genesis (i.e. "Creation" or "Beginning")**, will cover some very basic things:
 
- * **Configuring** git so you can use it how you want.
+ * **Configuring** git so you can use it how you want. (Basic, aliases)
  * **Creating** your git **repository** (play god once!)
  * **Creating** your first git **commits**.
  * **Learning** what the **repository** is and **where commits get stored**.
  * **Browsing** through **history**.
- * **Ignoring files**. (TODO)
+ * **Ignoring files**.
 
 ### Exodus
 
@@ -407,7 +407,34 @@ It is usually a good idea to **commit** the `.gitignore` **to the repository** s
 
 ## Aliases
 
-configuring aliases
+So, we've learned quite some stuff. However git command's aren't as **intuitive** as they could be sometimes. They could be **shorter** too. So let's define us some **aliases** of the commands we know. The ones given here are **only suggestions**, you should **choose the aliases in a way that suits best for you**!
+
+### Aliasing Git Itself
+
+If you're using git much, you might want to add `alias g=git` to your `.bashrc` or `.zshrc` or whatever. (On windows you're a bit screwed. But what did you expect? Really?)
+
+### Aliasing Git Commands
+
+Let's let git give us our editor since we don't want to edit just one value:
+
+```
+git config --global --edit
+```
+
+You can add aliases through the `[alias]` section, here are the aliases I suggest:
+
+```
+[alias]
+a = add
+c = commit -v
+ca = commit -v -a
+d = diff
+dif = diff # Thats a typo :)
+i = init
+l = log
+st = status
+stat = status
+```
 
 # Conclusion
 
