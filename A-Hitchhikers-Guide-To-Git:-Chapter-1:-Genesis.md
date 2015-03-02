@@ -83,8 +83,8 @@ Before we can continue we'll have to set up a few tiny things for git. For this 
 Let's tell git who we are! This is pretty straightforward:
 
 ```
-$ git config --global user.name "John Doe"
-$ git config --global user.email johndoe@example.com
+$ git config --global user.name "Ford Prefect"
+$ git config --global user.email ford@prefect.bg
 ```
 
 This makes git store values for "name" and "email" within the "user" section of the gitconfig.
@@ -128,7 +128,7 @@ So, let's create some content we can manage with git:
 
 ```
 $ echo 'Hello World!' >> README
-$ cat README 
+$ cat README
 Hello World!
 ```
 
@@ -318,7 +318,7 @@ So this `HEAD` file refers to this `master` file which refers to our current com
 
 # Creating a Child Commit
 
-Now, let's go on and create another commit. Go and add the line "I'm happy to meet you." to our README.
+Now, let's go on and create another commit. Let's add something to our README. You can do that by yourself, I'm sure!
 
 Let's see what we've done:
 
@@ -330,7 +330,7 @@ index 980a0d5..c9b319e 100644
 +++ b/README
 @@ -1 +1,2 @@
  Hello World!
-+I'm happy to meet you.
++Don't panic!
 ```
 
 Let's commit it. However, since we're a bit lazy we **don't** want to **add** the README **manually** again; the commit command has an argument that allows you to **auto-stage all changes** to all files that are in our **repository**. (So if you added **another file** which is **not in the repository** yet it **won't be staged**!)
@@ -347,7 +347,7 @@ commit 7b4977cdfb3f304feffa6fc22de1007dd2bebf26
 Author: Lasse Schuirmann <lasse.schuirmann@gmail.com>
 Date:   Fri Feb 27 16:39:11 2015 +0100
 
-    README: Add friendly welcome message
+    README: Add usage instructions
 
 diff --git a/README b/README
 index 980a0d5..c9b319e 100644
@@ -355,7 +355,7 @@ index 980a0d5..c9b319e 100644
 +++ b/README
 @@ -1 +1,2 @@
  Hello World!
-+I'm happy to meet you.
++Don't panic!
 ```
 
 So this **commit** obviously represents the **change** from a file named README which **contents** are **stored in object** `980a0d5` to a file also named README which **contents** are **stored in object** `c9b319e`.
@@ -370,7 +370,7 @@ commit 7b4977cdfb3f304feffa6fc22de1007dd2bebf26
 Author: Lasse Schuirmann <lasse.schuirmann@gmail.com>
 Date:   Fri Feb 27 16:39:11 2015 +0100
 
-    README: Add friendly welcome message
+    README: Add usage instructions
 
 commit ec6c903a0a18960cd73df18897e56738c4c6bb51
 Author: Lasse Schuirmann <lasse.schuirmann@gmail.com>
