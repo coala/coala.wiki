@@ -6,7 +6,7 @@ This post tries to provide a **gentle introduction** to git. While it is aimed a
 
 > If you know how a thing works, you can make it do what you want it to.
 
-Please don't be afraid as I'm trying to use **light language** and **many examples** so you can **read fast** through it and understand anyway (if I succeed). I'm also trying to **highlight important things** at least for long texts to ease reading a bit more. However, at some points this tutorial *may* require you to **think for yourselves** a bit - it's not a feature, not a bug.
+Please don't be afraid as I'm trying to use **light language** and **many examples** so you can **read fast** through it and understand anyway (if I succeed). I'm also trying to **highlight important things** at least for long texts to ease reading a bit more. However, at some points this tutorial *may* require you to **think for yourselves** a bit - it's a feature, not a bug.
 
 ## For Whom is This?
 
