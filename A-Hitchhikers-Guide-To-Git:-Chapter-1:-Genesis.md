@@ -209,7 +209,7 @@ Since we passed the `-v` parameter, git also shows us below what will be include
 
 So, let's enter: `Add README` as our commit message, save and exit the editor.
 
-Now, let's take a look at what we've created, `git show` is the command that shows us the most recent commit:
+Now, let's take a look at what we've created, `git show` is the command that shows us the **most recent commit**:
 
 ```
 $ git show
