@@ -56,6 +56,12 @@ It is recommended to submit a fix to at least one bug that is not marked with th
 
 Everything you do is a contribution, not only the work that is landed on master! We are also interested in contributions to other free/open projects.
 
+## Related Work
+
+In order to see even better that you're capable of doing the project, you might want to do some related work.
+
+E.g. if you're working on a GUI, you can work on Mockups or write a very simple prototype application in Gtk to demonstrate your capabilities. If your project is related to another application it's probably best if you fix a few bugs over there too.
+
 # Defining the Project
 
 In the end it is up to you what you want to do during this summer. Our primary goal is that you have fun while getting a few things done. However please make sure the project is GNOME oriented (i.e. something specific to the GNOME platform) since coala is not (yet?) a GNOME application.
