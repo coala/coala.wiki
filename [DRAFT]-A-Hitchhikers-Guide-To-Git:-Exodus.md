@@ -6,11 +6,11 @@ This post is the second of a series of three blog posts that tries to provide a 
 
 > If you know how a thing works, you can make it do what you want it to.
 
-I'm assuming you either read the first part (TODO LINK), Genesis, or skipped it because you know all thats done in there.
+I'm assuming you either **read the first part** (TODO LINK), Genesis, or skipped it because you know all thats done in there.
 
 ## Overview
 
-Here again the overview, we're doing the second part today.
+Here, again, the overview, we're doing the **second part* today.
 
 ### Genesis
 
@@ -58,7 +58,7 @@ I wrote this tutorial to the best of my knowledge and experience, if you spot an
 
 ## Preparation...
 
-Don't forget the towel, whatever you do, recall?
+Don't forget the towel, whatever you do - recall?
 
 # TODO
 
