@@ -1,4 +1,66 @@
-Exodus
+# Introduction
+
+## What is This?
+
+This post is the second of a series of three blog posts that tries to provide a **gentle introduction** to git. It follows the premise:
+
+> If you know how a thing works, you can make it do what you want it to.
+
+I'm assuming you either read the first part (TODO LINK), Genesis, or skipped it because you know all thats done in there.
+
+## Overview
+
+Here again the overview, we're doing the second part today.
+
+### Genesis
+
+**Genesis (i.e. "Creation" or "Beginning")**, covered some very basic things:
+
+ * **Configuring** git so you can use it how you want. (Basic, aliases)
+ * **Creating** your git **repository** (play god once!)
+ * **Creating** your first git **commits**.
+ * **Learning** what the **repository** is and **where commits get stored**.
+ * **Browsing** through **history**.
+ * **Ignoring files**.
+
+### Exodus
+
+This tutorial, **Exodus (i.e. "going out")** covers:
+
+ * **Storing** temporary changes **without committing**.
+ * **Navigating** commits in git.
+ * **Sharing** commits to a **remote place**.
+   * **Locally** (huh, that's sharing?)
+   * Via **email**
+   * To a **server**
+   * To a **client**
+ * Working **with others** (i.e. **non-linear**).
+   * **Join** things.
+   * **Linearize** things.
+ * **Writing good** commits.
+ * **Editing** commits. (Actually not editing but it feels like that.)
+
+### Apocalypse
+
+**Apocalypse (i.e. "uncovering")** will try to uncover some more advanced features of git, finally freeing your mind from your non-versioned filesystem:
+
+ * **Finding more information** about code.
+ * **Finding causes of bugs** in git.
+ * **Reverting** commits.
+ * **Reviewing** commits.
+ * **Travelling though time** and **changing history** (you want me to believe you've never wanted to do that?)
+ * **Getting back** lost things.
+ * Let git **do things automatically**.
+
+## Disclaimer
+
+I wrote this tutorial to the best of my knowledge and experience, if you spot an error or find something important is missing, be sure to drop me a message!
+
+## Preparation...
+
+Don't forget the towel, whatever you do, recall?
+
+# TODO
 
 Exodus (i.e. "going out") will cover:
 
