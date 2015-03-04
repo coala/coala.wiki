@@ -58,7 +58,13 @@ I wrote this tutorial to the best of my knowledge and experience, if you spot an
 
 ## Preparation...
 
-Don't forget the towel, whatever you do - recall?
+Don't forget your towel, whatever you do! If you still don't have one, go, get one! Now!
+
+# Branching
+
+You've waited long for this in the first tutorial, desperately - and I failed you. I'm sorry, wanted to cover the groundwork first. So let's get to this:
+
+
 
 # TODO
 
