@@ -10,7 +10,7 @@ I'm assuming you either **read the first part** (TODO LINK), Genesis, or skipped
 
 ## Overview
 
-Here, again, the overview, we're doing the **second part* today.
+Here, again, the overview, we're doing the **second part** today.
 
 ### Genesis
 
