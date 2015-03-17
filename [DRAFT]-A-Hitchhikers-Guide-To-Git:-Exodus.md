@@ -86,6 +86,7 @@ Exodus (i.e. "going out") will cover:
         To a client
     Working with others (i.e. non-linear).
         Join things.
+        http://www.quora.com/How-does-Git-merge-work
         Linearize things.
     Writing good commits.
     Editing commits. (Actually not editing but it feels like that.)
