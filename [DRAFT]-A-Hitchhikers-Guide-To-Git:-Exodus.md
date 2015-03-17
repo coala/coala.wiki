@@ -85,7 +85,7 @@ Exodus (i.e. "going out") will cover:
         To a server
         To a client
     Working with others (i.e. non-linear).
-        Join things.
+        Join things. git cat-file -p
         http://www.quora.com/How-does-Git-merge-work
         Linearize things.
     Writing good commits.
