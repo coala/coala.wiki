@@ -1,1 +1,1 @@
-TODO: rebase interactive, hooks
+TODO: rebase interactive, hooks, git bisect run
