@@ -62,6 +62,8 @@ Don't forget your towel, whatever you do! If you still don't have one, go, get o
 
 # Branching
 
+## What Is a Branch?
+
 You've waited long for this in the first tutorial, desperately - and I failed you. I'm sorry, wanted to cover the groundwork first. So let's get to this:
 
 Do you recall that weird `HEAD` file in the `.git` directory I promised to explain a bit more last time? That `HEAD` file was a **pointer to the current commit** which contained the **files** we **compare our filesystem** with. Furthermore we saw that this `HEAD` file actually **didn't reference the commit directly**. It referenced some **master** file:
@@ -71,7 +73,26 @@ $ cat .git/HEAD
 ref: refs/heads/master
 ```
 
-This file, `refs/heads/master`, contained just the **ID of the current commit**. And this file also **is** a **branch**.
+This file, `refs/heads/master`, contained just the **ID of the current commit**. This file **is** the **master branch**.
+
+So to **summarize**: a **branch** is nothing more than a pointer (i.e. alias) to some commit.
+
+## How Can We Use Branches?
+
+Let's try out the `git branch` command:
+
+```
+$ git branch
+* master
+```
+
+The branch command shows us what branches are available. Obviously there is this master branch there - which corresponds finely to the `refs/heads/master` file.
+
+## TODO CHECKOUT
+
+## Committing on a Branch
+
+When **making a commit on a branch** the current branch gets **updated automatically**, i.e. it **points to the new commit**.
 
 # TODO
 
