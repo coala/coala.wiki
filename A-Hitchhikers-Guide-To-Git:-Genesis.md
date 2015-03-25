@@ -205,7 +205,7 @@ Since we're about to create a change, git asks us for a **description**. (Note: 
 
 Since we passed the `-v` parameter, git also shows us below what will be included in our change. We'll look at this later.
 
-**Commit messages** are usually written in **present tense** and should follow certain guidelines. We'll come to this later.
+**Commit messages** are usually written in **imperative present tense** and should follow certain guidelines. We'll come to this later.
 
 So, let's enter: `Add README` as our commit message, save and exit the editor.
 
