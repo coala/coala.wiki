@@ -2,7 +2,7 @@ See http://www.yegor256.com/award.html
 
 Summary:
 - Contest in which a project can win a price of $4096
-- Submissions are accepte until d **September 1, 2015**
+- Submissions are accepted until **September 1, 2015**
 
 Each project must be:
 - [x] Open source.
