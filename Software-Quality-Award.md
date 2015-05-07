@@ -18,3 +18,5 @@ The best projects will feature:
 - [x] Strict rules of code formatting.
 
 :warning: coala moved to Github on July 13th 2014. The project therefore does **not** yet have the required age of one year! (It will turn old enough during submission time, though).
+
+:warning: Someone should check the linked article[http://www.yegor256.com/2014/11/20/seven-virtues-of-good-object.html] to determine how close we are to the imposed goals.
