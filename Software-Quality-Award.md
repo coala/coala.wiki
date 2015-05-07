@@ -1,0 +1,1 @@
+See http://www.yegor256.com/award.html
