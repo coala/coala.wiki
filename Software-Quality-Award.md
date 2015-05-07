@@ -17,4 +17,4 @@ The best projects will feature:
 - [ ] Self-documented source code.
 - [x] Strict rules of code formatting.
 
-:warning: coala moved to Github on July 13th 2014. The project therefore does **not** yet have the required age a year, it will turn old enough during submission time, though.
+:warning: coala moved to Github on July 13th 2014. The project therefore does **not** yet have the required age of one year! (It will turn old enough during submission time, though).
