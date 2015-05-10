@@ -1,3 +1,5 @@
+# What is it?
+
 See http://www.yegor256.com/award.html
 
 Summary:
@@ -18,3 +20,11 @@ The best projects will feature:
 - [x] Strict rules of code formatting.
 
 :warning: Someone should check the linked [article](http://www.yegor256.com/2014/11/20/seven-virtues-of-good-object.html) to determine how close we are to the imposed goals.
+
+# Do we want to do this?
+
+Why not?
+
+# Application Text
+
+TODO
