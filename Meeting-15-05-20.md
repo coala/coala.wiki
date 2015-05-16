@@ -1,16 +1,19 @@
-Agenda:
+# Agenda:
 
-Technical issues:
+## Technical issues:
+
  * setup.py, entry points (Fabian, Mischa)
  * Reading files (Lasse, Mischa) https://github.com/coala-analyzer/coala/issues/495
 
-Cool New Things and Their Status:
+## Cool New Things and Their Status:
+
  * GUI (Udayan)
  * DBus/gedit (Abdeali)
  * Code Clone Detection (Lasse)
  * Writing Generic Bears (Lasse)
 
-Organizational:
+## Organizational:
+
  * Windows Support (Mischa) https://github.com/coala-analyzer/coala/issues/196
  * Mac Support (Lasse, Udayan) https://github.com/coala-analyzer/coala/issues/538
  * 0.2 Release (Lasse)
