@@ -18,3 +18,4 @@
  * Windows Support (Mischa) https://github.com/coala-analyzer/coala/issues/196
  * Mac Support (Lasse, Udayan) https://github.com/coala-analyzer/coala/issues/538
  * 0.2 Release (Lasse)
+ * Applying for the Software Quality Award (Lasse)
