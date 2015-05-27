@@ -89,7 +89,7 @@ Keep automation high. Keep maintenance low. Keep avoiding human errors. Our cont
 
 Translations are reviewable on zanata as it supports states (untranslated, needs-work, translated, reviewed).
 
-7. Code Architecture
+8. Code Architecture
 
 At coala we care a lot about having a sane code architecture. Actually we rewrote the whole project two times completely from ground up because we were not satisfied with the design.
 
@@ -103,9 +103,13 @@ coala is generic modular by design in its code and purpose. Every analysis coala
 
 We usually don't look for the most performant solution but the cleanest ones. Code bases are getting bigger and more complex for sure. PCs are getting faster for sure. So obviously what matters in the end is definitely not one statement executed too much but simplicity. After all programming is the art of simplification.
 
-8. The Will to Improve
+9. The Will to Improve
 
 At coala we know that we cannot reach the end of the road. We try to raise the awareness about our own code quality problems (a few listed in this email). This knowledge is the most important aspect as it enables us to improve our code quality. As we add features our codebase will probably grow and we need not only to maintain our current level of code quality but also we need to *improve* the quality to keep bugs away from the user.
+
+10. Usage
+
+Currently coala has no funds at its disposal. It does receive some indirect funding through the Google Summer of Code via GNOME as an umbrella organization. In the past I have spent some limited amount of own money to be able to keep pushing coala forward. It would be very helpful to have some limited funds to be able to push this project forward, cover minor costs like having an own domain, set up bug and review bounties and for the project to not rely on my private money as I am a student with very limited resources maintaining this project fully in my free time.
 
 
 I hope all this gave some impression of what we do and how we do it. I'd love it to get some response - we also like it if someone doesn't like some aspect of our code so we know where we can improve :). Feel free to drop in to our IRC replacement on [7] to meet me and the community. I would be personally very curious to meet you.
