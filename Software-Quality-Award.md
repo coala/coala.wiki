@@ -34,7 +34,7 @@ I want to submit my project coala [0] for your Software Quality Award.
 
 The reason why I'm eager to do this is that coala is my personal effort to make the world of coding a better one - qualitatively.
 
-So let's come to the content :) What are we doing to keep our own quality high: most things we do are tied to continuous integration and run fully automated so developers don't have to care and human errors (like forgetting things...) are avoided.
+So let's come to the content :) What are we doing to keep our own quality high: most things we do are tied to continuous integration so developers don't have to care and human errors (like forgetting things...) are avoided.
 
 1. Test automation
 
@@ -51,19 +51,19 @@ We have another linux build that is much faster and can be ssh'd into so develop
 
 2. A sane workflow
 
-We don't do merges. A merge commit is a commit that can hardly be reviewed and is not in every case checked by continuous integration. Commits first get validated and then the master gets fastforwarded to a commit that is known to be valid, not a new merge commit. Validating a commit once it is on master is just too late.
+We don't do merges. A merge commit is a commit that can hardly be reviewed and is not in every case checked by continuous integration. Commits first get validated and then the master gets fast-forwarded to a commit that is known to be valid, not a new merge commit. Validating a commit once it is on master is just too late.
 
 3. Reviews
 
 Every commit gets reviewed by a human which is not the author of the commit. After a rebase every commit needs at least to get a short reack from someone after investigating if the changes done on master affect the commits.
 
-Reviews are done to the standards written down at [2] to ensure changes are tracable and help in bug investigation. With such standards bugs can easily be found after writing a short test to detect them with the `git bisect run` command. The test is needed anyway as mentioned in the next point.
+Reviews are done to the standards written down at [2] to ensure that changes are traceable and help in bug investigation. With such standards bugs can easily be found after writing a short test to detect them with the `git bisect run` command. The test is needed anyway as mentioned in the next point.
 
 Review documentation can be found at [3].
 
 3.1. Codestyle
 
-To ensure consistent and good readable code we've written down codestyle guidelines at [4]. Although this document is not completely finished yet it already is quite long and covers the most important things.
+To ensure consistent and good readable code we've written down codestyle guidelines at [4]. Although this document is not completely finished yet it is already quite long and covers the most important things.
 
 4. Coverage measurements
 
@@ -75,13 +75,13 @@ Coverage is measured on linux with python 3.4. We have set up coveralls and cove
 
 We do use Codacy for a few basic linting checks. If Codacy yields any issues the build is automatically marked as failed. As a more advanced supplement we use Scrutinizer which yields some false positives at times and thus is not required to not yield issues.
 
-The last quality ensurance is coala itself. After the software we write is meant to "review" source code coala will be run on the coala time for each build and if any issues occur the build will fail. (Self-checked.)
+The last quality assurance is coala itself. After the software we write is meant to "review" source code, coala will be run on the coala for each build and if any issues occur the build will fail.
 
 6. Documentation
 
 We have manually written documentation for users as well as developers. This documentation is automatically built from GitHub master.
 
-Methods and classes are documented as needed. Many small and self explanatory methods are undocumented, many big and not self explanatory methods and classes are documented. Probably there are some methods which need documentation, if you find one, please open a bug. Those things usually get fixed fairly fast, review is what takes longest. This an area where we currently are working on improvements.
+Methods and classes are documented as needed. Many small and self-explanatory methods are undocumented, many big and not self-explanatory methods and classes are documented. Probably there are some methods which need documentation, if you find one, please open a bug. Those things usually get fixed fairly fast, review is what takes longest. This is an area where we currently are working on improvements.
 
 7. Translation
 
@@ -93,9 +93,9 @@ Translations are reviewable on zanata as it supports states (untranslated, needs
 
 At coala we care a lot about having a sane code architecture. Actually we rewrote the whole project two times completely from ground up because we were not satisfied with the design.
 
-Above all we try to keep code more generic than we need it. There will come a time when this will be needed. For most objects this already payed off more than once. We are not afraid of rewriting large parts of the code base, currently we're overthinking our Interactor design (a class that tries to abstract user interaction) and will refactor that in the next few weeks although many classes rely on it currently. As we have a full test coverage refactoring can be done without the common danger of unknown trivial regressions.
+Above all we try to keep code more generic than we need it. There will come a time when this will be needed. For most objects this already paid off more than once. We are not afraid of rewriting large parts of the code base, currently we're overthinking our Interactor design (a class that tries to abstract user interaction) and will refactor that in the next few weeks although many classes rely on it currently. As we have a full test coverage refactoring can be done without the common danger of unknown trivial regressions.
 
-Another big refactoring lying ahead is finally catching up with the evil "-er" objects. See [6] for more info. This did grow historically because at first we wanted to put everything in an object, however this philosophy has changed but the refactorings have not been finished yet as they are large.
+Another big refactor lying ahead is finally catching up with the evil "-er" objects. See [6] for more info. This did grow historically because at first we wanted to put everything in an object, however this philosophy has changed but the refactors have not been finished yet as they are large.
 
 Singletons are evil global variables and not allowed.
 
@@ -112,7 +112,7 @@ At coala we know that we cannot reach the end of the road. We try to raise the a
 Currently coala has no funds at its disposal. It does receive some indirect funding through the Google Summer of Code via GNOME as an umbrella organization. In the past I have spent some limited amount of own money to be able to keep pushing coala forward. It would be very helpful to have some limited funds to be able to push this project forward, cover minor costs like having an own domain, set up bug and review bounties and for the project to not rely on my private money as I am a student with very limited resources maintaining this project fully in my free time.
 
 
-I hope all this gave some impression of what we do and how we do it. I'd love it to get some response - we also like it if someone doesn't like some aspect of our code so we know where we can improve :). Feel free to drop in to our IRC replacement on [7] to meet me and the community. I would be personally very curious to meet you.
+I hope all this gave some impression of what we do and how we do it. I'd love to get some response - we also like if someone doesn't like some aspect of our code so we know where we can improve :). Feel free to drop in to our IRC replacement on [7] to meet me and the community. I would be personally very curious to meet you.
 
 Greetings,
 
