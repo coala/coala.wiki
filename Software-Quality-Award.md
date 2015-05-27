@@ -41,11 +41,11 @@ So let's come to the content :) What are we doing to keep our own quality high: 
 We have continuous integration for all supported platforms and python versions.
 
 There are seven builds running all our tests for each commit on a PR/branch:
- * Python 3.2-3.4 on linux via travis-ci
- * Python 3.3, 3.4 32/64 bit on windows via appveyor
- * Mac is planned as soon as travis gains support for it.
+ * Python 3.2-3.4 on Linux via Travis
+ * Python 3.3, 3.4 32/64 bit on Windows via AppVeyor
+ * Mac is planned as soon as Travis gains support for it.
 
-If anything fails the commit may not go on master. This toolchain works fully automatic for all pull requests on github. Having several very different build servers in terms of platform or speed helped us finding even many nondeterministic bugs in the past.
+If anything fails the commit may not go on master. This toolchain works fully automatic for all pull requests on GitHub. Having several very different build servers in terms of platform or speed helped us finding even many nondeterministic bugs in the past.
 
 We have another linux build that is much faster and can be ssh'd into so developers can debug fast if problems occur only on CI servers.
 
@@ -67,13 +67,13 @@ To ensure consistent and good readable code we've written down codestyle guideli
 
 4. Coverage measurements
 
-Continuous integration can only catch bugs covered by the tests. Our tests must execute each line of code which is not explicitly marked as not to cover (e.g. platform specific branches in code) in order to pass the build status on github. If a new partial covered line is added this will automatically show up on the pull request and will thus be exposed immediately.
+Continuous integration can only catch bugs covered by the tests. Our tests must execute each line of code which is not explicitly marked as not to cover (e.g. platform specific branches in code) in order to pass the build status on GitHub. If a new partial covered line is added this will automatically show up on the pull request and will thus be exposed immediately.
 
 Coverage is measured on linux with python 3.4. We have set up coveralls and coverage.io to get a "broken" build status if anything goes down.
 
 5. Code Quality Services
 
-We do use codacy for a few basic linting checks. If codacy yields any issues the build is automatically marked as failed. As a more advanced supplement we use scrutinizer which yields some false positives at times and thus is not required to not yield issues.
+We do use Codacy for a few basic linting checks. If Codacy yields any issues the build is automatically marked as failed. As a more advanced supplement we use Scrutinizer which yields some false positives at times and thus is not required to not yield issues.
 
 The last quality ensurance is coala itself. After the software we write is meant to "review" source code coala will be run on the coala time for each build and if any issues occur the build will fail. (Self-checked.)
 
