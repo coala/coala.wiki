@@ -34,6 +34,8 @@ I want to submit my project coala [0] for your Software Quality Award.
 
 The reason why I'm eager to do this is that coala is my personal effort to make the world of coding a better one - qualitatively.
 
+My GitHub username is sils1297, the project is coala-analyzer/coala. As I am trying not to be a bus factor of one for this project I moved it into an own organization.
+
 So let's come to the content :) What are we doing to keep our own quality high: most things we do are tied to continuous integration so developers don't have to care and human errors (like forgetting things...) are avoided.
 
 1. Test automation
