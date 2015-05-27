@@ -114,7 +114,7 @@ At coala we know that we cannot reach the end of the road. We try to raise the a
 Currently coala has no funds at its disposal. It does receive some indirect funding through the Google Summer of Code via GNOME as an umbrella organization. In the past I have spent some limited amount of own money to be able to keep pushing coala forward. It would be very helpful to have some limited funds to be able to push this project forward, cover minor costs like having an own domain, set up bug and review bounties and for the project to not rely on my private money as I am a student with very limited resources maintaining this project fully in my free time.
 
 
-I hope all this gave some impression of what we do and how we do it. I'd love to get some response - we also like if someone doesn't like some aspect of our code so we know where we can improve :). Feel free to drop in to our IRC replacement on [7] to meet me and the community. I would be personally very curious to meet you.
+I hope all this gave some impression of what we do and how we do it. I'd love to get some response - we also like if someone doesn't like some aspect of our code so we know where we can improve :). Feel free to drop in to our IRC replacement on [8] to meet me and the community. I would be personally very curious to meet you.
 
 Greetings,
 
