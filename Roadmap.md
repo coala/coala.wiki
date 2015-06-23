@@ -1,17 +1,17 @@
 Current Projects
 ================
 
-Code Clone Detection (Lasse)
+[Code Clone Detection](#clone) (Lasse)
 ----------------------------
 
 Rough implementation complete, test dataset largely complete, work on false positives due.
 
-GUI (Udayan)
+[GUI](#gui) (Udayan)
 ------------
 
 Prototype work ongoing, needed refactorings almost all complete.
 
-DBus Interaction (Abdeali)
+[DBus Interaction](#dbus) (Abdeali)
 --------------------------
 
 Almost complete from coala side, bit stuff due. Plugin will be written soon.
@@ -19,20 +19,20 @@ Almost complete from coala side, bit stuff due. Plugin will be written soon.
 Future Goals
 ============
 
-Short Term
-----------
+### Infrastructure:
+ * <a name="dbus"></a>D-bus integration
+ * <a name="ast"></a>**Universal AST**
+   * Python Parser
+   * C++ Parser
 
-### Linter Integrations
+### Usability:
+ * <a name="gui"></a>Graphical User Interface
+ * Complete documentation
 
-Pylint and so on, to bootstrap our analysis stuff.
-
-Long Term
-----------
-
-### Universal Abstract Syntax Tree (IMPORTANT)
-
-Holy grale - hard to do, someone needs to read the PHD thesis about this.
-
-### coala on clusters
-
-Less priority, nice for big data scientific work, may be easy to do. I'm thinking of apache flink integration.
+### Bears:
+ * long-term:
+   * <a name="clone"></a>Code Clone Detection
+   * Dead Code Detection
+   * Language Translator
+ * short-term:
+   * PyLint Checker
