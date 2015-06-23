@@ -11,7 +11,6 @@
 
 @Makman2
 
-- [ ] Reduce windows builds to one python 3.4 64 bit build
 - [ ] Writing Generic Bears
 
 @fneu
@@ -20,6 +19,7 @@
 
 @sils1297
 
+- [x] Reduce windows builds to one python 3.4 64 bit build
 - [ ] Actions are specific to output
 - [ ] PIP package - inform
-- [ ] Investigate rultor further
+- [x] Investigate rultor further
