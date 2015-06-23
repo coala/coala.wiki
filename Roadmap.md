@@ -26,7 +26,10 @@ Short Term
 
 Pylint and so on, to bootstrap our analysis stuff.
 
-### Universal Abstract Syntax Tree
+Long Term
+----------
+
+### Universal Abstract Syntax Tree (IMPORTANT)
 
 Holy grale - hard to do, someone needs to read the PHD thesis about this.
 
