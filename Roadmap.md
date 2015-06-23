@@ -32,6 +32,7 @@ Future Goals
 
 ### Usability:
  * <a name="gui"></a>Graphical User Interface
+ * show-bears option
  * Complete documentation
 
 ### Bears:
