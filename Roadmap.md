@@ -16,6 +16,11 @@ Prototype work ongoing, needed refactorings almost all complete.
 
 Almost complete from coala side, bit stuff due. Plugin will be written soon.
 
+[Abstract Syntax Tree](#ast) (Makman2)
+--------------------------
+
+Assessment of possibilities
+
 Future Goals
 ============
 
