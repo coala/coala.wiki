@@ -19,7 +19,9 @@ Almost complete from coala side, bit stuff due. Plugin will be written soon.
 [Abstract Syntax Tree](#ast) (Makman2)
 --------------------------
 
-Assessment of possibilities
+Assessment of possibilities: http://www.ii.uib.no/~karltk/thesis/karltk-dissertation.pdf
+
+What about languages like MarkDown, Latex, ...?
 
 Future Goals
 ============
