@@ -16,3 +16,5 @@ We want coala do be awesome for scientific work. Some of us already did or/and w
 # Is There A Catch?
 
 There's no catch. We provide everything for free. If you want our help, you must publish your implementation under a GPL compatible license. If you don't want to do that, you can still profit from most advantages listed above.
+
+The Google Summer of Code stipend is sponsored by Google. See http://www.google-melange.com/ for more information.
