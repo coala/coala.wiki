@@ -7,7 +7,7 @@
  * We'll help you getting your tests set up!
  * We'll implement needed coala features as you need them!
  * No idea yet? Join the coAST team and help us create language independent abstractions! Let's change the shape of code analytics.
- * Get paid for your thesis while having extra support through a coala mentor: we participate in the Google Summer of Code.
+ * Get a stipend for your thesis while having extra support through a coala mentor: we participate in the Google Summer of Code.
 
 # Why Are We Doing This?
 
