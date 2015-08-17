@@ -1,4 +1,4 @@
-### USE COALA IN YOUR SOURCE CODE ANALYTICS RELATED THESIS
+### TURN YOUR THESIS INTO A PAID SCHOLARSHIP WITH COALA!
 
 Hey, if you are about to write your thesis about a **source code analytics** related topic of any sort, please consider using our [coala](coala-analyzer.org) framework for the boring parts:
 
@@ -11,7 +11,7 @@ Coala is a free and open code analysis application and framework. It is our free
 
 Some of us have already used coala for scientific work, but we are eager for your experiences and usability feedback. 
 
-In turn we offer you usability and software support up to the point that we can implement missing features for you! We can also help you to turn your thesis into a paid scholarship project, supported by Google through their [Google summer of Code(Link broken!)](Link) programme.
+In turn we offer you usability and software support up to the point that we can implement missing features for you! We can also help you to turn your thesis into a paid scholarship project, supported by Google through their [Google summer of Code](http://www.google-melange.com/) programme.
 
 Please reach out for us in case you are interested:
 
