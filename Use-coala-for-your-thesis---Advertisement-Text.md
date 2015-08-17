@@ -7,7 +7,7 @@ Hey, if you are about to write your thesis about a **source code analytics** rel
 - parallelization
 - testing framework
 
-Coala is a free and open code analysis application and framework. It is our free time project which we are determinded to turn into production level software.
+coala is a free and open code analysis application and framework. It is our free time project which we are determinded to turn into production level software.
 
 Some of us have already used coala for scientific work, but we are eager for your experiences and usability feedback. 
 
