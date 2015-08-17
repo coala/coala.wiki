@@ -1,5 +1,7 @@
 # Why Should You Consider Writing Your Thesis Using coala?
 
+coala is made for creating static code analysis. If you want to do research on static code analysis, you've found the right place.
+
  * Concentrate on bare logic of your algorithm. coala takes care of user interaction, parallelization and much more.
  * Rapid prototyping made easy.
  * Export results to whateveryoulike for mass data analysis or inspect them in detail via our GUI or CLI.
