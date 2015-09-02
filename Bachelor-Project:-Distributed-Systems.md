@@ -5,6 +5,7 @@ This page contains additional information for the distributed systems project fo
 There are two partial goals for this project related to coala:
 
 - [ ] Interfacing coala with the web interface (running it on code, showing results)
+    - [ ] Includes writing an HTML output for coala
     - [ ] Extension 1: Exposing configuration options for selected bears
 - [ ] Create an API to use graphr from coala
 
