@@ -9,7 +9,7 @@ An example for the style of a thesis proposal can be found here: http://www.cit.
 The task of this thesis is to design and implement a debugging interface for coala. This consists out of several tasks:
 
 - [ ] Implement profiling for bears (See https://github.com/coala-analyzer/coala/issues/565) (Preparation task)
-- [ ] Design an API that allows to write arbitrary Debugger objects
+- [ ] Design an API that allows to write arbitrary Debugger objects. Probably one wants to be able to inspect HiddenResult objects based on some optional metadata signaling which plugins are compatible.
 - [ ] Implement the API
 - [ ] Implement a debugger for graphr graph data
 
