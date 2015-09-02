@@ -2,6 +2,8 @@ This page lists possible topics for thesises in cooperation with coala. Some tex
 
 Some proposals contain a preparation task which is a nontrivial task that can help to get you started with a related component of the coala source code that will help you accomplishing your goal.
 
+An example for the style of a thesis proposal can be found here: http://www.cit.tu-berlin.de/menue/abschlussarbeiten/offene_abschlussarbeiten/ma_analysis_and_processing_of_highly-linked_big_data/
+
 # Develop and implement debugging API (Unfinished)
 
 The task of this thesis is to design and implement a debugging interface for coala. This consists out of several tasks:
