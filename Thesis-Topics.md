@@ -10,3 +10,19 @@ The task of this thesis is to design and implement a debugging interface for coa
 - [ ] Design an API that allows to write arbitrary Debugger objects
 - [ ] Implement the API
 - [ ] Implement a debugger for graphr graph data
+
+(This would be done together with the TU Berlin)
+
+# Implement Language Independent Program Transformations (Unfinished)
+
+This thesis is not yet ready to work upon because prerequisites are missing. (E.g. a graphr API for coala which may well be developed soon.)
+
+This thesis consists out of:
+
+- [ ] Creating a use/follow graph of source code for at least one particular language.
+- [ ] Writing an analysis algorithm on top of this graph using graphr. Examples:
+    - Dead code analysis -> remove those nodes.
+    - Large function analysis -> identify clusters and extract into methods.
+- [ ] Write back the graph into the language to create coala results.
+
+(This would be done together with the TU Berlin)
