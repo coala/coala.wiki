@@ -6,7 +6,7 @@ Some proposals contain a preparation task which is a nontrivial task that
 can help to get you started with a related component of the coala source
 code that will help you accomplishing your goal.
 
-# Develop and implement debugging API (Unfinished)
+# Develop and Implement Debugging API
 
 coala allows developers to rapidly develop static code analysis routines,
 called Bears. It allows chaining up several Bears in order to reuse
@@ -41,7 +41,7 @@ This thesis would be done together with our partner university. The
 coala community will be available and help reviewing the written code.
 Ideally the code will be tested and merged into coala.
 
-# Implement Language Independent Program Transformations (Unfinished)
+# Implement Language Independent Program Transformations
 
 Nowadays it is common to enhance software development workflows using
 static code analysis. Automatic program transformations, i.e. the ability
@@ -65,12 +65,17 @@ problems language independently.
 
 The tasks involved with this thesis can be summarized concretely:
 
-- [ ] Creating a use/follow graph of source code for at least one particular language.
-- [ ] Writing an analysis algorithm on top of this graph using graphr. Examples:
-    - Dead code analysis -> remove those nodes.
-    - Large function analysis -> identify clusters and extract into methods.
-- [ ] Write back the graph into the language to create coala results.
+- Create a use/follow graph of source code for at least one particular
+  language.
+- Add the ability to write back the graph to source code.
+- Writing at least one analysis algorithm and program transformation using this graph. Examples:
+    - Search and remove dead code.
+    - Search for large functions, identify clusters and extract them into own methods.
 
-(This would be done together with our partner university.)
+This thesis would be done together with our partner university. The
+coala community will be available and help reviewing the written code.
+Ideally the code will be tested and merged into coala.
 
-(PJ: Think the topics could be merged, since a tool chain makes sense: coala <-> grapher <-> graphr ds3 visualization. The latter would serve as GUI for the user, in which he/she could interactively modify the graph based on the suggestions provided by coala. This is also easier for the student, since it leads to tangible results much earlier. If (which is probable) the amount of work to too high, we could split between core functionality and added functionality in subsequent theses.)
+It is recommended to realize this thesis only, if "Develop and Implement Debugging API" is
+already realized. Ideally one person realized both theses although this is not a mandantory
+prerequisite.
