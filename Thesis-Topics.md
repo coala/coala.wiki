@@ -67,11 +67,11 @@ code to analyse and transform code written in multiple programming
 languages, code can be transformed into language independent graph. One
 example is a graph only depicting the order of different usages for all
 variables within certain scopes. Based on this graph, analysis algorithms
-like dead code algorithms could be implemented easily. Program
-transformations like dead code removal or identifying and extracting
-larger clusters in functions would easily be possible while enhancing
-the workflow of developers greatly by being able to solve more complex
-problems language independently.
+like dead code algorithms could be implemented easily in a language independent
+manner. Program transformations like dead code removal or identifying and
+extracting larger clusters in functions would easily be possible while
+enhancing the workflow of developers greatly by being able to solve more
+complex problems language independently.
 
 The tasks involved with this thesis can be summarized concretely:
 
