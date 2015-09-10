@@ -2,8 +2,6 @@
 
 This page lists possible topics for theses related to the coala project.
 The theses listed below would be done together with our partner university.
-The coala community will be available for helping any student practically and
-reviewing the written code.
 
 Some proposals contain a preparation task which is a nontrivial task that
 can help to get you started with a related component of the coala source
@@ -18,6 +16,9 @@ Although we can not guarantee that coala will be able to mentor any Google
 Summer of Code projects, any student successfully completing a thesis with
 coala is warmly invited to apply for the Google Summer of Code stipend under
 coala.
+
+The coala community will be available for helping any student practically
+and reviewing the written code.
 
 # Requirements to your Thesis
 
