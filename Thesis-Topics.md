@@ -37,13 +37,33 @@ The tasks involved with this thesis can be summarized concretely:
 - Implement a debug Bear for graph data that allows browsing large
   graphs interactively.
 
-This thesis would be done together with our partner university.
+This thesis would be done together with our partner university. The
+coala community will be available and help reviewing the written code.
+Ideally the code will be tested and merged into coala.
 
 # Implement Language Independent Program Transformations (Unfinished)
 
-This thesis is not yet ready to work on because prerequisites are missing. (E.g. a graphr API for coala which may well be developed soon.)
+Nowadays it is common to enhance software development workflows using
+static code analysis. Automatic program transformations, i.e. the ability
+of fixing bugs automatically if requested, are the next evolutionary step
+and already supported by many tools. However, most static code analysers
+are specific to one or only few programming languages, leading to a lot
+of work being spent on reimplementing existent code analysis and
+transformation routines again for each programming language.
 
-This thesis consists of:
+coala tries to conquer this problem by providing a unified framework for
+arbitrary textual analysis and transformations. To actually reuse the same
+code to analyse and transform code written in multiple programming
+languages, code can be transformed into language independent graph. One
+example is a graph only depicting the order of different usages for all
+variables within certain scopes. Based on this graph, analysis algorithms
+like dead code algorithms could be implemented easily. Program
+transformations like dead code removal or identifying and extracting
+larger clusters in functions would easily be possible while enhancing
+the workflow of developers greatly by being able to solve more complex
+problems language independently.
+
+The tasks involved with this thesis can be summarized concretely:
 
 - [ ] Creating a use/follow graph of source code for at least one particular language.
 - [ ] Writing an analysis algorithm on top of this graph using graphr. Examples:
