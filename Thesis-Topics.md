@@ -8,7 +8,9 @@ code that will help you accomplishing your goal.
 
 # Develop and Implement Debugging API
 
-coala allows developers to rapidly develop static code analysis routines,
+Software development workflows can be greatly enhanced, especially in quality,
+using static code analysis. coala is a framework allows developers to rapidly
+develop static code analysis routines for arbitrary target languages,
 called Bears. It allows chaining up several Bears in order to reuse
 partial results for other possible means and/or reduce the complexity of
 each Bear. To ease the task of developing Bears, coala already provides
