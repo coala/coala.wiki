@@ -1,8 +1,9 @@
+# Introduction
+
 This page lists possible topics for theses related to the coala project.
 The theses listed below would be done together with our partner university.
 The coala community will be available for helping any student practically and
-reviewing the written code. Ideally the code will be tested and merged into
-coala before the end of the thesis.
+reviewing the written code.
 
 Some proposals contain a preparation task which is a nontrivial task that
 can help to get you started with a related component of the coala source
@@ -11,12 +12,23 @@ know coala or its community before working with it/us, feel free to join
 our public channel at <https://gitter.im/coala-analyzer/coala> and discuss
 any questions you have.
 
+# Benefits
+
 Although we can not guarantee that coala will be able to mentor any Google
 Summer of Code projects, any student successfully completing a thesis with
 coala is warmly invited to apply for the Google Summer of Code stipend under
 coala.
 
-# Develop and Implement Debugging API
+# Requirements to your Thesis
+
+- The thesis does not have to be written in english although it is recommended.
+- Ideally the code will be tested and merged into coala before the end of
+  the thesis.
+- Basic python knowledge is recommended for all proposals.
+
+# Thesis Proposals
+
+## Develop and Implement Debugging API
 
 Software development workflows can be greatly enhanced, especially in quality,
 using static code analysis. coala is a framework allows developers to rapidly
@@ -53,7 +65,7 @@ The tasks involved with this thesis can be summarized concretely:
 
 This topic may also be fit for a project work.
 
-# Implement Language Independent Program Transformations
+## Implement Language Independent Program Transformations
 
 Nowadays it is common to enhance software development workflows using
 static code analysis. Automatic program transformations, i.e. the ability
