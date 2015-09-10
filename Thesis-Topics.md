@@ -1,10 +1,15 @@
-This page lists possible topics for theses, written at a partner university,
-in cooperation with/using coala. Some texts are not yet fully phrased
-but already contain the needed ideas to start and are marked appropriately.
+This page lists possible topics for theses related to the coala project.
+The theses listed below would be done together with our partner university.
+The coala community will be available for helping any student practically and
+reviewing the written code. Ideally the code will be tested and merged into
+coala before the end of the thesis.
 
 Some proposals contain a preparation task which is a nontrivial task that
 can help to get you started with a related component of the coala source
-code that will help you accomplishing your goal.
+code that will help you accomplishing your goal. If you want to get to
+know coala or its community before working with it/us, feel free to join
+our public channel at <https://gitter.im/coala-analyzer/coala> and discuss
+any questions you have.
 
 # Develop and Implement Debugging API
 
@@ -39,10 +44,6 @@ The tasks involved with this thesis can be summarized concretely:
 - Implement a debug Bear for graph data that allows browsing large
   graphs interactively.
 
-This thesis would be done together with our partner university. The
-coala community will be available and help reviewing the written code.
-Ideally the code will be tested and merged into coala.
-
 # Implement Language Independent Program Transformations
 
 Nowadays it is common to enhance software development workflows using
@@ -73,10 +74,6 @@ The tasks involved with this thesis can be summarized concretely:
 - Writing at least one analysis algorithm and program transformation using this graph. Examples:
     - Search and remove dead code.
     - Search for large functions, identify clusters and extract them into own methods.
-
-This thesis would be done together with our partner university. The
-coala community will be available and help reviewing the written code.
-Ideally the code will be tested and merged into coala.
 
 It is recommended to realize this thesis only, if "Develop and Implement Debugging API" is
 already realized. Ideally one person realized both theses although this is not a mandantory
