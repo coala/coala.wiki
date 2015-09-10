@@ -7,7 +7,7 @@ There are two partial goals for this project related to coala:
 - [ ] Interfacing coala with the GUI web interface (running it on code, showing results)
     - [ ] Getting HTML output from coala to the GUI
     - [ ] Exchange of configuration/status data between coala and the GUI
-- [ ] Create an API to use graphr from coal
+- [ ] Create an API to use graphr from coala
 
 ## Interfacing coala with graphr
 
