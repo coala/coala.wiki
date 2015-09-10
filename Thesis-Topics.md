@@ -27,4 +27,4 @@ This thesis consists out of:
     - Large function analysis -> identify clusters and extract into methods.
 - [ ] Write back the graph into the language to create coala results.
 
-(This would be done together with the TU Berlin)
+(This would be done together with our partner university.)
