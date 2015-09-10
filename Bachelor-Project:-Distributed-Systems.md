@@ -1,13 +1,13 @@
-This page contains additional information for the distributed systems project for the TU Berlin. More information about the actual project is available [here](http://www.cit.tu-berlin.de/menue/lehre/wintersemester_1516/bachelor-projekt_verteilte_systeme/).
+This page contains additional information for a student project, organized by a partner university, which will be using coala. 
 
-# Aim
+# Aims (as far as coala is concerned)
 
 There are two partial goals for this project related to coala:
 
-- [ ] Interfacing coala with the web interface (running it on code, showing results)
-    - [ ] Includes writing an HTML output for coala
-    - [ ] Extension 1: Exposing configuration options for selected bears
-- [ ] Create an API to use graphr from coala
+- [ ] Interfacing coala with the GUI web interface (running it on code, showing results)
+    - [ ] Getting HTML output from coala to the GUI
+    - [ ] Exchange of configuration/status data between coala and the GUI
+- [ ] Create an API to use graphr from coal
 
 ## Interfacing coala with graphr
 
