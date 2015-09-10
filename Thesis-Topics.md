@@ -4,14 +4,16 @@ Some proposals contain a preparation task which is a nontrivial task that can he
 
 # Develop and implement debugging API (Unfinished)
 
+(PJ: Please add/clarify information, so that people not familiar with coala, will understand the points. Also, please motivate the points.)
+
 The task of this thesis is to design and implement a debugging interface for coala. This consists of several tasks:
 
-- [ ] Implement profiling for bears (See https://github.com/coala-analyzer/coala/issues/565) (Preparation task)
-- [ ] Design an API that allows to write arbitrary Debugger objects. Probably one wants to be able to inspect HiddenResult objects based on some optional metadata signaling which plugins are compatible.
+- [ ] Implement profiling for bears (See https://github.com/coala-analyzer/coala/issues/565) (Preparation task) (PJ: What does profiling mean in this context?)
+- [ ] Design an API that allows to write arbitrary Debugger objects. Probably one wants to be able to inspect HiddenResult objects based on some optional metadata signaling which plugins are compatible. (PJ: What are HiddenResults/metadata signaling?)
 - [ ] Implement the API
-- [ ] Implement a debugger for graphr graph data
+- [ ] Implement a debugger for graphr graph data (PJ: What are the underlying ideas for the debugger? What methods should be used? What are typical use cases?)
 
-(This would be done together with the TU Berlin)
+(This would be done together with our partner university.)
 
 # Implement Language Independent Program Transformations (Unfinished)
 
