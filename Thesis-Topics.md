@@ -51,6 +51,8 @@ The tasks involved with this thesis can be summarized concretely:
 - Evaluate the usefulness of such a debugging interface for a graph
   based problem.
 
+This topic may also be fit for a project work.
+
 # Implement Language Independent Program Transformations
 
 Nowadays it is common to enhance software development workflows using
