@@ -56,9 +56,9 @@ The tasks involved with this thesis can be summarized concretely:
 Nowadays it is common to enhance software development workflows using
 static code analysis. Automatic program transformations, i.e. the ability
 of fixing bugs automatically if requested, are the next evolutionary step
-and already supported by many tools. However, most static code analysers
-are specific to one or only few programming languages, leading to a lot
-of work being spent on reimplementing existent code analysis and
+and already supported by some language specific tools. However, most static
+code analysers are specific to one or only few programming languages, leading
+to a lot of work being spent on reimplementing existent code analysis and
 transformation routines again for each programming language.
 
 coala tries to conquer this problem by providing a unified framework for
