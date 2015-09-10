@@ -43,6 +43,8 @@ The tasks involved with this thesis can be summarized concretely:
 - Redesign the Bear API to allow arbitrarily pluggable debugger Bears.
 - Implement a debug Bear for graph data that allows browsing large
   graphs interactively.
+- Evaluate the usefulness of such a debugging interface for a graph
+  based problem.
 
 # Implement Language Independent Program Transformations
 
@@ -74,6 +76,9 @@ The tasks involved with this thesis can be summarized concretely:
 - Writing at least one analysis algorithm and program transformation using this graph. Examples:
     - Search and remove dead code.
     - Search for large functions, identify clusters and extract them into own methods.
+- Evaluate this approach against existing solutions.
+- Evaluate for which analysis routines a graph based approach could be used, what would need
+  to be changed and what other approaches there are.
 
 It is recommended to realize this thesis only, if "Develop and Implement Debugging API" is
 already realized. Ideally one person realized both theses although this is not a mandantory
