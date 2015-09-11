@@ -41,7 +41,7 @@ logging mechanisms that allow textual debugging. This is far from sufficient
 for many applications, including performance critical or graph based
 algorithms.
 
-To solve this problem, advanced debugging mechanisms need to be
+To solve this problem, higher level debugging mechanisms need to be
 introduced to coala. For performance critical applications, the builtin
 profiler of python can be used to generate useful statistics about
 function invocations and code execution times. To debug more complex
