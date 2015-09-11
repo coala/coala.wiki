@@ -1,6 +1,6 @@
 # Introduction
 
-This page lists possible topics for theses related to the coala project.
+This document lists possible topics for theses related to the coala project.
 The theses listed below would be done together with our partner university.
 
 Some proposals contain a preparation task which is a nontrivial task that
