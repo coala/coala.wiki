@@ -13,7 +13,7 @@ any questions you have.
 # Benefits
 
 Although we can not guarantee that coala will be able to mentor any Google
-Summer of Code projects, any student successfully completing a thesis with
+Summer of Code projects again, any student successfully completing a thesis with
 coala is warmly invited to apply for the Google Summer of Code stipend under
 coala.
 
