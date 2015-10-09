@@ -37,7 +37,7 @@ called Bears. In contrary to most other solutions out there, coala unites
 a lot of features a static analyzer must have completely language independently
 and the possibility to automatically correct source code. Using coala provides
 the advantage of being able to rapidly prototype code while being able to actually
-use it in production making the result well reusable for further research.
+use it in production with no overhead making the result well reusable for further research.
 Furthermore, coala allows modularizing analysis routines (Bears)
 by chaining up several Bears in order to reuse
 partial results for other possible means and/or reduce the complexity of
@@ -87,7 +87,7 @@ solutions out there, coala unites a lot of features a static analyzer must
 have completely language independently and the possibility to automatically
 correct source code, i.e. apply program transformations. Using coala provides
 the advantage of being able to rapidly prototype code while being able to actually
-use it in production making the result well reusable for further research.
+use it in production with no overhead making the result well reusable for further research.
 To actually reuse the same
 code to analyse and transform code written in multiple programming
 languages, code can be transformed into language independent graph. One
