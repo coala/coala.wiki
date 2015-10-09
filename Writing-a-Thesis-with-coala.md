@@ -12,6 +12,17 @@ any questions you have.
 
 # Benefits
 
+## Technical Benefits
+
+In contrary to most other solutions out there, coala unites a lot of features
+a static analyzer must have completely language independently and the possibility
+to automatically correct source code. Using coala takes a high burden from the
+developer of an analysis routine. It provides the advantage of being able to
+rapidly prototype code while being able to actually use it in production with
+no overhead, making the result well reusable for further research.
+
+## Benefits for the Student
+
 Any student successfully completing a thesis with
 coala is warmly invited to apply for the Google Summer of Code stipend under
 coala.
@@ -33,13 +44,8 @@ and reviewing the written code.
 Software development workflows can be greatly enhanced, especially in quality,
 using static code analysis. coala is a framework allows developers to rapidly
 develop static code analysis routines for arbitrary target languages,
-called Bears. In contrary to most other solutions out there, coala unites
-a lot of features a static analyzer must have completely language independently
-and the possibility to automatically correct source code. Using coala provides
-the advantage of being able to rapidly prototype code while being able to actually
-use it in production with no overhead, making the result well reusable for further research.
-Furthermore, coala allows modularizing analysis routines (Bears)
-by chaining up several Bears in order to reuse
+called Bears. coala allows modularizing analysis routines (Bears)
+by chaining up several Bears to reuse
 partial results for other possible means and/or reduce the complexity of
 each Bear. To ease the task of developing Bears, coala already provides
 logging mechanisms that allow textual debugging. This is far from sufficient
@@ -82,18 +88,12 @@ to a lot of work being spent on reimplementing existent code analysis and
 transformation routines again for each programming language.
 
 coala tries to conquer this problem by providing a unified framework for
-arbitrary textual analysis and transformations. In contrary to most other
-solutions out there, coala unites a lot of features a static analyzer must
-have completely language independently and the possibility to automatically
-correct source code, i.e. apply program transformations. Using coala provides
-the advantage of being able to rapidly prototype code while being able to actually
-use it in production with no overhead, making the result well reusable for further research.
-To actually reuse the same
+arbitrary textual analysis and transformations. To actually reuse the same
 code to analyse and transform code written in multiple programming
 languages, code can be transformed into language independent graph. One
 example is a graph only depicting the order of different usages for all
 variables within certain scopes. Based on this graph, analysis algorithms
-like dead code algorithms could be implemented easily in a language independent
+like dead code detection algorithms could be implemented easily in a language independent
 manner. Program transformations like dead code removal or identifying and
 extracting larger clusters in functions would easily be possible while
 enhancing the workflow of developers greatly by being able to solve more
