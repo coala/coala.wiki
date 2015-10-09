@@ -35,8 +35,10 @@ using static code analysis. coala is a framework allows developers to rapidly
 develop static code analysis routines for arbitrary target languages,
 called Bears. In contrary to most other solutions out there, coala unites
 a lot of features a static analyzer must have completely language independently
-and the possibility to automatically correct
-source code. Furthermore, coala allows modularizing analysis routines (Bears)
+and the possibility to automatically correct source code. Using coala provides
+the advantage of being able to rapidly prototype code while being able to actually
+use it in production making the result well reusable for further research.
+Furthermore, coala allows modularizing analysis routines (Bears)
 by chaining up several Bears in order to reuse
 partial results for other possible means and/or reduce the complexity of
 each Bear. To ease the task of developing Bears, coala already provides
@@ -82,9 +84,11 @@ transformation routines again for each programming language.
 coala tries to conquer this problem by providing a unified framework for
 arbitrary textual analysis and transformations. In contrary to most other
 solutions out there, coala unites a lot of features a static analyzer must
-have completely language independently and
-the possibility to automatically correct source code, i.e. apply program
-transformations. To actually reuse the same
+have completely language independently and the possibility to automatically
+correct source code, i.e. apply program transformations. Using coala provides
+the advantage of being able to rapidly prototype code while being able to actually
+use it in production making the result well reusable for further research.
+To actually reuse the same
 code to analyse and transform code written in multiple programming
 languages, code can be transformed into language independent graph. One
 example is a graph only depicting the order of different usages for all
