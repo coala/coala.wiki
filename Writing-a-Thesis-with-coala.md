@@ -112,5 +112,5 @@ The tasks involved with this thesis can be summarized concretely:
   to be changed and what other approaches there are.
 
 It is recommended to realize this thesis only, if "Develop and Implement Debugging API" is
-already realized. Ideally one person realized both theses although this is not a mandantory
+already realized. Ideally one person realized both theses although this is not a mandatory
 prerequisite.
