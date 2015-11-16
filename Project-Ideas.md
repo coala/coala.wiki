@@ -19,3 +19,24 @@ This allows to run coala over a commit or the current changes. Ideally support f
 # Linter integration
 
 A very easy way to cover a broad spectrum of analysis routines is wrapping linters into coala. Take inspiration from git-lint.
+
+# Generic Spacing Correction
+
+The goal of this project is to create and implement an algorithm that is
+configurable to various algorithms that figures out the right indentation
+for as many programming languages as possible.
+
+The algorithm must at least handle:
+
+- Keywords (function declaration, if statements, ...)
+- Hanging indent (various brackets, ...)
+- Automatic line breaking (too long strings, seperating expressions, surrounding
+  expressions in brackets, ...)
+
+It can use language definitions which coala already has.
+
+Basic versions that simplify this task contain the MatlabIndentationBear (which
+is fairly simple and Matlab/Octave specific but shows a feasible approach that
+can be extended) and the SpaceConsistencyBear (that shows how easy we make
+tab/spaces handling for you). The PEP8Bear/autoflake/flake is an example how a
+more sophisticated algorithm specific to a programming language might work.
