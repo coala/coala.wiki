@@ -21,10 +21,10 @@ We have a stand for coala. We need:
 
 # Who wants what
 
-What/Who       |Lasse|Ana|Christian|Fabian|
----------------|-----|---|---------|------|
-Shirt          |yes  |   |         |      |
-Business Cards |yes  |   |         |      |
+What/Who       |Lasse|Ana|Christian|Fabian|Mischa|
+---------------|-----|---|---------|------|------|
+Shirt          |yes  |   |         |      |      |
+Business Cards |yes  |   |         |      |      |
 
 # Timetable
 
