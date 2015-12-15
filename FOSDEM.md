@@ -23,9 +23,8 @@ We have a stand for coala. We need:
 
 What/Who       |Lasse|Ana|Christian|Fabian|Mischa|
 ---------------|-----|---|---------|------|------|
-Shirt (Size)   |M    |   |         |      |size? |
-Business Cards |yes  |   |         |      |no    |
-
+Shirt (Size)   |M    |   |         |XL    |size? |
+Business Cards |yes  |   |         |no    |no    |
 # Timetable
 
 Time/Person      |Lasse|Ana|Christian|Fabian|
