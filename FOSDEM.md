@@ -8,13 +8,29 @@ We have a stand for coala. We need:
     * Print (@sils1297)
  * Shirts ?
     * Design
-    * Print (About 10Eur per piece)
+    * Print (About 10Eur per piece, http://www.vistaprint.de)
  * Business cards
     * Design
-    * Print (@sils1297)
+    * Print (@sils1297, 10Eur per 500pc, http://www.cewe-print.de/visitenkarten-jetzt-bestellen.aspx)
  * Something to catch attention - a coala logo cut out sign?
     * Design
     * Print
  * Time schedule
  * A release (@Makman2)
     * Rework tutorials: bear writing and using
+
+# Who wants what
+
+What/Who       |Lasse |
+---------------|------|
+Shirt          |yes   |
+Business Cards |yes   |
+
+# Timetable
+
+Time/Person      |Lasse|Ana|Christian|Fabian|
+-----------------|-----|---|---------|------|
+Sat, before lunch|     |   |         |      |
+Sat, after lunch |     |   |         |      |
+Sun, before lunch|     |   |         |      |
+Sun, after lunch |     |   |         |      |
