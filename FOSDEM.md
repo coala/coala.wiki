@@ -16,6 +16,8 @@ We have a stand for coala. We need:
     * Design
     * Print
  * Time schedule
+ * Game
+    * Where people can win something
  * A release (@Makman2)
     * Rework tutorials: bear writing and using
 
