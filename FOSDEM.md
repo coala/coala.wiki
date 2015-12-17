@@ -18,6 +18,7 @@ We have a stand for coala. We need:
  * Time schedule
  * Game
     * Where people can win something
+    * SuperTuxKart with a coala?
  * A release (@Makman2)
     * Rework tutorials: bear writing and using
 
