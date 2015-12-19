@@ -1,3 +1,7 @@
+# DISCLAIMER: This page is not up to date!
+
+Just speak with us at https://gitter.im/coala-analyzer/coala if you want to know where we're headed.
+
 Current Projects
 ================
 
