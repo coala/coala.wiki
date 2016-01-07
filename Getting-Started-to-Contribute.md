@@ -1,4 +1,4 @@
-This page describes the first steps to doing a contribution. It is mainly targeted for students seeking to apply for a SoC. If you want to get started, please get in touch with lasse.schuirmann@gmail.com. If you have any questions, please do the same.
+This page describes the first steps to doing a contribution. It is mainly targeted for students seeking to apply for a SoC. If you want to get started, please get in touch with us on https://gitter.im/coala-analyzer/coala. If you have any questions, please do the same.
 
 # Finding out what coala is
 
@@ -21,7 +21,7 @@ If you think we could improve anything on our tutorial or getting started resour
  * Basic git knowledge is required. If you don't know about the basic usage of git, please read a tutorial.
  * Advanced git knowledge is useful. Some mandatory information about this is given below.
  * Python knowledge is highly recommended. Programming is done in python. If you don't know python yet, it's still time to get started because python is a very intuitive language.
- * Contact lasse.schuirmann@gmail.com and give him your github username so you can be added to a coala team to make you assignable to bugs.
+ * Contact @sils1297 on https://gitter.im/coala-analyzer/coala and give him your github username so you can be added to a coala team to make you assignable to bugs.
 
 # Getting Started
 
