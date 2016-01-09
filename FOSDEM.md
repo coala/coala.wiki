@@ -19,8 +19,6 @@ We have a stand for coala. We need:
  * Game
     * Where people can win something
     * SuperTuxKart with a coala? (@Makman2)
- * A release (@Makman2)
-    * Rework tutorials: bear writing and using
 
 # Who wants what
 
@@ -28,6 +26,7 @@ What/Who       |Lasse|Ana|Christian|Fabian|Mischa|
 ---------------|-----|---|---------|------|------|
 Shirt (Size)   |M    |   |         |XL    |L     |
 Business Cards |yes  |   |         |no    |no    |
+
 # Timetable
 
 Time/Person      |Lasse|Ana|Christian|Fabian|
