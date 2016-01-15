@@ -22,6 +22,8 @@ We have a stand for coala. We need:
 
 # Who wants what
 
+If you're not at FOSDEM, not living in/near hamburg and want the shirt shipped directly to you, please add your address to "Needs extra shipping" or add "yes" and send the address to lasse.schuirmann@gmail.com for privacy reasons.
+
 What/Who            |Lasse|Ana|Christian|Fabian|Mischa|
 --------------------|-----|---|---------|------|------|
 Shirt (Size)        |M    |M  |M        |XL    |L     |
