@@ -22,10 +22,14 @@ We have a stand for coala. We need:
 
 # Who wants what
 
-What/Who       |Lasse|Ana|Christian|Fabian|Mischa|
----------------|-----|---|---------|------|------|
-Shirt (Size)   |M    |M   |M        |XL    |L     |
-Business Cards |yes  |no   |no       |no    |no    |
+What/Who            |Lasse|Ana|Christian|Fabian|Mischa|
+--------------------|-----|---|---------|------|------|
+Shirt (Size)        |M    |M  |M        |XL    |L     |
+Business Cards      |yes  |no |no       |no    |no    |
+Needs extra shipping|no   |no |no       |no    |no    |
+At FOSDEM           |yes  |yes|yes      |yes   |no    |
+
+Shirts will be sponsored for FOSDEM attendees. Sponsored participants are expected to help out at the coala stand. Shirts will cost 17Eur for all other interested people.
 
 # Timetable
 
