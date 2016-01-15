@@ -31,7 +31,7 @@ Business Cards      |yes  |no |no       |no    |no    |
 Needs extra shipping|no   |no |no       |no    |no    |
 At FOSDEM           |yes  |yes|yes      |yes   |no    |
 
-Shirts will be sponsored for FOSDEM attendees. Sponsored participants are expected to help out at the coala stand. Shirts will cost 17Eur for all other interested people.
+Shirts will be sponsored for FOSDEM attendees. Sponsored participants are expected to help out at the coala stand. Shirts will cost 17Eur for all other interested people. The price may be higher if you need extra shipping.
 
 # Timetable
 
