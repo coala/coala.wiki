@@ -24,12 +24,12 @@ We have a stand for coala. We need:
 
 If you're not at FOSDEM, not living in/near hamburg and want the shirt shipped directly to you, please add your address to "Needs extra shipping" or add "yes" and send the address to lasse.schuirmann@gmail.com for privacy reasons.
 
-What/Who            |Lasse|Ana|Christian|Fabian|Mischa|
---------------------|-----|---|---------|------|------|
-Shirt (Size)        |M    |M  |M        |XL    |L     |
-Business Cards      |yes  |no |no       |no    |no    |
-Needs extra shipping|no   |no |no       |no    |no    |
-At FOSDEM           |yes  |yes|yes      |yes   |no    |
+What/Who            |Lasse|Ana|Christian|Fabian|Mischa|Max|
+--------------------|-----|---|---------|------|------|---|
+Shirt (Size)        |M    |M  |M        |XL    |L     |S  |
+Business Cards      |yes  |no |no       |no    |no    |no |
+Needs extra shipping|no   |no |no       |no    |no    |no |
+At FOSDEM           |yes  |yes|yes      |yes   |no    |no |
 
 Shirts will be sponsored for FOSDEM attendees. Sponsored participants are expected to help out at the coala stand. Shirts will cost 17Eur for all other interested people. The price may be higher if you need extra shipping.
 
