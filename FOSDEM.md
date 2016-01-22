@@ -1,3 +1,24 @@
+TASKLIST
+--------
+
+- [ ] print flyers (ongoing, @cw1)
+- [ ] buy softdrinks, 24 bottles (@fneu)
+- [ ] print softdrink stickers, 24 pc (@cw1)
+- [ ] buy beer, ~90 bottles (@fneu)
+- [ ] print beer stickers, ~90 pc (@cw1)
+- [ ] get shirts and business cards to @fneu (@sils1297, @fneu)
+- [x] we need a car (@fneu)
+- [x] design shirts (@sils1297 with help)
+- [x] print shirts (@sils1297)
+- [x] design business cards (@sils1297)
+- [x] print business cards (@sils1297)
+- [x] design flyers (@cw1, @sils1297)
+- [x] design beer stickers (@sils1297, Vivi)
+- [x] design softdrink stickers (@sils1297, Vivi)
+
+Stuff
+-----
+
 We have a stand for coala. We need:
 
  * Information flyers
