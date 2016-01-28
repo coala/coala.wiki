@@ -1,5 +1,13 @@
 Please see also https://github.com/coala-analyzer/coala/wiki/Writing-a-Thesis-with-coala . The student is expected to work out a full project proposal in cooperation with us. Any application without prior contribution to coala cannot be evaluated and will be rejected.
 
+## Settings Guessing
+
+TODO
+
+## Result Confidence
+
+TODO, might be a rather small thing - add something?
+
 ## Documentation Tests
 
 **Possible mentor(s)**: @sils1297
