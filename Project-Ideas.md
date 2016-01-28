@@ -1,6 +1,6 @@
 Please see also https://github.com/coala-analyzer/coala/wiki/Writing-a-Thesis-with-coala .
 
-# Documentation
+## Documentation
 
 Possible mentor: @sils1297
 
@@ -12,20 +12,20 @@ coala needs user documentation. This includes mainly:
 
 This project is not suited for a GSoC since it isn't mainly about actual code.
 
-# coala git integration
+## coala git integration
 
 Possible mentor: @sils1297
 Possible co-mentor: @fneu
 
 This allows to run coala over a commit or the current changes. Ideally support for hg and others may be added later. Take inspiration from git-lint.
 
-# Extend linter integration
+## Extend linter integration
 
 Possible mentors: @sils1297, @AbdealiJK, @Makman2
 
 A very easy way to cover a broad spectrum of analysis routines is wrapping linters into coala. Currently we have a `Lint` and a `CorrectionBasedBear` class that need to be merged into one more powerful class. Based on that a selection of linters can be implemented rapidly without any big time effort.
 
-# Generic Spacing Correction
+## Generic Spacing Correction
 
 Possible mentors: @Makman2, @sils1297
 
@@ -47,3 +47,19 @@ is fairly simple and Matlab/Octave specific but shows a feasible approach that
 can be extended) and the SpaceConsistencyBear (that shows how easy we make
 tab/spaces handling for you). The PEP8Bear/autoflake/flake is an example how a
 more sophisticated algorithm specific to a programming language might work.
+
+# Google Summer of Code 2015 (under GNOME)
+
+## Gedit code-analysis plugin using coala
+
+ * **Student**: @AbdealiJK
+ * **Mentor**: @sils1297
+
+The aim of the project is to make a plugin for gedit which can do static analysis on code and make these visible to the user (and if possible, auto-correct). coala, the code-analysis application provides a framework for static analysis along with modularized analyzers called bears. In the project, coala will be extended to support dbus outputs and gedit-code-assistance will be configured to allow coala as an additional backend.
+
+## GNOME GUI for coala
+
+ * **Student**: @Udayan12167
+ * **Mentor**: @sils1297
+
+“coala is a simple COde AnaLysis Application. Its goal is to make static code analysis easy while remaining completely modular and therefore extendable and language independent”. The goal of my proposal is to implement a GUI for coala and presents an easy to use interface to the user. It has the ability to make coala configuration files to trigger runs using them. It will also show the logs. It will be implemented using PyGTK3.
