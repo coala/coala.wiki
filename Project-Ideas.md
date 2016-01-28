@@ -1,16 +1,14 @@
 Please see also https://github.com/coala-analyzer/coala/wiki/Writing-a-Thesis-with-coala .
 
-## Documentation
+## Documentation Tests
 
 **Possible mentor(s)**: @sils1297
 
-coala needs user documentation. This includes mainly:
+coala needs documentation tests. This project includes mainly the following tasks:
 
- * Addition of man pages (https://github.com/coala-analyzer/coala/issues/68)
- * Addition of more in-code documentation (https://github.com/coala-analyzer/coala/issues/182)
- * Finding a way to get some in-code documentation translated (https://github.com/coala-analyzer/coala/issues/191)
-
-This project is not suited for a GSoC since it isn't mainly about actual code.
+ * Proper installation of manpage
+ * Switching to PyTest and using doctest
+ * Move existing tests to documentation tests to remove redundancy
 
 ## coala git integration
 
@@ -22,7 +20,7 @@ This allows to run coala over a commit or the current changes. Ideally support f
 
 **Possible mentor(s)**: @sils1297, @AbdealiJK, @Makman2
 
-A very easy way to cover a broad spectrum of analysis routines is wrapping linters into coala. Currently we have a `Lint` and a `CorrectionBasedBear` class that need to be merged into one more powerful class. Based on that a selection of linters can be implemented rapidly without any big time effort.
+A very easy way to cover a broad spectrum of analysis routines is wrapping linters into coala. Currently we have a `Lint` and a `CorrectionBasedBear` class that need to be merged into one more powerful class. Based on that a selection of linters can be implemented rapidly without any big time effort. This project proposal should contain a concrete list of linters that are wrapped and include the merge of `Lint` and `CorrectionBasedBear`.
 
 ## Generic Spacing Correction
 
@@ -46,6 +44,8 @@ is fairly simple and Matlab/Octave specific but shows a feasible approach that
 can be extended) and the SpaceConsistencyBear (that shows how easy we make
 tab/spaces handling for you). The PEP8Bear/autoflake/flake is an example how a
 more sophisticated algorithm specific to a programming language might work.
+
+This project might be combinable with a thesis or research work.
 
 # Google Summer of Code 2015 (under GNOME)
 
