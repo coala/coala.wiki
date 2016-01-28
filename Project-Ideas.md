@@ -12,7 +12,12 @@ Please design your project in a way that you have multiple checkpoints. We'd lik
 
 ## Settings Guessing
 
-TODO
+**Possible mentor(s)**: @sils1297, @Makman2
+
+In the future we want coala to guess several things automatically to provide a neat out of the box analysis functionality:
+
+ * Languages used
+ * Certain settings, like indentation; tabs/spaces; ... (per language)
 
 ## Result Confidence
 
