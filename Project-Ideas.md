@@ -16,6 +16,17 @@ coala needs documentation tests. This project includes mainly the following task
 
 This allows to run coala over a commit or the current changes. Ideally support for hg and others may be added later. Take inspiration from git-lint.
 
+## New Bear Design
+
+**Possible mentor(s)**: @sils1297 (co mentors: @Makman2, @fneu)
+
+This project features the implementation of the decorator based bear design to make creation of algorithms even easier. (https://github.com/coala-analyzer/coala/issues/933) This includes the simplification of core parts of coala.
+
+Partial proposals of this project might be possible but won't be rewarded with the bonus.
+
+**Requirements:** Any student approved for this project will have to work closely together with us. It is required to at least fix a medium difficulty bug for the application to be accepted.
+**Bonus:** The new bear design has a 110$ bounty that will be paid if the student completes the project in addition to any support from Google.
+
 ## Extend linter integration
 
 **Possible mentor(s)**: @sils1297, @AbdealiJK, @Makman2
