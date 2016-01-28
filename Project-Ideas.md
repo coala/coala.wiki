@@ -2,7 +2,7 @@ Please see also https://github.com/coala-analyzer/coala/wiki/Writing-a-Thesis-wi
 
 ## Documentation
 
-Possible mentor: @sils1297
+**Possible mentor(s)**: @sils1297
 
 coala needs user documentation. This includes mainly:
 
@@ -14,20 +14,19 @@ This project is not suited for a GSoC since it isn't mainly about actual code.
 
 ## coala git integration
 
-Possible mentor: @sils1297
-Possible co-mentor: @fneu
+**Possible mentor(s)**: @sils1297 (co mentor: @fneu)
 
 This allows to run coala over a commit or the current changes. Ideally support for hg and others may be added later. Take inspiration from git-lint.
 
 ## Extend linter integration
 
-Possible mentors: @sils1297, @AbdealiJK, @Makman2
+**Possible mentor(s)**: @sils1297, @AbdealiJK, @Makman2
 
 A very easy way to cover a broad spectrum of analysis routines is wrapping linters into coala. Currently we have a `Lint` and a `CorrectionBasedBear` class that need to be merged into one more powerful class. Based on that a selection of linters can be implemented rapidly without any big time effort.
 
 ## Generic Spacing Correction
 
-Possible mentors: @Makman2, @sils1297
+**Possible mentor(s)**: @Makman2, @sils1297
 
 The goal of this project is to create and implement an algorithm that is
 configurable to various algorithms that figures out the right indentation
