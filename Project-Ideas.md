@@ -23,6 +23,12 @@ In the future we want coala to guess several things automatically to provide a n
 
 TODO, might be a rather small thing - add something?
 
+## Decentralizing Bears
+
+**Possible mentor(s)**: @AbdealiJK
+
+Currently coala holds all bears in the central repository. This results in a lot of dependencies for the coala project. The goal of this project is to move out bears into own repositories and PyPI packages. Part of that is setting up continuous integration and release automation so those can be managed easily.
+
 ## Documentation Tests
 
 **Possible mentor(s)**: @sils1297
