@@ -12,7 +12,7 @@ Please design your project in a way that you have multiple checkpoints. We'd lik
 
 ## Settings Guessing
 
-**Possible mentor(s)**: @sils1297, @Makman2
+**Possible mentor(s)**: @Makman2
 
 In the future we want coala to guess several things automatically to provide a neat out of the box analysis functionality:
 
@@ -64,7 +64,7 @@ A very easy way to cover a broad spectrum of analysis routines is wrapping linte
 
 ## Generic Spacing Correction
 
-**Possible mentor(s)**: @Makman2, @sils1297
+**Possible mentor(s)**: @Makman2
 
 The goal of this project is to create and implement an algorithm that is
 configurable to various algorithms that figures out the right indentation
