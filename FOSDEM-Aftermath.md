@@ -2,7 +2,7 @@
 
 - 3 T Shirts
 - 60 Flyers
-- 60 Bottles of beer
+- 60 Bottles of beer, ASTRA
 - 12 bottles of cola
 - Fabian's business cards
 - 2 great monitors, showing the coala-analyzer.org website, one for us, one for the viewers - mirrored
@@ -13,12 +13,15 @@
 - The cup was great! People can donate without anyone looking at the amount, people can give 20 and take out 10.
 - Having two mirrored huge and good widescreens was awesome!
 - Having business cards for technical people that want to continue discussions with a particular person was awesome.
+- ASTRA beer was fine. Good with the stickers.
+- 60 bottles were just about right.
 
 # What can be improved
 
 - Not enough flyers! At least print 200pc.
 - We had no stickers. Everybody wants those!
 - Not enough T Shirts. There is demand for this, we should buy more and offer them over multiple conferences in various sizes. People seem to like it too.
+- Way more coke (maybe double or triple?) and maybe partly sprite or something; it was all gone very fast on only one day.
 
 # TODO:
 
