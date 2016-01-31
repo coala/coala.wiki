@@ -6,6 +6,7 @@
 - 12 bottles of cola
 - Fabian's business cards
 - 2 great monitors, showing the coala-analyzer.org website
+- A cup to collect donations
 
 # TODO:
 
