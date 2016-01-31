@@ -8,6 +8,10 @@
 - 2 great monitors, showing the coala-analyzer.org website
 - A cup to collect donations
 
+# What was good
+
+- The cup was great! People can donate without anyone looking at the amount, people can give 20 and take out 10.
+
 # TODO:
 
 - [ ] Write down what we had, what was enough/not enough
