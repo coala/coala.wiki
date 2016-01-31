@@ -18,6 +18,7 @@
 
 - Not enough flyers! At least print 200pc.
 - We had no stickers. Everybody wants those!
+- Not enough T Shirts. There is demand for this, we should buy more and offer them over multiple conferences in various sizes. People seem to like it too.
 
 # TODO:
 
