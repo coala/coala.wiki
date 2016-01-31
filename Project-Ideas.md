@@ -10,6 +10,10 @@ Please design your project in a way that you have multiple checkpoints. We'd lik
 
 # Google Summer of Code 2016 - Possible Projects
 
+## Jenkins Plugin
+
+TODO
+
 ## Settings Guessing
 
 **Possible mentor(s)**: @Makman2
