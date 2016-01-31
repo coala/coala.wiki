@@ -15,6 +15,7 @@
 - Having business cards for technical people that want to continue discussions with a particular person was awesome.
 - ASTRA beer was fine. Good with the stickers.
 - 60 bottles were just about right.
+- The beer/donation system was neat. People liked it and usually paid way more than needed.
 - Flyers have the gitter channel.
 
 # What can be improved
