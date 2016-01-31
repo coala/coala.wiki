@@ -1,13 +1,14 @@
 # What we had
 
-- 3 T Shirts
+- 3 normal T Shirts to give away for donations from 15 euros upwards
 - 60 Flyers
-- 60 Bottles of beer, ASTRA
-- 12 bottles of cola
+- 60 Bottles of beer, ASTRA, for *any* donation
+- 12 bottles of cola, for *any* donation
 - Fabian's business cards
 - 2 great monitors, showing the coala-analyzer.org website, one for us, one for the viewers - mirrored
 - A standalone PC without wifi
 - A cup to collect donations
+- Long sleeved shirts for us
 
 # What was good
 
@@ -18,6 +19,7 @@
 - 60 bottles were just about right.
 - The beer/donation system was neat. People liked it and usually paid way more than needed.
 - Flyers have the gitter channel.
+- Long sleeved shirts! It was cold and they are long sleeved so everything was exactly right :)
 
 # What can be improved
 
