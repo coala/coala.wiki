@@ -6,6 +6,7 @@
 - 12 bottles of cola
 - Fabian's business cards
 - 2 great monitors, showing the coala-analyzer.org website, one for us, one for the viewers - mirrored
+- A standalone PC without wifi
 - A cup to collect donations
 
 # What was good
@@ -25,6 +26,7 @@
 - We had no stickers. Everybody wants those!
 - Not enough T Shirts. There is demand for this, we should buy more and offer them over multiple conferences in various sizes. People seem to like it too.
 - Way more coke (maybe double or triple?) and maybe partly sprite or something; it was all gone very fast on only one day.
+- The PC had no wifi, we bridged it with a laptop but that was always shaky and when @sils1297 did the talk the laptop was gone.
 
 # TODO:
 
