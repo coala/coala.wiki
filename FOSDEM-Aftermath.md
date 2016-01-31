@@ -15,10 +15,12 @@
 - Having business cards for technical people that want to continue discussions with a particular person was awesome.
 - ASTRA beer was fine. Good with the stickers.
 - 60 bottles were just about right.
+- Flyers have the gitter channel.
 
 # What can be improved
 
 - Not enough flyers! At least print 200pc.
+- Flyers do not have the website! That's missing.
 - We had no stickers. Everybody wants those!
 - Not enough T Shirts. There is demand for this, we should buy more and offer them over multiple conferences in various sizes. People seem to like it too.
 - Way more coke (maybe double or triple?) and maybe partly sprite or something; it was all gone very fast on only one day.
