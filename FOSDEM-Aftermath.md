@@ -14,6 +14,11 @@
 - Having two mirrored huge and good widescreens was awesome!
 - Having business cards for technical people that want to continue discussions with a particular person was awesome.
 
+# What can be improved
+
+- Not enough flyers! At least print 200pc.
+- We had no stickers. Everybody wants those!
+
 # TODO:
 
 - [ ] Write down what we had, what was enough/not enough
