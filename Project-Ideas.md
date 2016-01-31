@@ -12,7 +12,9 @@ Please design your project in a way that you have multiple checkpoints. We'd lik
 
 ## Jenkins Plugin
 
-TODO
+**Possible mentor(s)**: @fneu
+
+Jenkins has some neat way to show code analysis results - let's use that to provide Jenkins users an awesome usability!
 
 ## Settings Guessing
 
