@@ -12,6 +12,7 @@
 
 - The cup was great! People can donate without anyone looking at the amount, people can give 20 and take out 10.
 - Having two mirrored huge and good widescreens was awesome!
+- Having business cards for technical people that want to continue discussions with a particular person was awesome.
 
 # TODO:
 
