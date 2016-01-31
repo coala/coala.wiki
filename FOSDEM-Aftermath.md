@@ -5,12 +5,13 @@
 - 60 Bottles of beer
 - 12 bottles of cola
 - Fabian's business cards
-- 2 great monitors, showing the coala-analyzer.org website
+- 2 great monitors, showing the coala-analyzer.org website, one for us, one for the viewers - mirrored
 - A cup to collect donations
 
 # What was good
 
 - The cup was great! People can donate without anyone looking at the amount, people can give 20 and take out 10.
+- Having two mirrored huge and good widescreens was awesome!
 
 # TODO:
 
