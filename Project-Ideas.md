@@ -93,11 +93,15 @@ more sophisticated algorithm specific to a programming language might work.
 
 This project might be combinable with a thesis or research work.
 
-## coala Plugins
+## coala and GNOME Builder
 
 **Possible mentor(s)**: @AbdealiJK, @sils1297 (possible co mentored by Christian Hergert from GNOME)
 
 coala has plugins for gedit, sublime and atom. We'd like to extend this selection. One important thing is the GNOME builder integration that has to be and can be done properly (with settings via some UI, there's an API for that.) This project might be done in cooperation with GNOME and result in a better plugin API for GNOME Builder in which case it will be co mentored by the creator of Builder.
+
+## coala Plugins
+
+This project would need to implement several plugins for several linters. Ideally that list should include vim, IntelliJ/PyCharm/.... Part of this project would be coming up with an efficient strategy to make sure all linters are tested and maintained properly.
 
 # Google Summer of Code 2015 (under GNOME)
 
