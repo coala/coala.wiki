@@ -112,7 +112,7 @@ coala has plugins for gedit, sublime and atom. We'd like to extend this selectio
 
 ## coala Plugins
 
-This project would need to implement several plugins for several linters. Ideally that list should include vim, IntelliJ/PyCharm/.... Part of this project would be coming up with an efficient strategy to make sure all linters are tested and maintained properly.
+This project would need to implement several plugins for several editors. Ideally that list should include vim, IntelliJ/PyCharm/, eclipse.... Part of this project would be coming up with an efficient strategy to make sure all linters are tested and maintained properly.
 
 # Google Summer of Code 2015 (under GNOME)
 
