@@ -10,6 +10,17 @@ Please design your project in a way that you have multiple checkpoints. We'd lik
 
 # Google Summer of Code 2016 - Possible Projects
 
+## Improve Diff Handling
+
+**Possible mentor(s)**: @sils1297, co-mentor @AbdealiJK for the Plugins and @Udayan12167 for the GUI
+
+We want the bears to be able to submit:
+
+ * Multiple possible patches for one problem
+ * Patch generators for one problem (e.g. ask the user for a new variable name, generate renaming patch for that)
+
+That needs some concept (to be worked out for the proposal together with us), implementation in the core infrastructure (the main part) and adaption of editor plugins (if needed) and the GUI (if needed).
+
 ## Jenkins Plugin
 
 **Possible mentor(s)**: @fneu
