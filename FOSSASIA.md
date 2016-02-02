@@ -19,10 +19,9 @@ This talk features a short introduction into the thoughts behind coala, its abil
 
 ## Stand
 
-- Demonstration of our main product coala.
-- Demonstration of coala-analyzer plugin for gEdit/Atom/Sublime.
+- Demonstration of coala. (At least laptops will be available for that, possibly neat screens if transport/local contacts can be arranged)
 - T Shirts to give away for donations.
-- Flyers.
+- Flyers, Business Cards and Stickers.
 - Bottles of beer, for *any* donation. (Beer sticker design at https://github.com/coala-analyzer/coala-artwork/tree/master/artwork/drinks)
 - Bottles of cola, for *any* donation. (cola sticker design at https://github.com/coala-analyzer/coala-artwork/tree/master/artwork/drinks)
 - A cup to collect donations.
