@@ -30,5 +30,5 @@ This talk features a short introduction into the thoughts behind coala, its abil
 
 What/Who                |Udayan |Ana                |Ankit    |Andrei  |
 ------------------------|-------|-------------------|---------|--------|
-Shirt (Size, Long/Short)|       |M (already has one)|         |        |
+Shirt Size              |       |M (already has one)|         |        |
 Business Cards          |       |                   |         |        |
