@@ -22,6 +22,6 @@ This talk features a short introduction into the thoughts behind coala, its abil
 - Demonstration of coala. (At least laptops will be available for that, possibly neat screens if transport/local contacts can be arranged)
 - T Shirts to give away for donations.
 - Flyers, Business Cards and Stickers.
-- Bottles of beer, for *any* donation. (Beer sticker design at https://github.com/coala-analyzer/coala-artwork/tree/master/artwork/drinks)
-- Bottles of cola, for *any* donation. (cola sticker design at https://github.com/coala-analyzer/coala-artwork/tree/master/artwork/drinks)
+- Bottles of beer, for *any* donation. (Beer sticker design at https://github.com/coala-analyzer/coala-artwork/tree/master/artwork/drinks) FOSDEM experience has shown that 60 bottles are a nice amount.
+- Bottles of cola, for *any* donation. (cola sticker design at https://github.com/coala-analyzer/coala-artwork/tree/master/artwork/drinks) FOSDEM experience has shown that we want 30 or more, 12 were way too few even for one day.
 - A cup to collect donations.
