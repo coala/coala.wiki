@@ -25,3 +25,10 @@ This talk features a short introduction into the thoughts behind coala, its abil
 - Bottles of beer, for *any* donation. (Beer sticker design at https://github.com/coala-analyzer/coala-artwork/tree/master/artwork/drinks) FOSDEM experience has shown that 60 bottles are a nice amount.
 - Bottles of cola, for *any* donation. (cola sticker design at https://github.com/coala-analyzer/coala-artwork/tree/master/artwork/drinks) FOSDEM experience has shown that we want 30 or more, 12 were way too few even for one day.
 - A cup to collect donations.
+
+### T Shirts
+
+What/Who                |Udayan |Ana                |Ankit    |Andrei  |
+------------------------|-------|-------------------|---------|--------|
+Shirt (Size, Long/Short)|       |M (already has one)|         |        |
+Business Cards          |       |                   |         |        |
