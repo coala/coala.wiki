@@ -1,11 +1,13 @@
-# List of Confirmed Attendees
+# FOSSASIA 2016
+
+## List of Confirmed Attendees
 
 Please only put in your name here if you intend to help out promoting coala.
 
 - @Udayan12167
 - @ankitstarski
 
-# Representing coala
+## Representing coala
 
 @Udayan12167 will do a talk if approved. We will try to set up a stand if approved.
 
@@ -17,4 +19,10 @@ This talk features a short introduction into the thoughts behind coala, its abil
 
 ## Stand
 
-TODO: Planning
+- Demonstration of our main product coala-analyzer.
+- Demonstration of coala-analyzer plugin for gEdit.
+- T Shirts to give away for donations.
+- Flyers.
+- Bottles of beer, for *any* donation.
+- Bottles of cola, for *any* donation.
+- A cup to collect donations.
