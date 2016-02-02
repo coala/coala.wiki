@@ -1,6 +1,6 @@
 # What we had
 
-- 3 normal T Shirts to give away for donations from 15 euros upwards
+- 3 normal coala T Shirts to give away for donations from 15 euros upwards
 - 60 Flyers
 - 60 Bottles of beer, ASTRA, for *any* donation
 - 12 bottles of cola, for *any* donation
@@ -8,7 +8,9 @@
 - 2 great monitors, showing the coala-analyzer.org website, one for us, one for the viewers - mirrored
 - A standalone PC without wifi
 - A cup to collect donations
-- Long sleeved shirts for us
+- Long sleeved coala shirts for us
+- Laptops
+- Lots of cables
 
 # What was good
 
@@ -29,9 +31,3 @@
 - Not enough T Shirts. There is demand for this, we should buy more and offer them over multiple conferences in various sizes. People seem to like it too.
 - Way more coke (maybe double or triple?) and maybe partly sprite or something; it was all gone very fast on only one day.
 - The PC had no wifi, we bridged it with a laptop but that was always shaky and when @sils1297 did the talk the laptop was gone.
-
-# TODO:
-
-- [ ] Write down what we had, what was enough/not enough
-- [ ] Blog post about the release
-- [ ] Guide to do a stand at any conference
