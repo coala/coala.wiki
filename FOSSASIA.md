@@ -11,7 +11,9 @@ Please only put in your name here if you intend to help out promoting coala.
 
 ## Talk
 
-TODO: Abstract here
+coala provides an abstraction for static code analysis that is useful while still applicable to any text based language. It also provides a convenient user interface which takes away a lot of common tasks from the developer. In this process coala makes research available for production use. coala also facilitates people entering the world of open source by providing them valuable feedback on coding standards and formatting.
+
+This talk features a short introduction into the thoughts behind coala, its ability to speed up research as well as increase productivity and a demonstration of our command line and other interfaces.
 
 ## Stand
 
