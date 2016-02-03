@@ -4,9 +4,12 @@ Please see also https://github.com/coala-analyzer/coala/wiki/Writing-a-Thesis-wi
 
 ## Working out a Proposal
 
-Please follow our proposal template. All fields are required if not explicitly indicated otherwise:
+Please design your project in a way that you have multiple checkpoints. We'd like you to specify at least three partial goals so if something goes wrong your project does not fail completely.
 
-```
+Please follow our proposal template. All fields are required if not explicitly indicated otherwise.
+
+### Template
+
 First Name:
 Last Name:
 E-Mail Adress:
@@ -41,9 +44,6 @@ Please list and explain other relevant projects you have worked on previously an
 List all other time commitments (university, exams, research, another job, planned vacation, etc.) overlapping with any part of the GSoC. If we find out that you are pursuing other commitments without notifying us to your best knowledge you will be failed:
 
 [1] You will be invited either to GUADEC and possibly another local event.
-```
-
-Please design your project in a way that you have multiple checkpoints. We'd like you to specify at least three partial goals so if something goes wrong your project does not fail completely.
 
 # Google Summer of Code 2016 - Possible Projects
 
