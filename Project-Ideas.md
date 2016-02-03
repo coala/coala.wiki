@@ -1,6 +1,6 @@
 # Things to Know Before Applying
 
-Please see also https://github.com/coala-analyzer/coala/wiki/Writing-a-Thesis-with-coala . The student is expected to work out a full project proposal in cooperation with us. Any application without prior contribution to coala cannot be evaluated and will be rejected.
+Please see also https://github.com/coala-analyzer/coala/wiki/Writing-a-Thesis-with-coala . The student is expected to work out a full project proposal in cooperation with us, especially the mentor. Any application without prior contribution to coala cannot be evaluated and will be rejected.
 
 ## Working out a Proposal
 
