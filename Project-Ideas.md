@@ -50,7 +50,8 @@ previously and what knowledge you have gained though working on them:
 
 List all other time commitments (university, exams, research, another job, planned
 vacation, etc.) overlapping with any part of the GSoC. If we find out that you are
-pursuing other commitments without notifying us to your best knowledge you will be failed:
+pursuing other commitments without notifying us to your best knowledge you will be
+failed:
 
 [1] You will be invited either to GUADEC and possibly another local event.
 ```
