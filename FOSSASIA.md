@@ -7,6 +7,11 @@ Please only put in your name here if you intend to help out promoting coala.
 - @Udayan12167
 - @ankitstarski
 
+Possibly helping:
+
+- @andreimacavei
+- @sudheesh001
+
 ## Representing coala
 
 @Udayan12167 will do a talk if approved. We will try to set up a stand if approved.
