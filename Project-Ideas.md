@@ -10,6 +10,7 @@ Please follow our proposal template. All fields are required if not explicitly i
 
 ### Template
 
+```
 First Name:
 Last Name:
 E-Mail Adress:
@@ -21,29 +22,38 @@ Twitter (optional):
 Country:
 City:
 
-Academic background, including university, major, and expected or achieved graduation date for any degree you have or are pursuing:
+Academic background, including university, major, and expected or
+achieved graduation date for any degree you have or are pursuing:
+
 Possible mentor for this project proposal:
 
 Please describe the ultimate goal for your proposal:
 
 Please describe why you are the right person to work on this particular project:
 
-Please describe how you plan to achieve your project goal. Provide a schedule with dates and important milestones, preferably in two week increments:
+Please describe how you plan to achieve your project goal. Provide a schedule
+with dates and important milestones, preferably in two week increments:
 
-Will you be able and willing to attend a conference in the EU around August [1] sponsorship, at least partially, will be provided:
+Will you be able and willing to attend a conference in the EU around August [1]
+sponsorship, at least partially, will be provided:
 
 Please describe what you can show after working on the project for two months [1]:
 
-Please list links to your Open Source contributions to coala and other projects, not necessarily on GitHub:
+Please list links to your Open Source contributions to coala and other
+projects, not necessarily on GitHub:
 
 - https://github.com/coala-analyzer/coala/commits/master?author=YOUR_USER_NAME
 - ...
 
-Please list and explain other relevant projects you have worked on previously and what knowledge you have gained though working on them:
+Please list and explain other relevant projects you have worked on
+previously and what knowledge you have gained though working on them:
 
-List all other time commitments (university, exams, research, another job, planned vacation, etc.) overlapping with any part of the GSoC. If we find out that you are pursuing other commitments without notifying us to your best knowledge you will be failed:
+List all other time commitments (university, exams, research, another job, planned
+vacation, etc.) overlapping with any part of the GSoC. If we find out that you are
+pursuing other commitments without notifying us to your best knowledge you will be failed:
 
 [1] You will be invited either to GUADEC and possibly another local event.
+```
 
 # Google Summer of Code 2016 - Possible Projects
 
