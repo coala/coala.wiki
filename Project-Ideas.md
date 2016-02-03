@@ -21,21 +21,26 @@ City:
 Academic background, including university, major, and expected or achieved graduation date for any degree you have or are pursuing:
 Possible mentor for this project proposal:
 
-TODO REWORK EVERYTHING BELOW
- * What is the ultimate goal of your proposal?
- * What components/modules will the proposed work modify or create?
- * What benefits does your proposed work have for GNOME and its community?
- * Why are you the right person to work on this project?
- * How do you plan to achieve completion of your project?
-   * Please provide a schedule with dates and important milestones/deliverables (preferably in two week increments). 
- * What will be showable two months into the project [1]?
- * What are your past experiences with the open source world as a user and as a contributor?
-   * Please include a link to the committed code in the form https://git.gnome.org/browse/[MODULE]/log/?qt=author&q=[YOUR NAME] or to Bugzilla for the bugs you fixed for the GNOME module your proposal is related to.
-   * If available, please include links to any other code you wrote for GNOME or other open source projects.
- * What other relevant projects have you worked on previously and what knowledge you gained from working on them?
- * What other time commitments, such as school work, exams, research, another job, planned vacation, etc., will you have between May 25 and August 21? What are the dates for these commitments and how many hours a week do these commitments take?
+Please describe the ultimate goal for your proposal:
 
-[1] All students are invited to attend GUADEC, taking place in Gothenburg, Sweden on August 7-9, and present their project there.
+Please describe why you are the right person to work on this particular project:
+
+Please describe how you plan to achieve your project goal. Provide a schedule with dates and important milestones, preferably in two week increments:
+
+Will you be able and willing to attend a conference in the EU around August [1] sponsorship, at least partially, will be provided:
+
+Please describe what you can show after working on the project for two months [1]:
+
+Please list links to your Open Source contributions to coala and other projects, not necessarily on GitHub:
+
+- https://github.com/coala-analyzer/coala/commits/master?author=YOUR_USER_NAME
+- ...
+
+Please list and explain other relevant projects you have worked on previously and what knowledge you have gained though working on them:
+
+List all other time commitments (university, exams, research, another job, planned vacation, etc.) overlapping with any part of the GSoC. If we find out that you are pursuing other commitments without notifying us to your best knowledge you will be failed:
+
+[1] You will be invited either to GUADEC and possibly another local event.
 ```
 
 Please design your project in a way that you have multiple checkpoints. We'd like you to specify at least three partial goals so if something goes wrong your project does not fail completely.
