@@ -160,7 +160,17 @@ coala has plugins for gedit, sublime and atom. We'd like to extend this selectio
 
 ## coala Plugins
 
-This project would need to implement several plugins for several editors. Ideally that list should include vim, IntelliJ/PyCharm/, eclipse.... Part of this project would be coming up with an efficient strategy to make sure all linters are tested and maintained properly.
+This project would need to implement several plugins for several editors. Ideally that list should include vim, emacs, IntelliJ/PyCharm, eclipse, Notepad++ .... Part of this project would be coming up with an efficient strategy to make sure all linters are tested and maintained properly.
+
+## coala Website
+
+**Possible mentor(s)**: @AbdealiJK, @sils1297
+
+This project involved Design skills and front-end programming knowledge. It involves creating a static website for coala. First phase would involve ideating on a good design. Once the design is set we would decide on
+which frameworks to use and implement the design. 
+
+Languages : Core frontend languages - HTML, CSS, JS (Maybe coffeescript, Angular and Less also -
+but we're flexible about this.)
 
 # Google Summer of Code 2015 (under GNOME)
 
