@@ -172,6 +172,12 @@ which frameworks to use and implement the design.
 Languages : Core frontend languages - HTML, CSS, JS (Maybe coffeescript, Angular and Less also -
 but we're flexible about this.)
 
+## coala-html
+
+**Possible mentor(s)**: @AbdealiJK, @sils1297
+
+We currently have a lot of good methods to show results with coala-dbus, coala-ci, coala-json and coala-format. We not want an interactive html webpage which can show all of coala's results.
+
 # Google Summer of Code 2015 (under GNOME)
 
 ## Gedit code-analysis plugin using coala
