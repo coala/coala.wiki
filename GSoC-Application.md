@@ -17,3 +17,28 @@ This has always been a major goal of the coala community.  We are continuously i
 1. coala has a strict review process. The mentor is required to fully review the contributions of his student and guide him until it's ready to be merged. Without the contribution merged the student cannot pass the GSoC.
 2. We require mentors to hold weekly meetings with the students to check the progress.
 3. Students will be made aware that at any point in time several of the administrators are available to deal with any mentor related problems they have.
+
+# How will you help your students stay on schedule to complete their projects?
+
+1. No project will be accepted until the student has submitted a proper contribution. This is important as students are definitely aware of our review process and of what all is needed in order to get a contribution accepted. Thus, ugly surprises on mentor or student side can be avoided.
+2. Weekly mentor/student meetings will be hold to check the progress regularly and deal with problems early.
+3. We advise students to set several milestones to their project. If unforeseen problems occur, the mentor can evaluate if a break of the schedule is rectified. If this is the case the plan can be changed accordingly and due to the milestones a meaningful contribution can be done.
+4. The students blogs are aggregated on http://planet.coala-analyzer.org/ so their progress is visible publically. Blog posts are required every two weeks as this has proven to be useful for GNOME.
+
+# How will you get your students involved in your community during GSoC?
+
+1. Most conversations happen in the community wide gitter channel.
+2. Students will be invited to a conference during GSoC. This is awesome for both parties and in our experience highly increases the motivation and fun.
+3. Biweekly blog posts are required and aggregated.
+4. All contributions will be automatically and immediately released as development versions which leads to high satisfaction.
+
+# How will you keep students involved with your community after GSoC?
+
+1. The students blogs are continued to be aggregated on http://planet.coala-analyzer.org/
+2. Mentors and students are encouraged to continue working together.
+3. Students are encouraged and if possible funded to visit conferences to represent coala (we actually have this case right now with a few GSoC students which have funding - thanks to Google)
+4. coala provides several research relevant topics. The coala community has worked together with universities in the past and supports students writing a coala related thesis through code reviews and other assistance. See https://github.com/coala-analyzer/coala/wiki/Writing-a-Thesis-with-coala#benefits for more information.
+
+# Has your org been accepted as a mentoring org in Google Summer of Code before?
+
+No (selected)
