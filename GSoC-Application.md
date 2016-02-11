@@ -54,3 +54,11 @@ Alexandre Franke <afranke@gnome.org>, current GSoC administrator for GNOME and G
 # Are you part of a foundation/umbrella organization?
 
 No (selected)
+
+# What year was your project started?
+
+2013
+
+# Anything else we should know (optional)?
+
+Although coala is not directly part of GNOME it acted as an umbrella organization last year for us. Under the GNOME umbrella, we mentored two students last year while both projects were completed successfully and both students are still active and maintainers of subprojects of coala. (As such, although we are a new organization, we are aware of the time proper mentoring takes.) As the project grows up, it is important for us to get independent from GNOME.
