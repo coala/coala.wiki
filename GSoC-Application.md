@@ -30,7 +30,7 @@ This has always been a major goal of the coala community.  We are continuously i
 1. Most conversations happen in the community wide gitter channel.
 2. Students will be invited to a conference during GSoC (for example GUADEC). This is awesome for both parties and in our experience highly increases the motivation and fun.
 3. Biweekly blog posts are required and aggregated.
-4. All contributions will be automatically and immediately released as development versions which leads to high satisfaction.
+4. All contributions will be automatically and immediately released as development versions which leads to high motivation.
 
 # How will you keep students involved with your community after GSoC?
 
