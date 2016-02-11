@@ -72,3 +72,17 @@ https://groups.google.com/forum/#!forum/coala-devel
 ## General Email
 
 lasse.schuirmann@gmail.com
+
+# Links
+
+## Google+ URL
+
+None given.
+
+## Twitter URL
+
+https://twitter.com/coala_analyzer
+
+## Blog URL
+
+http://planet.coala-analyzer.org/
