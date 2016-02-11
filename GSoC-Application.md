@@ -42,3 +42,15 @@ This has always been a major goal of the coala community.  We are continuously i
 # Has your org been accepted as a mentoring org in Google Summer of Code before?
 
 No (selected)
+
+# If your org has applied for GSoC before but not been accepted, select the years:
+
+None selected.
+
+# If you are a new organization to GSoC, is there a Google employee or previously participating organization who will vouch for you? If so, please enter their name, contact email, and relationship to your organization. (optional)
+
+Alexandre Franke <afranke@gnome.org>, current GSoC administrator for GNOME and GSoC administrator together with our current GSoC administrator (Lasse Schuirmann) for GNOME last year.
+
+# Are you part of a foundation/umbrella organization?
+
+No (selected)
