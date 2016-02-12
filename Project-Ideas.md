@@ -177,6 +177,16 @@ needs to be done next is:
 This project can be extended to other documentation related stuff, like grammar
 checking etc.
 
+## Writing bears with different programming languages
+
+Currently bears (our analysis routines) can only be written in Python. For
+performance reasons it would be worth allowing to write them C or even other
+languages, so everyone that is familiar with his/her language he/she doesn't
+need to switch to Python.
+
+
+
+
 ## coala and GNOME Builder
 
 **Possible mentor(s)**: @AbdealiJK, @sils1297 (possible co mentored by Christian Hergert from GNOME)
