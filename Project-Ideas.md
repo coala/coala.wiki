@@ -184,8 +184,10 @@ performance reasons it would be worth allowing to write them C or even other
 languages, so everyone that is familiar with his/her language he/she doesn't
 need to switch to Python.
 
+This project allows you to write such a bear-frontend for a language of your
+choice.
 
-
+See issue https://github.com/coala-analyzer/coala/issues/485.
 
 ## coala and GNOME Builder
 
