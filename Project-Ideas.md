@@ -152,6 +152,29 @@ more sophisticated algorithm specific to a programming language might work.
 
 This project might be combinable with a thesis or research work.
 
+## Language-independent documentation formatting
+
+Documentation is an important part in software and ensures everyone can understand
+and directly use your code.
+
+This project would deal with language-independent analyze routines that checks for
+a specific documentation format-style the code-writer shall follow. The routines
+shall also deliver (if possible) a patch that automatically formats the documentation
+correctly.
+
+coala already contains facilities for extracting documentations out of code. What
+needs to be done next is:
+
+1. Language-independent documentation comment parsing. Summary and detailed
+   descriptions, parameters and others shall be extracted so specific attributes can
+   be easily analyzed.
+2. Write the analyze routine (the `DocumentationFormatBear`). It will be put inside
+   a [bear](http://coala.readthedocs.org/en/latest/Users/Writing_Bears.html) so
+   one can directly start using it.
+
+This project can be extended to other documentation related stuff, like grammar
+checking etc.
+
 ## coala and GNOME Builder
 
 **Possible mentor(s)**: @AbdealiJK, @sils1297 (possible co mentored by Christian Hergert from GNOME)
