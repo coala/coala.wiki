@@ -125,7 +125,7 @@ Partial proposals of this project might be possible but won't be rewarded with t
 
 **Possible mentor(s)**: @sils1297, @AbdealiJK, @Makman2
 
-A very easy way to cover a broad spectrum of analysis routines is wrapping linters into coala. Currently we have a `Lint` and a `CorrectionBasedBear` class that need to be merged into one more powerful class. Based on that a selection of linters can be implemented rapidly without any big time effort. This project proposal should contain a concrete list of linters that are wrapped and include the merge of `Lint` and `CorrectionBasedBear`.
+A very easy way to cover a broad spectrum of analysis routines is wrapping linters into coala. Currently we have a `Lint` class that takes over tool-invoking tasks. Based on that a selection of linters can be implemented rapidly without any big time effort. This project proposal should contain a concrete list of linters that are wrapped together with developing `Lint` class if needed.
 
 ## Generic Spacing Correction
 
