@@ -154,6 +154,8 @@ This project might be combinable with a thesis or research work.
 
 ## Language-independent documentation formatting
 
+**Possible mentor(s)**: @Makman2
+
 Documentation is an important part in software and ensures everyone can understand
 and directly use your code.
 
