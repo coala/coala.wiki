@@ -127,6 +127,19 @@ Partial proposals of this project might be possible but won't be rewarded with t
 
 A very easy way to cover a broad spectrum of analysis routines is wrapping linters into coala. Currently we have a `Lint` class that takes over tool-invoking tasks. Based on that a selection of linters can be implemented rapidly without any big time effort. This project proposal should contain a concrete list of linters that are wrapped together with developing `Lint` class if needed.
 
+## Debugging and profiling bears
+
+**Possible mentor(s)**: @sils1297, @Makman2
+
+If someone writes a bear he/she needs to test it and comes likely to the step where debugging is needed.
+In this project the participant shall develop a system to easily step into the analysis code (likely
+using the `Pdb` module already integrated into Python) and step out as soon as the analysis finished.
+
+On this way it would be useful retrieving profiling informations while debugging/running.
+
+See issues https://github.com/coala-analyzer/coala/issues/565 and
+https://github.com/coala-analyzer/coala/issues/1101.
+
 ## Generic Spacing Correction
 
 **Possible mentor(s)**: @Makman2
