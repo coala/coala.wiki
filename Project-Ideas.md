@@ -179,6 +179,8 @@ checking etc.
 
 ## Writing bears with different programming languages
 
+**Possible mentor(s)**: @Makman2, co-mentor @rubdos
+
 Currently bears (our analysis routines) can only be written in Python. For
 performance reasons it would be worth allowing to write them C or even other
 languages, so everyone that is familiar with his/her language he/she doesn't
