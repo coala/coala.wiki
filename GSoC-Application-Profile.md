@@ -38,6 +38,12 @@ coala is a COde AnaLysis Application. Its goal is to make static code analysis e
 
 coala is an application that makes it very easy, writing analysis for any programming language or even arbitrary textual data. It is a useful abstraction that provides several convenient user interfaces and takes away a lot of common tasks from the algorithm developer, effectively making bare research available for production use.
 
+coala provides an easy configuration format one can use to arrange the needed analysis routines that's also highly human-readable. Configurations takes not much time so you can concentrate on your project.
+
+While maintaining ease for writing custom analysis routines, it also speeds up such. File-related processing is moved out to threads, so coala can actually make use of your hardware capabilities and complete the desired checks much faster.
+
+Even though coala was at first designed with programming languages in mind, it is possible to check also build system scripts, LaTeX input, or even plain text files.
+
 # Application Instructions
 
 ```
