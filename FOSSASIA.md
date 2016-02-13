@@ -9,9 +9,7 @@ Please only put in your name here if you intend to help out promoting coala.
 
 Possibly helping:
 
-- @andreimacavei
 - @sudheesh001
-- Ana
 
 Remotely helping:
 
