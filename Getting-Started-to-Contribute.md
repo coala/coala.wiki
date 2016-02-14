@@ -7,7 +7,7 @@ We recommend you to should check if coala is an application you like and find us
 Please do the following steps:
 
  * Clone the coala repository
- * Read and execute our tutorial: http://coala.readthedocs.org/en/latest/Users/Tutorial/
+ * Read and execute our tutorial: http://coala.readthedocs.org/en/latest/Users/Tutorial.html
  * Maybe use coala in your own project - being a user of what one develops usually helps designing the user interface the right way plus one finds bugs.
  * Take a look at the available resources at docs.coala-analyzer.org.
  * Run our tests
