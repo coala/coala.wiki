@@ -36,7 +36,7 @@ This talk features a short introduction into the thoughts behind coala, its abil
 
 ### T Shirts
 
-What/Who                |Udayan |Ankit        |
-------------------------|-------|-------------|
-Shirt Size              |       |M (needs one)|
-Business Cards          |       |             |
+What/Who                |Udayan |Ankit        |Sudheesh      |
+------------------------|-------|-------------|--------------|
+Shirt Size              |       |M (needs one)|XL (needs one)|
+Business Cards          |       |             |              |
