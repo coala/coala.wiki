@@ -24,7 +24,7 @@ python
 
 # Topic Tags
 
-static code analysis
+static code analysis, research
 
 # Ideas List
 
