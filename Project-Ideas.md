@@ -228,7 +228,7 @@ but we're flexible about this.)
 
 **Possible mentor(s)**: @AbdealiJK, @sils1297
 
-We currently have a lot of good methods to show results with coala-dbus, coala-ci, coala-json and coala-format. We not want an interactive html webpage which can show all of coala's results.
+We currently have a lot of good methods to show results with coala-dbus, coala-ci, coala-json and coala-format. We now want an interactive html webpage which can show all of coala's results.
 
 # Google Summer of Code 2015 (under GNOME)
 
