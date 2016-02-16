@@ -6,6 +6,8 @@ Please see also https://github.com/coala-analyzer/coala/wiki/Writing-a-Thesis-wi
 
 Please design your project in a way that you have multiple checkpoints. We'd like you to specify at least three partial goals so if something goes wrong your project does not fail completely.
 
+You can use any project idea listed here or one that came out of your mind - however be sure to make us aware of your plans and start planning your project with us so we can coordinate and - in the worst case - prohibit waste of time from your side.
+
 Please follow our proposal template. All fields are required if not explicitly indicated otherwise.
 
 ### Template
@@ -67,7 +69,7 @@ We want the bears to be able to submit:
  * Multiple possible patches for one problem
  * Patch generators for one problem (e.g. ask the user for a new variable name, generate renaming patch for that)
 
-That needs some concept (to be worked out for the proposal together with us), implementation in the core infrastructure (the main part) and adaption of editor plugins (if needed) and the GUI (if needed).
+That needs some concept (to be worked out for the proposal together with us before application submission), implementation in the core infrastructure (the main part) and adaption of editor plugins (if needed) and the GUI (if needed).
 
 ## Jenkins Plugin
 
