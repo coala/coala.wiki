@@ -20,9 +20,9 @@ If you have particular questions or problems with a mentor (or an admin), feel f
 
 Please design your project in a way that you have multiple checkpoints. We'd like you to specify at least three partial goals so if something goes wrong for a valid reason, we can rearrange your schedule meaningfully. Each of those goals has to be merged into the main coala codebase in order for it to be considered "complete". You should be aware of what that involves for you (writing tests, going through extensive code review, learning :), reiterating).
 
-You can use any project idea listed here or one that came out of your mind - however be sure to make us aware of your plans and start planning your project with us so we can coordinate and - in the worst case - prohibit waste of time from your side.
+You can use any project idea listed here or one that came out of your mind - however be sure to make us aware of your plans and start planning your project with us so we can coordinate and - in the worst case - prohibit waste of time from your side. At all cost make sure you find something that interests you. We want this to be a fun and educating experience for you!
 
-Please follow our proposal template. All fields are required if not explicitly indicated otherwise.
+Please follow our proposal template. All fields are required if not explicitly indicated otherwise. We love having twitter handles so we can tell people publicly about your great project and successes at <https://twitter.com/coala_analyzer>!
 
 ### Template
 
