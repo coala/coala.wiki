@@ -6,7 +6,7 @@ https://github.com/coala-analyzer/coala/wiki/Getting-Started-to-Contribute will 
 
 ## Contacting Us
 
-You can contact all mentors and admins on https://gitter.im/coala-analyzer/coala . The following people are potential mentors:
+You can contact all mentors and admins on <https://gitter.im/coala-analyzer/coala>. The following people are potential mentors and all have extensive experience:
 
 - @sils1297
 - @Makman2
