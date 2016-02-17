@@ -24,6 +24,8 @@ You can use any project idea listed here or one that came out of your mind - how
 
 Please follow our proposal template. All fields are required if not explicitly indicated otherwise. We love having twitter handles so we can tell people publicly about your great project and successes at <https://twitter.com/coala_analyzer>!
 
+If needed, you can get further information about GSoC at <http://write.flossmanuals.net/gsocstudentguide/what-is-google-summer-of-code/>.
+
 ### Template
 
 ```
