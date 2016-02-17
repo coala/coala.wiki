@@ -30,7 +30,7 @@ This has always been a major goal of the coala community.  We are continuously i
 # How will you get your students involved in your community during GSoC?
 
 1. Most conversations happen in the community wide gitter channel.
-2. Students will be invited to a conference during GSoC (for example GUADEC). This is awesome for both parties and in our experience highly increases the motivation and fun.
+2. Students will be invited to a conference during GSoC (for example GUADEC) to present their awesome work. This is awesome for both parties and in our experience highly increases the motivation and fun.
 3. Biweekly blog posts are required and aggregated.
 4. All contributions will be automatically and immediately released as development versions which leads to high motivation.
 
