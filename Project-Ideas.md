@@ -4,7 +4,17 @@ Please see also https://github.com/coala-analyzer/coala/wiki/Writing-a-Thesis-wi
 
 https://github.com/coala-analyzer/coala/wiki/Getting-Started-to-Contribute will help you getting started with coala.
 
-If you have particular questions or problems with a mentor (or an admin), feel free to approach our GSoC administrators @Makman2,@sils1297 or @fneu privately on https://gitter.im/coala-analyzer/coala so we can resolve it.
+## Contacting Us
+
+You can contact all mentors and admins on https://gitter.im/coala-analyzer/coala . The following people are potential mentors:
+
+- @sils1297
+- @Makman2
+- @AbdealiJK
+- @Udayan12167
+- @fneu
+
+If you have particular questions or problems with a mentor (or an admin), feel free to approach our GSoC administrators @Makman2,@sils1297 or @fneu privately on Gitter so we can help you resolving it.
 
 ## Working out a Proposal
 
