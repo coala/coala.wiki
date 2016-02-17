@@ -101,7 +101,7 @@ That needs some concept (to be worked out for the proposal together with us befo
 
 **Possible mentor(s)**: @fneu
 
-Jenkins has some neat way to show code analysis results - let's use that to provide Jenkins users an awesome usability!
+Jenkins has some neat way to show code analysis results - let's use that to provide Jenkins users an awesome usability! The result of this project should be a full fledged Jenkins integration, living in an own repository with a full testsuite.
 
 ## Settings Guessing
 
@@ -112,9 +112,15 @@ In the future we want coala to guess several things automatically to provide a n
  * Languages used
  * Certain settings, like indentation; tabs/spaces; ... (per language)
 
+A proposal should contain a feasible concept to implement this.
+
 ## Result Confidence
 
-TODO, might be a rather small thing - add something?
+**Possible mentor(s)**: @sils1297
+
+coala's results already have a severity, but this is not really the same as the confidence, which expresses how likely it is that a result - severe or not - might be a false positive. This project is about adding a confidence to the Result object and setting it correctly for a number of bears.
+
+This project might be combined with other small tasks to form a full project.
 
 ## Decentralizing Bears
 
