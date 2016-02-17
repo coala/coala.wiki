@@ -78,9 +78,10 @@ failed. It is ok to have other commitments but please list them:
 
 There are a few things you should be aware of:
 
-1. In order to pass the evaluations we require your contributions to be reviewed and merged. Reviews usually happen within a day or so, contact the admins if there's a problem.
-2. We require you to do a blog post at least every two weeks, it will be aggregated on <planet.coala-analyzer.org>.
-3. Your mentor will do a weekly meeting with you to make sure none of your questions remain unasked. :)
+1. In order to pass the evaluations we require your contributions to be reviewed and merged. Your mentor should ordinarily review your work within 24 hours, but be prepared for lots of constructive feedback.
+2. You should be already aware that we require full test coverage for your code to be accepted.
+3. We require you to do a blog post at least every two weeks, it will be aggregated on <planet.coala-analyzer.org>.
+4. Your mentor will do a weekly meeting with you to make sure none of your questions remain unasked. :)
 
 # Google Summer of Code 2016 - Possible Projects
 
