@@ -74,6 +74,14 @@ failed. It is ok to have other commitments but please list them:
 [1] You will be invited either to GUADEC and possibly another local event.
 ```
 
+## What Happens When you get Accepted
+
+There are a few things you should be aware of:
+
+1. In order to pass the evaluations we require your contributions to be reviewed and merged. Reviews usually happen within a day or so, contact the admins if there's a problem.
+2. We require you to do a blog post at least every two weeks, it will be aggregated on <planet.coala-analyzer.org>.
+3. Your mentor will do a weekly meeting with you to make sure none of your questions remain unasked. :)
+
 # Google Summer of Code 2016 - Possible Projects
 
 ## Improve Diff Handling
