@@ -82,6 +82,7 @@ There are a few things you should be aware of:
 2. You should be already aware that we require full test coverage for your code to be accepted.
 3. We require you to do a blog post at least every two weeks, it will be aggregated on <planet.coala-analyzer.org>.
 4. Your mentor will do a weekly meeting with you to make sure none of your questions remain unasked. :)
+5. Sooner or later you will be (or have already been) asked to review PRs of other students and newcomers. Code review is not an activity for some privileged members of the community but an important experience that should be part of your GSoC! Of course especially in the beginning we'll be there to guide you to that so don't worry!
 
 # Google Summer of Code 2016 - Possible Projects
 
