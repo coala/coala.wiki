@@ -14,7 +14,7 @@ You can contact all mentors and admins on <https://gitter.im/coala-analyzer/coal
 - @Udayan12167
 - @fneu
 
-If you have particular questions or problems with a mentor (or an admin), feel free to approach our GSoC administrators @Makman2,@sils1297 or @fneu privately on Gitter so we can help you resolving it.
+If you have particular questions or problems with a mentor (or an admin), feel free to approach our GSoC administrators @Makman2,@sils1297 or @fneu privately on Gitter so we can help you resolving it. If you have problems contacting your mentor, contact us ASAP.
 
 ## Working out a Proposal
 
