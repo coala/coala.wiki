@@ -165,7 +165,9 @@ Partial proposals of this project might be possible but won't be rewarded with t
 
 **Possible mentor(s)**: @sils1297, @AbdealiJK, @Makman2
 
-A very easy way to cover a broad spectrum of analysis routines is wrapping linters into coala. Currently we have a `Lint` class that takes over tool-invoking tasks. Based on that a selection of linters can be implemented rapidly without any big time effort. This project proposal should contain a concrete list of linters that are wrapped together with developing `Lint` class if needed.
+A very easy way to cover a broad spectrum of analysis routines is wrapping linters into coala. Currently we have a `Lint` class which simplifies this integration. Based on this class, a large selection of linters can be implemented rapidly. A tutorial on writing linter bears is available at <http://coala.readthedocs.org/en/latest/Users/Tutorials/Linter_Bears.html>.
+
+This project proposal should contain a concrete list of linters that are wrapped together with concrete improvement proposals to the `Lint` class if needed. Because implementing a linter bear is a rather trivial task it is highly recommended to spice up the project with something interesting, like adding automatic dependency installation to the Lint class.
 
 ## Debugging and profiling bears
 
@@ -175,7 +177,7 @@ If someone writes a bear he/she needs to test it and comes likely to the step wh
 In this project the participant shall develop a system to easily step into the analysis code (likely
 using the `Pdb` module already integrated into Python) and step out as soon as the analysis finished.
 
-On this way it would be useful retrieving profiling informations while debugging/running.
+On this way it would be useful retrieving profiling information while debugging/running.
 
 See issues https://github.com/coala-analyzer/coala/issues/565 and
 https://github.com/coala-analyzer/coala/issues/1101.
@@ -191,7 +193,7 @@ for as many programming languages as possible.
 The algorithm must at least handle:
 
 - Keywords (function declaration, if statements, ...)
-- Hanging indent (various brackets, ...)
+- Hanging indent (various brackets, comments, ...)
 - Automatic line breaking (too long strings, seperating expressions, surrounding
   expressions in brackets, ...)
 
@@ -203,9 +205,9 @@ can be extended) and the SpaceConsistencyBear (that shows how easy we make
 tab/spaces handling for you). The PEP8Bear/autoflake/flake is an example how a
 more sophisticated algorithm specific to a programming language might work.
 
-This project might be combinable with a thesis or research work.
+This project might be combinable with a thesis or research work or lead to one.
 
-## Language-independent documentation formatting
+## Language-independent Documentation Formatting
 
 **Possible mentor(s)**: @Makman2
 
@@ -261,7 +263,7 @@ This project would need to implement several plugins for several editors. Ideall
 This project involved Design skills and front-end programming knowledge. It involves creating a static website for coala. First phase would involve ideating on a good design. Once the design is set we would decide on
 which frameworks to use and implement the design. 
 
-Languages : Core frontend languages - HTML, CSS, JS (Maybe coffeescript, Angular and Less also -
+Languages: Core frontend languages - HTML, CSS, JS (Maybe coffeescript, Angular and Less also -
 but we're flexible about this.)
 
 ## coala-html
