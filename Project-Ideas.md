@@ -126,29 +126,35 @@ This project might be combined with other small tasks to form a full project.
 
 **Possible mentor(s)**: @AbdealiJK
 
-Currently coala holds all bears in the central repository. This results in a lot of dependencies for the coala project. The goal of this project is to move out bears into own repositories and PyPI packages. Part of that is setting up continuous integration and release automation so those can be managed easily.
+Currently coala holds all bears in the central repository. This results in a lot of dependencies for the coala project. The goal of this project is to move out bears an own repository and own PyPI packages. Part of that is setting up continuous integration and release automation so those can be managed easily. This also involves the creation of a `coala-bears` dependency management tool.
+
+Initial approaches and some prerequisites are already done and available.
 
 ## Documentation Tests
 
 **Possible mentor(s)**: @sils1297
 
-coala needs documentation tests. This project includes mainly the following tasks:
+Recently, coala switched from a home grown testing framwork to PyTest. This allows us to run documentation as tests to complement our testsuite. This improves the API documentation while giving meaning to some of the tests. This project includes:
 
- * Proper installation of manpage
- * Switching to PyTest and using doctest
- * Move existing tests to documentation tests to remove redundancy
+ * Proper installation of a manpage.
+ * Moving various tests as useful examples to documentation comments.
+ * Removing redundant tests.
+ * Various related test suite refactorings.
+ * Work on the coala testing infrastructure, especially the LocalBearTestHelper class and other test generation utilities.
 
 ## coala git integration
 
 **Possible mentor(s)**: @sils1297 (co mentor: @fneu)
 
-This allows to run coala over a commit or the current changes. Ideally support for hg and others may be added later. Take inspiration from git-lint.
+This allows to run coala over a commit or the current changes. Ideally support for hg and others may be added later. Take inspiration from git-lint. A prototype of a coala script that runs incrementally over git commits is available at <https://gitlab.com/gitmate/coala-incremental/>.
 
 ## New Bear Design
 
-**Possible mentor(s)**: @sils1297 (co mentors: @Makman2, @fneu)
+**Possible mentor(s)**: @Makman2
 
 This project features the implementation of the decorator based bear design to make creation of algorithms even easier. (https://github.com/coala-analyzer/coala/issues/933) This includes the simplification of core parts of coala.
+
+A technical prototype of the next generation bear design is available at <https://github.com/coala-analyzer/next-gen-bears-prototype>.
 
 Partial proposals of this project might be possible but won't be rewarded with the bonus.
 
