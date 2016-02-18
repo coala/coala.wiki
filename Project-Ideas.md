@@ -105,7 +105,7 @@ Jenkins has some neat way to show code analysis results - let's use that to prov
 
 ## Settings Guessing
 
-**Possible mentor(s)**: @Makman2
+**Possible mentor(s)**: @Makman2, @Udayan12167
 
 In the future we want coala to guess several things automatically to provide a neat out of the box analysis functionality:
 
@@ -116,7 +116,7 @@ A proposal should contain a feasible concept to implement this.
 
 ## Result Confidence
 
-**Possible mentor(s)**: @sils1297
+**Possible mentor(s)**: @sils1297, @Udayan12167
 
 coala's results already have a severity, but this is not really the same as the confidence, which expresses how likely it is that a result - severe or not - might be a false positive. This project is about adding a confidence to the Result object and setting it correctly for a number of bears.
 
@@ -150,7 +150,7 @@ This allows to run coala over a commit or the current changes. Ideally support f
 
 ## New Bear Design
 
-**Possible mentor(s)**: @Makman2
+**Possible mentor(s)**: @Makman2, @Udayan12167
 
 This project features the implementation of the decorator based bear design to make creation of algorithms even easier. (https://github.com/coala-analyzer/coala/issues/933) This includes the simplification of core parts of coala.
 
@@ -171,7 +171,7 @@ This project proposal should contain a concrete list of linters that are wrapped
 
 ## Debugging and profiling bears
 
-**Possible mentor(s)**: @sils1297, @Makman2
+**Possible mentor(s)**: @sils1297, @Makman2, @Udayan12167
 
 If someone writes a bear he/she needs to test it and comes likely to the step where debugging is needed.
 In this project the participant shall develop a system to easily step into the analysis code (likely
@@ -209,7 +209,7 @@ This project might be combinable with a thesis or research work or lead to one.
 
 ## Language-independent Documentation Formatting
 
-**Possible mentor(s)**: @Makman2
+**Possible mentor(s)**: @Makman2, @Udayan12167
 
 Documentation is an important part in software and ensures everyone can understand
 and directly use your code.
@@ -234,7 +234,7 @@ checking etc.
 
 ## Writing bears with different programming languages
 
-**Possible mentor(s)**: @Makman2, co-mentor @rubdos
+**Possible mentor(s)**: @Makman2, co-mentor @rubdos, @Udayan12167
 
 Currently bears (our analysis routines) can only be written in Python. For
 performance reasons it would be worth allowing to write them C or even other
@@ -271,6 +271,18 @@ but we're flexible about this.)
 **Possible mentor(s)**: @AbdealiJK, @sils1297
 
 We currently have a lot of good methods to show results with coala-dbus, coala-ci, coala-json and coala-format. We now want an interactive html webpage which can show all of coala's results.
+
+## coala-gui Results View
+
+**Possible mentor(s)**: @Udayan12167
+
+We currently have a very non functioning gui implementation that only helps in editing the .coafiles. We now want a good results view. The placeholders for that is already there but someone with a little bit of design experience and GTK+ knowledge, although neither is necessary.
+
+## coala-gui Automation Run
+
+**Possible mentor(s)**: @Udayan12167
+
+We want coala to run automatically if the project files changes and some other conditions under which it runs automatically and generates results in the GUI. This is small project could be clubbed with another.
 
 # Google Summer of Code 2015 (under GNOME)
 
