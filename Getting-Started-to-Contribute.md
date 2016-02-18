@@ -43,7 +43,7 @@ git checkout master
 git pull upstream
 ```
 
-It is recommended to develop fixes in an own branch so you now can rebase your changes with `git rebase master`.
+It is recommended to develop fixes in an own branch so you now can rebase your changes with `git rebase upstream/master`.
 
 If you want to edit a batch of patches, try out `git rebase -i master` - its great!
 
