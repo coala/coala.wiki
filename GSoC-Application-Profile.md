@@ -36,13 +36,15 @@ coala is a COde AnaLysis Application. Its goal is to make static code analysis e
 
 # Long Description
 
-coala is an application that makes it very easy, writing analysis for any programming language or even arbitrary textual data. It is a useful abstraction that provides several convenient user interfaces and takes away a lot of common tasks from the algorithm developer, effectively making bare research available for production use.
+*coala* is a language independent **co**de **a**na**l**ysis **a**pplication. It's goal is to make the usage and development of code analysis tools easy. *coala* provides several convenient user interfaces and a framework with useful abstractions that ease the development of new analysis routines.
 
-coala provides an easy configuration format one can use to arrange the needed analysis routines that's also highly human-readable. Configurations takes not much time so you can concentrate on your project.
+*coala* offers unified interaction and configuration for all it's analysis routines. These also include wrappers to stand-alone linters and such. The configuration format is human readable and easy to grasp.
 
-While maintaining ease for writing custom analysis routines, it also speeds up such. File-related processing is moved out to threads, so coala can actually make use of your hardware capabilities and complete the desired checks much faster.
+Analysis routines are run in parallel to increase performance. File-related processing is moved out to threads so *coala* can make better use of your hardware capabilities to complete the desired checks much faster.
 
-Even though coala was at first designed with programming languages in mind, it is possible to check also build system scripts, LaTeX input, or even plain text files.
+Since *coala* takes care of the user interface, settings, and output it is very easy to write custom analysis routines. Developers of such can focus on the core functionality and optionally rely on some helpful modules that the coala framework provides.
+
+Even though coala was designed with programming languages in mind, it can also be used to check build system scripts, LaTeX input, or any kind of plain text files. *coala* particularly excels at checking projects that use multiple languages as they can be separately configured. It officially supports the Windows, OSX, and Linux operating systems.
 
 # Application Instructions
 
@@ -57,8 +59,8 @@ Please use the template from https://github.com/coala-analyzer/coala/wiki/Projec
 
 - Your proposal follows the given template.
 - Your proposal has multiple checkpoints to avoid full failure of your project.
-- You have fixed at least one at least low difficulty issue. (Newcomer issues are insufficient as they are artificially created for you.)
-- Your mentor is aware of your application and you have worked together.
+- You have fixed at least one coala issue of at least low. (Newcomer issues are insufficient as they are artificially created for you.)
+- Your mentor is aware of your application and agreed on it.
 ```
 
 # Proposal Tags
