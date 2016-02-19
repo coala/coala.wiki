@@ -38,7 +38,7 @@ This has always been a major goal of the coala community.  We are continuously i
 
 # How will you keep students involved with your community after GSoC?
 
-1. The students blogs are continued to be aggregated on http://planet.coala-analyzer.org/
+1. The students blogs are continued to be aggregated on http://planet.coala-analyzer.org/ . Great achievements will always be shown publically.
 2. Mentors and students are encouraged to continue working together.
 3. Students are encouraged and if possible funded to visit conferences to represent coala (we actually have this case right now with a few GSoC students which have funding - thanks to Google)
 4. coala provides several research relevant topics. The coala community has worked together with universities in the past and supports students writing a coala related thesis through code reviews and other assistance. See https://github.com/coala-analyzer/coala/wiki/Writing-a-Thesis-with-coala#benefits for more information.
