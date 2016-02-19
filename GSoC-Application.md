@@ -34,6 +34,7 @@ This has always been a major goal of the coala community.  We are continuously i
 2. Students will be invited to a conference during GSoC (for example GUADEC) to present their awesome work. This is awesome for both parties and in our experience highly increases the motivation and fun.
 3. Biweekly blog posts are required and aggregated.
 4. All contributions will be automatically and immediately released as development versions which leads to high motivation.
+5. The coala team tweets about great achievements from any contributor regularly at https://twitter.com/coala_analyzer .
 
 # How will you keep students involved with your community after GSoC?
 
