@@ -26,7 +26,7 @@ This has always been a major goal of the coala community.  We are continuously i
 1. No project will be accepted until the student has submitted a proper contribution. This is important as students are definitely aware of our review process and of what all is needed in order to get a contribution accepted. Thus, ugly surprises on mentor or student side can be avoided.
 2. Weekly mentor/student meetings will be hold to check the progress regularly and deal with problems early.
 3. We advise students to set several milestones to their project. If unforeseen problems occur, the mentor can evaluate if a break of the schedule is rectified. If this is the case the plan can be changed accordingly and due to the milestones a meaningful contribution can be done.
-4. The students blogs are aggregated on http://planet.coala-analyzer.org/ so their progress is visible publically. Blog posts are required every two weeks as this has proven to be useful for GNOME.
+4. The students blogs are aggregated on http://planet.coala-analyzer.org/ so their progress is visible publicly. Blog posts are required every two weeks as this has proven to be useful for GNOME.
 
 # How will you get your students involved in your community during GSoC?
 
@@ -64,4 +64,4 @@ No (selected)
 
 # Anything else we should know (optional)?
 
-Although coala is not directly part of GNOME it acted as an umbrella org last year for us. Under the GNOME umbrella, we mentored two students last year while both projects were completed successfully and both students are still active and maintainers of subprojects of coala. As such, although we are a new organization, we are aware of the time proper mentoring takes. As the project grows up, it is important for us to get independent from GNOME and not be restricted to GNOME related projects.
+Although coala is not directly part of GNOME we participated under their umbrella last year. We successfully mentored two students. Both completed their projects and both are developers of coala and maintainers of sub-projects now. This was a great experience for all of us and although we aware of the time proper mentoring takes we are excited about and committed to it. As the project grows up, it is important for us to get independent from GNOME and not be restricted to GNOME related projects.
