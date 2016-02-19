@@ -19,6 +19,7 @@ This has always been a major goal of the coala community.  We are continuously i
 1. coala has a strict review process. The mentor is required to fully review the contributions of his student and guide him until it's ready to be merged. Without the contribution merged the student cannot pass the GSoC.
 2. We require mentors to hold weekly meetings with the students to check the progress.
 3. Students will be made aware that at any point in time several of the administrators are available to deal with any mentor related problems they have.
+4. The coala project is still at a size where a lot of communication happens centrally. It is possible for the student to engage to most relevant people of the community (almost all are mentors) and the other way round. This month, the coala maintainers have collaboratively and as a team mentored ten students (and counting) with extensive care and time effort for the IndiaHacks hackathon, not counting GSoC only applicants and regular contributors.
 
 # How will you help your students stay on schedule to complete their projects?
 
