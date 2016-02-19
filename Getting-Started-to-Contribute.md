@@ -47,6 +47,18 @@ It is recommended to develop fixes in an own branch so you now can rebase your c
 
 If you want to edit a batch of patches, try out `git rebase -i master` - its great!
 
+### Troubleshooting
+
+**How to edit commit message after pushing to remote?**
+
+Use `git commit --amend` to edit your previous commit message and then force-push using the `-f` parameter (short for `--force`).
+
+e.g. `git push origin fix-branch -f`
+
+**How to remove merge commit?**
+
+To maintain a clean and meaningful commit history we don't want the merge commits. If you end up with a merge commits use `git rebase upstream/master` and then force-push using the `-f` parameter (short for `--force`).
+
 # Showing Off
 
 This section applies probably to applicants for a summer of code or a thesis together with coala.
