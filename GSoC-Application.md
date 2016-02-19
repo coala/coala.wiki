@@ -25,7 +25,7 @@ This has always been a major goal of the coala community.  We are continuously i
 
 1. No project will be accepted until the student has submitted a proper contribution. This is important as students are definitely aware of our review process and of what all is needed in order to get a contribution accepted. Thus, ugly surprises on mentor or student side can be avoided.
 2. Weekly mentor/student meetings will be hold to check the progress regularly and deal with problems early.
-3. We advise students to set several milestones to their project. If unforeseen problems occur, the mentor can evaluate if a break of the schedule is rectified. If this is the case the plan can be changed accordingly and due to the milestones a meaningful contribution can be done.
+3. We advise students to set several milestones to their project. If unforeseen problems occur, the mentor can evaluate if a change of the schedule is rectified. If this is the case the plan can be changed accordingly and due to the milestones a meaningful contribution can be done.
 4. The students blogs are aggregated on http://planet.coala-analyzer.org/ so their progress is visible publicly. Blog posts are required every two weeks as this has proven to be useful for GNOME.
 
 # How will you get your students involved in your community during GSoC?
