@@ -36,7 +36,7 @@ coala is a COde AnaLysis Application. Its goal is to make static code analysis e
 
 # Long Description
 
-## coala
+# coala
 coala is a language independent code analysis application. It's goal is to make the usage and development of code analysis tools easy. coala provides several convenient user interfaces and a framework with useful abstractions that ease the development of new analysis routines.
 
 ## Central
