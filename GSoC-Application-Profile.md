@@ -51,7 +51,7 @@ Even though coala was designed with programming languages in mind, it can also b
 ```
 You are expected to work out a full project proposal in cooperation with us, especially the mentor. Any application without prior contribution to coala cannot be evaluated and will be rejected.
 
-Please design your project in a way that you have multiple checkpoints. We'd like you to specify at least three partial goals so if something goes wrong your project does not fail completely. The ideas given on the project ideas page are just hooks that help you to create your individual proposal - if you have any ideas beyond that, please sync up with us!
+Please structure your project into several phases. We'd like you to specify at least three partial goals so if something goes wrong your project does not fail completely. The ideas given on the project ideas page are just hooks that help you to create your individual proposal - if you have any ideas beyond that, please sync up with us!
 
 Please use the template from https://github.com/coala-analyzer/coala/wiki/Project-Ideas#template to write your application. Before you ask: yes, a blog is required.
 
@@ -59,7 +59,7 @@ Please use the template from https://github.com/coala-analyzer/coala/wiki/Projec
 
 - Your proposal follows the given template.
 - Your proposal has multiple checkpoints to avoid full failure of your project.
-- You have fixed at least one coala issue of at least low. (Newcomer issues are insufficient as they are artificially created for you.)
+- You have fixed at least one coala issue of at least low difficulty. (Newcomer issues are insufficient as they are artificially created for you.)
 - Your mentor is aware of your application and agreed on it.
 ```
 
