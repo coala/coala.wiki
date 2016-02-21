@@ -34,16 +34,45 @@ Fixing one of those is a good start to learn a bit about how the coala workflows
 
 ## A Little Git Advice
 
-Once you've forked coala, you need to keep it in sync with the coala main repository with `git remote add upstream https://github.com/coala-analyzer/coala`
+First, you need to fork the coala main repository. Then, clone the forked repository to your local machine.
 
+```
+git clone https://github.com/<where-you-forked>/coala.git
+```
+
+This clone is where you'll be making your changes.
+With this done, you'll need to keep it in sync with the coala main repository. To do this, you can first add the main repository as a "remote".
+
+```
+git remote add upstream https://github.com/coala-analyzer/coala.git
+```
+Then you can fetch all the branches from the upstream repository.
+
+```
+git fetch upstream
+```
 You can then update your master branch easily with:
 
 ```
 git checkout master
-git pull upstream
+git rebase upstream/master
 ```
+`rebase` makes it so that any commits of yours that aren't already in `upstream/master` are replayed on top of the branch.
 
-It is recommended to develop fixes in an own branch so you now can rebase your changes with `git rebase upstream/master`.
+It is recommended to develop fixes in an own branch. So, the workflow will look something like this:
+
+```
+# Create branch for your fix
+git branch <branch-name>
+
+# Checkout into that branch 
+git checkout <branch-name>
+
+# Make desired changes
+
+# Rebase 
+git rebase upstream/master
+```
 
 If you want to edit a batch of patches, try out `git rebase -i master` - its great!
 
