@@ -28,7 +28,7 @@ If you think we could improve anything on our tutorial or getting started resour
 
 It's time to get started. You can look at the bugs tagged with the `difficulty/newcomer` label:
 
-https://github.com/coala-analyzer/coala/issues?q=is%3Aopen+is%3Aissue+label%3Adifficulty%2Fnewcomer
+https://github.com/issues?utf8=%E2%9C%93&q=is%3Aopen+is%3Aissue+user%3Acoala-analyzer+label%3Adifficulty%2Fnewcomer
 
 Fixing one of those is a good start to learn a bit about how the coala workflows are and what's required to get code into coala. If you decide to work on a bug, please self-assign to it or ask for being assigned.
 
