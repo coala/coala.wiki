@@ -104,6 +104,8 @@ That needs some concept (to be worked out for the proposal together with us befo
 
 Jenkins has some neat way to show code analysis results - let's use that to provide Jenkins users an awesome usability! The result of this project should be a full fledged Jenkins integration, living in an own repository with a full testsuite.
 
+If you find this fun you'll be the one knowing this component best and will get the chance to maintain it on your own if you want!
+
 ## Settings Guessing
 
 **Possible mentor(s)**: @Makman2, @Udayan12167
