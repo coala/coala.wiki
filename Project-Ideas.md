@@ -127,9 +127,7 @@ This project might be combined with other small tasks to form a full project.
 
 **Possible mentor(s)**: @AbdealiJK
 
-Currently coala holds all bears in the central repository. This results in a lot of dependencies for the coala project. The goal of this project is to move out bears an own repository and own PyPI packages. Part of that is setting up continuous integration and release automation so those can be managed easily. This also involves the creation of a `coala-bears` dependency management tool.
-
-Initial approaches and some prerequisites are already done and available.
+Currently coala holds all bears one repository. This results in a lot of dependencies for the coala project - you can either get all bears or none of them. The goal of this project is to move out each bear in an own PyPI package. Part of that is setting up continuous integration and release automation so those can be managed easily, i.e. packages should be automatically released and updated if they changed. This also involves the creation of a `coala-bears` dependency management tool.
 
 ## Documentation Tests
 
