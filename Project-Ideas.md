@@ -170,6 +170,8 @@ A very easy way to cover a broad spectrum of analysis routines is wrapping linte
 
 This project proposal should contain a concrete list of linters that are wrapped together with concrete improvement proposals to the `Lint` class if needed. Because implementing a linter bear is a rather trivial task it is highly recommended to spice up the project with something interesting, like adding automatic dependency installation to the Lint class.
 
+Upstream contributions to linters are encouranged, e.g. to add auto fixing abilities.
+
 ## Debugging and profiling bears
 
 **Possible mentor(s)**: @sils1297, @Makman2, @Udayan12167
@@ -272,6 +274,8 @@ but we're flexible about this.)
 **Possible mentor(s)**: @AbdealiJK, @sils1297
 
 We currently have a lot of good methods to show results with coala-dbus, coala-ci, coala-json and coala-format. We now want an interactive html webpage which can show all of coala's results.
+
+A prototype of such a static website is available at <http://coala-analyzer.github.io/coala-html/>.
 
 ## coala-gui Results View
 
