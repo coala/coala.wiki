@@ -61,6 +61,7 @@ Please list links to your Open Source contributions to coala and other
 projects, not necessarily on GitHub:
 
 - https://github.com/coala-analyzer/coala/commits/master?author=YOUR_USER_NAME
+- https://github.com/coala-analyzer/coala-bears/commits/master?author=YOUR_USER_NAME
 - ...
 
 Please list and explain other relevant projects you have worked on
