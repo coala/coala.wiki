@@ -255,6 +255,12 @@ See issue https://github.com/coala-analyzer/coala/issues/485.
 
 coala has plugins for gedit, sublime and atom. We'd like to extend this selection. One important thing is the GNOME builder integration that has to be and can be done properly (with settings via some UI, there's an API for that.) This project might be done in cooperation with GNOME and result in a better plugin API for GNOME Builder in which case it will be co mentored by the creator of Builder.
 
+## coala and Kate/KDevelop
+
+**Possible mentor(s)**: @AbdealiJK, @sils1297
+
+coala has plugins for gedit, sublime and atom. We'd like to extend this selection. One important thing is the Kate and KDevelop integration that has to be and can be done properly (with settings via some UI). This project might be done in cooperation with KDE.
+
 ## coala Plugins
 
 This project would need to implement several plugins for several editors. Ideally that list should include vim, emacs, IntelliJ/PyCharm, eclipse, Notepad++ .... Part of this project would be coming up with an efficient strategy to make sure all linters are tested and maintained properly.
