@@ -2,12 +2,12 @@ This page describes the first steps to doing a contribution. If you want to get 
 
 # Finding out what coala is
 
-We recommend you to should check if coala is an application you like and find useful so you can get the most fun out of your contribution. In short coala is a free framework for language independent static code analysis.
+We recommend you to check if coala is an application you like and find useful so you can get the most fun out of your contribution. In short coala is a free framework for language independent static code analysis.
 
 Please do the following steps:
 
  * Clone the coala repository
- * Read and execute our tutorial: http://coala.readthedocs.org/en/latest/Users/Tutorial.html
+ * Read and execute our tutorial: http://coala.readthedocs.org/en/latest/Users/Tutorials/Tutorial.html
  * Maybe use coala in your own project - being a user of what one develops usually helps designing the user interface the right way plus one finds bugs.
  * Take a look at the available resources at docs.coala-analyzer.org.
  * Run our tests
