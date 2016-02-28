@@ -18,3 +18,7 @@ people. They don't have special rights as a member though.
 In case of any conflict where no agreement between the parties (possibly two members) is possible,
 the conflict can be put up for a vote. A decision is then possible if more than 50% of
 all members decide for one party.
+
+# Advantages
+
+Members may receive financial help from funds available to coala for conferences.
