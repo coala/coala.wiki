@@ -22,3 +22,9 @@ all members decide for one party.
 # Advantages
 
 Members may receive financial help from funds available to coala for conferences.
+
+# Misc
+
+We'd love it if you look at
+<https://github.com/pulls?utf8=%E2%9C%93&q=is%3Aopen+is%3Apr+user%3Acoala-analyzer+label%3A%22process%2Fpending+review%22>
+from time to time :).
