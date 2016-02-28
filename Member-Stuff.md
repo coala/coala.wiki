@@ -10,6 +10,9 @@ may vouch for him. If two members vouch for a contributor, he will be given writ
 if somebody disagrees with this judgement he can speak up and the terms declared in **Conflict Resolution**
 apply if no agreement can be made between the parties directly.
 
+Because of some scary technical circumstances only @sils1297, @fneu, @AbdealiJK and @Makman2 can promote
+people. They don't have special rights as a member though.
+
 # Conflict Resolution
 
 In case of any conflict where no agreement between the parties (possibly two members) is possible,
