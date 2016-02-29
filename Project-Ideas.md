@@ -294,7 +294,7 @@ coala has plugins for gedit, sublime and atom. We'd like to extend this selectio
 
 This project would need to implement plugins for eclipse. Eclipse has a really nice method of using plugins for all sorts of things including code analysis. What we want to do is make a plugin which can integrate into Eclipse easily and run coala on a project or a specific file. We'd want to show warnings and errors in the Eclipse interface for easier use.
 
-**Difficulty**: Low
+**Difficulty**: Easy
 
 **Languages**: Java, Python
 
