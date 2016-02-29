@@ -279,20 +279,30 @@ coala has plugins for gedit, sublime and atom. We'd like to extend this selectio
 **Difficulty**: Medium
 **Requirements**: You should sync up with Christian Hergert from GNOME and submit a patch to GNOME Builder.
 
-## coala and Kate/KDevelop
+## coala and Kate/KDevelop/KWrite
 
 **Possible mentor(s)**: @AbdealiJK, @sils1297
 
-coala has plugins for gedit, sublime and atom. We'd like to extend this selection. One important thing is the Kate and KDevelop integration that has to be and can be done properly (with settings via some UI). This project might be done in cooperation with KDE.
+coala has plugins for gedit, sublime and atom. We'd like to extend this selection. One important thing is the Kate and KDevelop integration that has to be and can be done properly (with settings via some UI). This project might be done in cooperation with KDE. It's majorly meant for developers who currently use KDevelop and KDE based editors to get the capabilities of coala easily!
 
 **Difficulty**: Medium
 **Requirements**: You should definitely sync up with the KDE people and submit a patch!
 
-## coala Plugins
+## Eclipse Plugins
 
 **Possible mentor(s)**: @AbdealiJK, @sils1297
 
-This project would need to implement several plugins for several editors. Ideally that list should include vim, emacs, IntelliJ/PyCharm, eclipse, Notepad++ .... Part of this project would be coming up with an efficient strategy to make sure all plugins are tested and maintained properly.
+This project would need to implement plugins for eclipse. Eclipse has a really nice method of using plugins for all sorts of things including code analysis. What we want to do is make a plugin which can integrate into Eclipse easily and run coala on a project or a specific file. We'd want to show warnings and errors in the Eclipse interface for easier use.
+
+**Difficulty**: Low
+
+**Languages**: Java, Python
+
+## coala general Plugins
+
+**Possible mentor(s)**: @AbdealiJK, @sils1297
+
+This project would need to implement several plugins for several editors. Ideally that list should include vim, emacs, IntelliJ/PyCharm, Notepad++ .... Part of this project would be coming up with an efficient strategy to make sure all plugins are tested and maintained properly.
 
 **Difficulty**: Medium
 
