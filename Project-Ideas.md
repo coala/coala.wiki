@@ -290,6 +290,8 @@ coala has plugins for gedit, sublime and atom. We'd like to extend this selectio
 
 ## coala Plugins
 
+**Possible mentor(s)**: @AbdealiJK, @sils1297
+
 This project would need to implement several plugins for several editors. Ideally that list should include vim, emacs, IntelliJ/PyCharm, eclipse, Notepad++ .... Part of this project would be coming up with an efficient strategy to make sure all plugins are tested and maintained properly.
 
 **Difficulty**: Medium
