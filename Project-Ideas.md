@@ -95,7 +95,7 @@ We want the bears to be able to submit multiple possible patches for one problem
 
 That needs some concept (to be worked out for the proposal together with us before application submission), implementation in the core infrastructure (the main part) and adaption of editor plugins (if needed) and the CLI.
 
-**Difficulty**: hard
+**Difficulty**: Hard
 **Requirements**: Talk to us about your proposal! The concept needs to be solid.
 
 ## Jenkins Plugin
@@ -106,7 +106,7 @@ Jenkins has some neat way to show code analysis results - let's use that to prov
 
 If you find this fun you'll be the one knowing this component best and will get the chance to maintain it on your own if you want - always with the support of the community guarding your back of course.
 
-**Difficulty**: medium
+**Difficulty**: Medium
 **Requirements**: Interaction with the Jenkins community and the submission of a patch to Jenkins would be preferred.
 
 ## Settings Guessing
@@ -120,7 +120,7 @@ In the future we want coala to guess several things automatically to provide a n
 
 coala could thus run a number of specified bears on the code files with different but sensible configurations and compare the number of raised results, automatically choosing the configuration that yields the lowest number of results.
 
-**Difficulty**: medium
+**Difficulty**: Medium
 
 ## Result Confidence
 
@@ -128,11 +128,11 @@ coala could thus run a number of specified bears on the code files with differen
 
 coala's results already have a severity, but this is not really the same as the confidence, which expresses how likely it is that a result - severe or not - might be a false positive. This project is about adding a confidence to the Result object and setting it correctly for a number of bears. It should also involve integrating the confidence into the CLI, CI, JSON output as well as some plugins.
 
-**Difficulty**: easy
+**Difficulty**: Easy
 
 ## Decentralizing Bears
 
-**Possible mentor(s)**: @AbdealiJK
+**Possible mentor(s)**: @AbdealiJK, @sils1297
 
 Currently coala holds all bears one repository. This results in a lot of dependencies for the coala project - you can either get all bears or none of them. The goal of this project is to move out each bear in an own PyPI package. Part of that is setting up continuous integration and release automation so those can be managed easily, i.e. packages should be automatically released and updated if they changed. This also involves the creation of a `coala-bears` dependency management tool.
 
@@ -140,7 +140,7 @@ Currently coala holds all bears one repository. This results in a lot of depende
 
 ## Documentation Tests
 
-**Possible mentor(s)**: @sils1297
+**Possible mentor(s)**: @sils1297, @Makman2
 
 Recently, coala switched from a home grown testing framwork to PyTest. This allows us to run documentation as tests to complement our testsuite. This improves the API documentation while giving meaning to some of the tests. This project includes:
 
@@ -150,11 +150,15 @@ Recently, coala switched from a home grown testing framwork to PyTest. This allo
  * Various related test suite refactorings.
  * Work on the coala testing infrastructure, especially the LocalBearTestHelper class and other test generation utilities.
 
+**Difficulty**: Easy
+
 ## coala git integration
 
-**Possible mentor(s)**: @sils1297 (co mentor: @fneu)
+**Possible mentor(s)**: @sils1297, @fneu
 
 This allows to run coala over a commit or the current changes. Ideally support for hg and others may be added later. Take inspiration from git-lint. A prototype of a coala script that runs incrementally over git commits is available at <https://gitlab.com/gitmate/coala-incremental/>.
+
+**Difficulty**: Easy
 
 ## New Bear Design
 
@@ -164,10 +168,9 @@ This project features the implementation of the decorator based bear design to m
 
 A technical prototype of the next generation bear design is available at <https://github.com/coala-analyzer/next-gen-bears-prototype>.
 
-Partial proposals of this project might be possible but won't be rewarded with the bonus.
-
-**Requirements:** Any student approved for this project will have to work closely together with us. It is required to at least fix a medium difficulty bug for the application to be accepted.
-**Bonus:** The new bear design has a 110$ bounty that will be paid if the student completes the project in addition to any support from Google.
+**Difficulty**: Hard
+**Requirements**: Any student approved for this project will have to work closely together with us. It is required to at least fix a medium difficulty bug for the application to be accepted.
+**Bonus**: The new bear design has a 110$ bounty that will be paid if the student completes the project in addition to any support from Google.
 
 ## Extend linter integration
 
@@ -175,9 +178,11 @@ Partial proposals of this project might be possible but won't be rewarded with t
 
 A very easy way to cover a broad spectrum of analysis routines is wrapping linters into coala. Currently we have a `Lint` class which simplifies this integration. Based on this class, a large selection of linters can be implemented rapidly. A tutorial on writing linter bears is available at <http://coala.readthedocs.org/en/latest/Users/Tutorials/Linter_Bears.html>.
 
-This project proposal should contain a concrete list of linters that are wrapped together with concrete improvement proposals to the `Lint` class if needed. Because implementing a linter bear is a rather trivial task it is highly recommended to spice up the project with something interesting, like adding automatic dependency installation to the Lint class.
+This project proposal should contain a concrete list of linters that are wrapped together with concrete improvement proposals to the `Lint` class if needed. Because implementing a linter bear is a rather trivial task it is highly recommended to spice up the project with something interesting, like adding automatic dependency installation to the Lint class. Improving integrations by adding more options can also be part of this.
 
 Upstream contributions to linters are encouranged, e.g. to add auto fixing abilities.
+
+**Difficulty**: Easy
 
 ## Debugging and profiling bears
 
@@ -192,9 +197,12 @@ On this way it would be useful retrieving profiling information while debugging/
 See issues https://github.com/coala-analyzer/coala/issues/565 and
 https://github.com/coala-analyzer/coala/issues/1101.
 
+**Difficulty**: Medium
+**Requirements**: Familiarity with `pdb` is a plus.
+
 ## Generic Spacing Correction
 
-**Possible mentor(s)**: @Makman2
+**Possible mentor(s)**: @Makman2, @sils1297
 
 The goal of this project is to create and implement an algorithm that is
 configurable to various algorithms that figures out the right indentation
@@ -216,6 +224,8 @@ tab/spaces handling for you). The PEP8Bear/autoflake/flake is an example how a
 more sophisticated algorithm specific to a programming language might work.
 
 This project might be combinable with a thesis or research work or lead to one.
+
+**Difficulty**: Hard
 
 ## Language-independent Documentation Formatting
 
@@ -242,9 +252,11 @@ needs to be done next is:
 This project can be extended to other documentation related stuff, like grammar
 checking etc.
 
+**Difficulty**: Hard
+
 ## Writing bears with different programming languages
 
-**Possible mentor(s)**: @Makman2, co-mentor @rubdos, @Udayan12167
+**Possible mentor(s)**: @Makman2, @rubdos, @Udayan12167
 
 Currently bears (our analysis routines) can only be written in Python. For
 performance reasons it would be worth allowing to write them C or even other
@@ -256,11 +268,16 @@ choice.
 
 See issue https://github.com/coala-analyzer/coala/issues/485.
 
+**Difficulty**: Medium
+
 ## coala and GNOME Builder
 
-**Possible mentor(s)**: @AbdealiJK, @sils1297 (possible co mentored by Christian Hergert from GNOME)
+**Possible mentor(s)**: @AbdealiJK, @sils1297 (co mentored by Christian Hergert from GNOME)
 
 coala has plugins for gedit, sublime and atom. We'd like to extend this selection. One important thing is the GNOME builder integration that has to be and can be done properly (with settings via some UI, there's an API for that.) This project might be done in cooperation with GNOME and result in a better plugin API for GNOME Builder in which case it will be co mentored by the creator of Builder.
+
+**Difficulty**: Medium
+**Requirements**: You should sync up with Christian Hergert from GNOME and submit a patch to GNOME Builder.
 
 ## coala and Kate/KDevelop
 
@@ -268,19 +285,26 @@ coala has plugins for gedit, sublime and atom. We'd like to extend this selectio
 
 coala has plugins for gedit, sublime and atom. We'd like to extend this selection. One important thing is the Kate and KDevelop integration that has to be and can be done properly (with settings via some UI). This project might be done in cooperation with KDE.
 
+**Difficulty**: Medium
+**Requirements**: You should definitely sync up with the KDE people and submit a patch!
+
 ## coala Plugins
 
-This project would need to implement several plugins for several editors. Ideally that list should include vim, emacs, IntelliJ/PyCharm, eclipse, Notepad++ .... Part of this project would be coming up with an efficient strategy to make sure all linters are tested and maintained properly.
+This project would need to implement several plugins for several editors. Ideally that list should include vim, emacs, IntelliJ/PyCharm, eclipse, Notepad++ .... Part of this project would be coming up with an efficient strategy to make sure all plugins are tested and maintained properly.
+
+**Difficulty**: Medium
 
 ## coala Website
 
 **Possible mentor(s)**: @AbdealiJK, @sils1297
 
-This project involved Design skills and front-end programming knowledge. It involves creating a static website for coala. First phase would involve ideating on a good design. Once the design is set we would decide on
-which frameworks to use and implement the design. 
+This project involved design skills and front-end programming knowledge. It involves creating a static website for coala. First phase would involve ideating on a good design. Once the design is set we would decide on
+which frameworks to use and implement the design. We have a brainstormed overview of the website and it's structure available at <https://etherpad.gnome.org/p/coala-website>.
 
 Languages: Core frontend languages - HTML, CSS, JS (Maybe coffeescript, Angular and Less also -
 but we're flexible about this.)
+
+**Difficulty**: Medium
 
 ## coala-html
 
@@ -290,11 +314,15 @@ We currently have a lot of good methods to show results with coala-dbus, coala-c
 
 A prototype of such a static website is available at <http://coala-analyzer.github.io/coala-html/>.
 
+**Difficulty**: Easy
+
 ## coala-gui Results View
 
-**Possible mentor(s)**: @Udayan12167
+**Possible mentor(s)**: @Udayan12167, @Makman12167
 
 We currently have a very non functioning gui implementation that only helps in editing the .coafiles. We now want a good results view. The placeholders for that is already there but someone with a little bit of design experience and GTK+ knowledge, although neither is necessary.
+
+**Difficulty**: Medium
 
 ## coala-gui Automation Run
 
@@ -302,18 +330,4 @@ We currently have a very non functioning gui implementation that only helps in e
 
 We want coala to run automatically if the project files changes and some other conditions under which it runs automatically and generates results in the GUI. This is small project could be clubbed with another.
 
-# Google Summer of Code 2015 (under GNOME)
-
-## Gedit code-analysis plugin using coala
-
- * **Student**: @AbdealiJK
- * **Mentor**: @sils1297
-
-The aim of the project is to make a plugin for gedit which can do static analysis on code and make these visible to the user (and if possible, auto-correct). coala, the code-analysis application provides a framework for static analysis along with modularized analyzers called bears. In the project, coala will be extended to support dbus outputs and gedit-code-assistance will be configured to allow coala as an additional backend.
-
-## GNOME GUI for coala
-
- * **Student**: @Udayan12167
- * **Mentor**: @sils1297
-
-“coala is a simple COde AnaLysis Application. Its goal is to make static code analysis easy while remaining completely modular and therefore extendable and language independent”. The goal of my proposal is to implement a GUI for coala and presents an easy to use interface to the user. It has the ability to make coala configuration files to trigger runs using them. It will also show the logs. It will be implemented using PyGTK3.
+**Difficulty**: Medium
