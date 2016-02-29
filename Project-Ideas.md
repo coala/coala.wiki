@@ -22,58 +22,9 @@ Please design your project in a way that you have multiple checkpoints. We'd lik
 
 You can use any project idea listed here or one that came out of your mind - however be sure to make us aware of your plans and start planning your project with us so we can coordinate and - in the worst case - prohibit waste of time from your side. At all cost make sure you find something that interests you. We want this to be a fun and educating experience for you!
 
-Please follow our proposal template. All fields are required if not explicitly indicated otherwise. We love having twitter handles so we can tell people publicly about your great project and successes at <https://twitter.com/coala_analyzer>!
+Please follow the proposal template at <https://wiki.python.org/moin/SummerOfCode/ApplicationTemplate2016>. All fields are required if not explicitly indicated otherwise. We love having twitter handles so we can tell people publicly about your great project and successes at <https://twitter.com/coala_analyzer>!
 
 If needed, you can get further information about GSoC at <http://write.flossmanuals.net/gsocstudentguide/what-is-google-summer-of-code/>.
-
-### Template
-
-```
-First Name:
-Last Name:
-E-Mail Adress:
-GitHub Username:
-Blog:
-Website (optional):
-Twitter (optional):
-
-Country:
-City:
-
-Academic background, including university, major, and expected or
-achieved graduation date for any degree you have or are pursuing:
-
-Possible mentor for this project proposal:
-
-Please describe the ultimate goal for your proposal:
-
-Please describe why you are the right person to work on this particular project:
-
-Please describe how you plan to achieve your project goal. Provide a schedule
-with dates and important milestones, preferably in two week increments:
-
-Will you be able and willing to attend a conference in the EU around August [1]
-sponsorship, at least partially, will be provided:
-
-Please describe what you can show after working on the project for two months [1]:
-
-Please list links to your Open Source contributions to coala and other
-projects, not necessarily on GitHub:
-
-- https://github.com/coala-analyzer/coala/commits/master?author=YOUR_USER_NAME
-- https://github.com/coala-analyzer/coala-bears/commits/master?author=YOUR_USER_NAME
-- ...
-
-Please list and explain other relevant projects you have worked on
-previously and what knowledge you have gained though working on them:
-
-List all other time commitments (university, exams, research, another job, planned
-vacation, etc.) overlapping with any part of the GSoC. If we find out that you are
-pursuing other commitments without notifying us to your best knowledge you will be
-failed. It is ok to have other commitments but please list them:
-
-[1] You will be invited either to GUADEC and possibly another local event.
-```
 
 ## What Happens When you get Accepted
 
