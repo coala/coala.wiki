@@ -89,22 +89,25 @@ There are a few things you should be aware of:
 
 ## Improve Diff Handling
 
-**Possible mentor(s)**: @sils1297, co-mentor @AbdealiJK for the Plugins and @Udayan12167 for the GUI
+**Possible mentor(s)**: @sils1297, @AbdealiJK
 
-We want the bears to be able to submit:
+We want the bears to be able to submit multiple possible patches for one problem and patch generators for one problem. In the end, users should be able to choose between different patches (e.g. for different possible spelling corrections) and perform e.g. variable renamings (coala asks them for the new name and the generated function provided by the bear will generate a patch from that).
 
- * Multiple possible patches for one problem
- * Patch generators for one problem (e.g. ask the user for a new variable name, generate renaming patch for that)
+That needs some concept (to be worked out for the proposal together with us before application submission), implementation in the core infrastructure (the main part) and adaption of editor plugins (if needed) and the CLI.
 
-That needs some concept (to be worked out for the proposal together with us before application submission), implementation in the core infrastructure (the main part) and adaption of editor plugins (if needed) and the GUI (if needed).
+**Difficulty**: hard
+**Requirements**: Talk to us about your proposal! The concept needs to be solid.
 
 ## Jenkins Plugin
 
-**Possible mentor(s)**: @fneu
+**Possible mentor(s)**: @fneu, @Udayan12167
 
 Jenkins has some neat way to show code analysis results - let's use that to provide Jenkins users an awesome usability! The result of this project should be a full fledged Jenkins integration, living in an own repository with a full testsuite.
 
 If you find this fun you'll be the one knowing this component best and will get the chance to maintain it on your own if you want - always with the support of the community guarding your back of course.
+
+**Difficulty**: medium
+**Requirements**: Interaction with the Jenkins community and the submission of a patch to Jenkins would be preferred.
 
 ## Settings Guessing
 
@@ -115,21 +118,25 @@ In the future we want coala to guess several things automatically to provide a n
  * Languages used
  * Certain settings, like indentation; tabs/spaces; ... (per language)
 
-A proposal should contain a feasible concept to implement this.
+coala could thus run a number of specified bears on the code files with different but sensible configurations and compare the number of raised results, automatically choosing the configuration that yields the lowest number of results.
+
+**Difficulty**: medium
 
 ## Result Confidence
 
-**Possible mentor(s)**: @sils1297, @Udayan12167
+**Possible mentor(s)**: @sils1297, @Udayan12167, co mentor @AbdealiJK
 
-coala's results already have a severity, but this is not really the same as the confidence, which expresses how likely it is that a result - severe or not - might be a false positive. This project is about adding a confidence to the Result object and setting it correctly for a number of bears.
+coala's results already have a severity, but this is not really the same as the confidence, which expresses how likely it is that a result - severe or not - might be a false positive. This project is about adding a confidence to the Result object and setting it correctly for a number of bears. It should also involve integrating the confidence into the CLI, CI, JSON output as well as some plugins.
 
-This project might be combined with other small tasks to form a full project.
+**Difficulty**: easy
 
 ## Decentralizing Bears
 
 **Possible mentor(s)**: @AbdealiJK
 
 Currently coala holds all bears one repository. This results in a lot of dependencies for the coala project - you can either get all bears or none of them. The goal of this project is to move out each bear in an own PyPI package. Part of that is setting up continuous integration and release automation so those can be managed easily, i.e. packages should be automatically released and updated if they changed. This also involves the creation of a `coala-bears` dependency management tool.
+
+**Difficulty**: Medium
 
 ## Documentation Tests
 
