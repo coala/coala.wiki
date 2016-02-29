@@ -328,6 +328,14 @@ A prototype of such a static website is available at <http://coala-analyzer.gith
 
 **Difficulty**: Easy
 
+## coala brython demo inside a browser
+
+**Possible mentor(s)**: @AbdealiJK, @sils1297
+
+We currently have a lot of good methods to show results with coala. One really nice method is to actually run it inside a browser. A lot of bears cannot do this, but about 10-15 of the bears which are pure python or JS projects can be run inside browsers easily. This project invoved refactoring coala and brython appropriately to get the demo inside a browser working.
+
+**Difficulty**: Medium
+
 ## coala-gui Results View
 
 **Possible mentor(s)**: @Udayan12167, @Makman12167
