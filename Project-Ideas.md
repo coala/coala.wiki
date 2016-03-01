@@ -125,6 +125,8 @@ A technical prototype of the next generation bear design is available at <https:
 **Requirements**: Any student approved for this project will have to work closely together with us. It is required to at least fix a medium difficulty bug for the application to be accepted.
 **Bonus**: The new bear design has a 110$ bounty that will be paid if the student completes the project in addition to any support from Google.
 
+**Related issue(s)**: https://github.com/coala-analyzer/coala/issues/933
+
 ## Extend linter integration
 
 **Possible mentor(s)**: @sils1297, @AbdealiJK, @Makman2
@@ -153,6 +155,8 @@ https://github.com/coala-analyzer/coala/issues/1101.
 **Difficulty**: Medium
 **Requirements**: Familiarity with `pdb` is a plus.
 
+**Related issue(s)**: https://github.com/coala-analyzer/coala/issues/565, https://github.com/coala-analyzer/coala/issues/1101
+
 ## Generic Spacing Correction
 
 **Possible mentor(s)**: @Makman2, @sils1297
@@ -179,6 +183,8 @@ more sophisticated algorithm specific to a programming language might work.
 This project might be combinable with a thesis or research work or lead to one.
 
 **Difficulty**: Hard
+
+**Related issue(s)**: https://github.com/coala-analyzer/coala-bears/issues/40
 
 ## Language-independent Documentation Formatting
 
@@ -207,6 +213,8 @@ checking etc.
 
 **Difficulty**: Hard
 
+**Related issue(s)**: https://github.com/coala-analyzer/coala-bears/issues/34
+
 ## Writing bears with different programming languages
 
 **Possible mentor(s)**: @Makman2, @rubdos, @Udayan12167
@@ -219,9 +227,9 @@ need to switch to Python.
 This project allows you to write such a bear-frontend for a language of your
 choice.
 
-See issue https://github.com/coala-analyzer/coala/issues/485.
-
 **Difficulty**: Medium
+
+**Related issue(s)**:  https://github.com/coala-analyzer/coala/issues/485
 
 ## coala and GNOME Builder
 
@@ -259,8 +267,6 @@ This project would need to implement several plugins for several editors. Ideall
 
 **Difficulty**: Medium
 
-**Related issue(s)**: 
-
 ## coala Website
 
 **Possible mentor(s)**: @AbdealiJK, @sils1297
@@ -273,7 +279,7 @@ but we're flexible about this.)
 
 **Difficulty**: Medium
 
-**Related issue(s)**: 
+**Related issue(s)**: https://github.com/coala-analyzer/website/issues
 
 ## coala-html
 
