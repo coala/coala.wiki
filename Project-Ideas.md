@@ -52,6 +52,10 @@ That needs some concept (to be worked out for the proposal together with us befo
 
 **Requirements**: Talk to us about your proposal! The concept needs to be solid.
 
+
+***
+
+
 ## Jenkins Plugin
 
 **Possible mentor(s)**: @fneu, @Udayan12167
@@ -63,6 +67,10 @@ If you find this fun you'll be the one knowing this component best and will get 
 **Difficulty**: Medium
 
 **Requirements**: Interaction with the Jenkins community and the submission of a patch to Jenkins would be preferred.
+
+
+***
+
 
 ## Settings Guessing
 
@@ -77,6 +85,10 @@ coala could thus run a number of specified bears on the code files with differen
 
 **Difficulty**: Medium
 
+
+***
+
+
 ## Result Confidence
 
 **Possible mentor(s)**: @sils1297, @Udayan12167, co mentor @AbdealiJK
@@ -85,6 +97,10 @@ coala's results already have a severity, but this is not really the same as the 
 
 **Difficulty**: Easy
 
+
+***
+
+
 ## Decentralizing Bears
 
 **Possible mentor(s)**: @AbdealiJK, @sils1297
@@ -92,6 +108,10 @@ coala's results already have a severity, but this is not really the same as the 
 Currently coala holds all bears one repository. This results in a lot of dependencies for the coala project - you can either get all bears or none of them. The goal of this project is to move out each bear in an own PyPI package. Part of that is setting up continuous integration and release automation so those can be managed easily, i.e. packages should be automatically released and updated if they changed. This also involves the creation of a `coala-bears` dependency management tool.
 
 **Difficulty**: Medium
+
+
+***
+
 
 ## Documentation Tests
 
@@ -107,6 +127,10 @@ Recently, coala switched from a home grown testing framwork to PyTest. This allo
 
 **Difficulty**: Easy
 
+
+***
+
+
 ## coala git integration
 
 **Possible mentor(s)**: @sils1297, @fneu
@@ -114,6 +138,10 @@ Recently, coala switched from a home grown testing framwork to PyTest. This allo
 This allows to run coala over a commit or the current changes. Ideally support for hg and others may be added later. Take inspiration from git-lint. A prototype of a coala script that runs incrementally over git commits is available at <https://gitlab.com/gitmate/coala-incremental/>.
 
 **Difficulty**: Easy
+
+
+***
+
 
 ## New Bear Design
 
@@ -131,6 +159,10 @@ A technical prototype of the next generation bear design is available at <https:
 
 **Related issue(s)**: https://github.com/coala-analyzer/coala/issues/933
 
+
+***
+
+
 ## Extend linter integration
 
 **Possible mentor(s)**: @sils1297, @AbdealiJK, @Makman2
@@ -142,6 +174,10 @@ This project proposal should contain a concrete list of linters that are wrapped
 Upstream contributions to linters are encouranged, e.g. to add auto fixing abilities.
 
 **Difficulty**: Easy
+
+
+***
+
 
 ## Debugging and profiling bears
 
@@ -161,6 +197,10 @@ https://github.com/coala-analyzer/coala/issues/1101.
 **Requirements**: Familiarity with `pdb` is a plus.
 
 **Related issue(s)**: https://github.com/coala-analyzer/coala/issues/565, https://github.com/coala-analyzer/coala/issues/1101
+
+
+***
+
 
 ## Generic Spacing Correction
 
@@ -191,6 +231,10 @@ This project might be combinable with a thesis or research work or lead to one.
 
 **Related issue(s)**: https://github.com/coala-analyzer/coala-bears/issues/40
 
+
+***
+
+
 ## Language-independent Documentation Formatting
 
 **Possible mentor(s)**: @Makman2, @Udayan12167
@@ -220,6 +264,10 @@ checking etc.
 
 **Related issue(s)**: https://github.com/coala-analyzer/coala-bears/issues/34
 
+
+***
+
+
 ## Writing bears with different programming languages
 
 **Possible mentor(s)**: @Makman2, @rubdos, @Udayan12167
@@ -236,6 +284,10 @@ choice.
 
 **Related issue(s)**:  https://github.com/coala-analyzer/coala/issues/485
 
+
+***
+
+
 ## coala and GNOME Builder
 
 **Possible mentor(s)**: @AbdealiJK, @sils1297 (co mentored by Christian Hergert from GNOME)
@@ -245,6 +297,10 @@ coala has plugins for gedit, sublime and atom. We'd like to extend this selectio
 **Difficulty**: Medium
 
 **Requirements**: You should sync up with Christian Hergert from GNOME and submit a patch to GNOME Builder.
+
+
+***
+
 
 ## coala and Kate/KDevelop/KWrite
 
@@ -256,6 +312,10 @@ coala has plugins for gedit, sublime and atom. We'd like to extend this selectio
 
 **Requirements**: You should definitely sync up with the KDE people and submit a patch!
 
+
+***
+
+
 ## Eclipse Plugins
 
 **Possible mentor(s)**: @AbdealiJK, @sils1297
@@ -266,6 +326,10 @@ This project would need to implement plugins for eclipse. Eclipse has a really n
 
 **Languages**: Java, Python
 
+
+***
+
+
 ## coala general Plugins
 
 **Possible mentor(s)**: @AbdealiJK, @sils1297
@@ -273,6 +337,10 @@ This project would need to implement plugins for eclipse. Eclipse has a really n
 This project would need to implement several plugins for several editors. Ideally that list should include vim, emacs, IntelliJ/PyCharm, Notepad++ .... Part of this project would be coming up with an efficient strategy to make sure all plugins are tested and maintained properly.
 
 **Difficulty**: Medium
+
+
+***
+
 
 ## coala Website
 
@@ -288,6 +356,10 @@ but we're flexible about this.)
 
 **Related issue(s)**: https://github.com/coala-analyzer/website/issues
 
+
+***
+
+
 ## coala-html
 
 **Possible mentor(s)**: @AbdealiJK, @sils1297
@@ -300,6 +372,10 @@ A prototype of such a static website is available at <http://coala-analyzer.gith
 
 **Related issue(s)**: https://github.com/coala-analyzer/coala-html/issues
 
+
+***
+
+
 ## coala brython demo inside a browser
 
 **Possible mentor(s)**: @AbdealiJK, @sils1297
@@ -310,6 +386,10 @@ We currently have a lot of good methods to show results with coala. One really n
 
 **Related issue(s)**: https://github.com/coala-analyzer/website/issues/20
 
+
+***
+
+
 ## coala-gui Results View
 
 **Possible mentor(s)**: @Udayan12167, @Makman12167
@@ -319,6 +399,10 @@ We currently have a very non functioning gui implementation that only helps in e
 **Difficulty**: Medium
 
 **Related issue(s)**: https://github.com/coala-analyzer/coala-gui/issues/9
+
+
+***
+
 
 ## coala-gui Automation Run
 
