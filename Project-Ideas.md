@@ -8,13 +8,13 @@ https://github.com/coala-analyzer/coala/wiki/Getting-Started-to-Contribute will 
 
 You can contact all mentors and admins on <https://gitter.im/coala-analyzer/coala>. The following people are potential mentors and all have extensive experience:
 
-- @sils1297
-- @Makman2
-- @AbdealiJK
-- @Udayan12167
-- @fneu
+- [@sils1297](https://github.com/sils1297)
+- [@Makman2](https://github.com/Makman2)
+- [@AbdealiJK](https://github.com/AbdealiJK)
+- [@Udayan12167](https://github.com/Udayan12167)
+- [@fneu](https://github.com/fneu)
 
-If you have particular questions or problems with a mentor (or an admin), feel free to approach our GSoC administrators @Makman2,@sils1297 or @fneu privately on Gitter so we can help you resolving it. If you have problems contacting your mentor, contact us ASAP.
+If you have particular questions or problems with a mentor (or an admin), feel free to approach our GSoC administrators @Makman2, @sils1297 or @fneu privately on [Gitter](https://gitter.im/coala-analyzer/coala) so we can help you resolving it. If you have problems contacting your mentor, contact us ASAP.
 
 ## Working out a Proposal
 
