@@ -19,6 +19,8 @@ If you have particular questions or problems with a mentor (or an admin), feel f
 ## Working out a Proposal
 
 **See also**: An example project from a student in GSoC 2014 (a GNOME+coala project) - [link](https://docs.google.com/document/d/1ytuj-WzzHcHm_BZdJ7pK25CJzPHlHw2AIlfv7UQivlE/edit)
+
+Please ping @sils1297 or @AbdealiJK if you plan to apply, we're currently doing some central coordination to help you avoid clashes with other good participants to increase the chances of everybody getting accepted.
  
 Please design your project in a way that you have multiple checkpoints. We'd like you to specify at least three partial goals so if something goes wrong for a valid reason, we can rearrange your schedule meaningfully. Each of those goals has to be merged into the main coala codebase in order for it to be considered "complete". You should be aware of what that involves for you (writing tests, going through extensive code review, learning :), reiterating).
 
