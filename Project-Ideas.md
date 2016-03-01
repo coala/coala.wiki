@@ -49,6 +49,7 @@ We want the bears to be able to submit multiple possible patches for one problem
 That needs some concept (to be worked out for the proposal together with us before application submission), implementation in the core infrastructure (the main part) and adaption of editor plugins (if needed) and the CLI.
 
 **Difficulty**: Hard
+
 **Requirements**: Talk to us about your proposal! The concept needs to be solid.
 
 ## Jenkins Plugin
@@ -60,6 +61,7 @@ Jenkins has some neat way to show code analysis results - let's use that to prov
 If you find this fun you'll be the one knowing this component best and will get the chance to maintain it on your own if you want - always with the support of the community guarding your back of course.
 
 **Difficulty**: Medium
+
 **Requirements**: Interaction with the Jenkins community and the submission of a patch to Jenkins would be preferred.
 
 ## Settings Guessing
@@ -122,7 +124,9 @@ This project features the implementation of the decorator based bear design to m
 A technical prototype of the next generation bear design is available at <https://github.com/coala-analyzer/next-gen-bears-prototype>.
 
 **Difficulty**: Hard
+
 **Requirements**: Any student approved for this project will have to work closely together with us. It is required to at least fix a medium difficulty bug for the application to be accepted.
+
 **Bonus**: The new bear design has a 110$ bounty that will be paid if the student completes the project in addition to any support from Google.
 
 **Related issue(s)**: https://github.com/coala-analyzer/coala/issues/933
@@ -153,6 +157,7 @@ See issues https://github.com/coala-analyzer/coala/issues/565 and
 https://github.com/coala-analyzer/coala/issues/1101.
 
 **Difficulty**: Medium
+
 **Requirements**: Familiarity with `pdb` is a plus.
 
 **Related issue(s)**: https://github.com/coala-analyzer/coala/issues/565, https://github.com/coala-analyzer/coala/issues/1101
@@ -238,6 +243,7 @@ choice.
 coala has plugins for gedit, sublime and atom. We'd like to extend this selection. One important thing is the GNOME builder integration that has to be and can be done properly (with settings via some UI, there's an API for that.) This project might be done in cooperation with GNOME and result in a better plugin API for GNOME Builder in which case it will be co mentored by the creator of Builder.
 
 **Difficulty**: Medium
+
 **Requirements**: You should sync up with Christian Hergert from GNOME and submit a patch to GNOME Builder.
 
 ## coala and Kate/KDevelop/KWrite
@@ -247,6 +253,7 @@ coala has plugins for gedit, sublime and atom. We'd like to extend this selectio
 coala has plugins for gedit, sublime and atom. We'd like to extend this selection. One important thing is the Kate and KDevelop integration that has to be and can be done properly (with settings via some UI). This project might be done in cooperation with KDE. It's majorly meant for developers who currently use KDevelop and KDE based editors to get the capabilities of coala easily!
 
 **Difficulty**: Medium
+
 **Requirements**: You should definitely sync up with the KDE people and submit a patch!
 
 ## Eclipse Plugins
