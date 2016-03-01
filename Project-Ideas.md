@@ -259,6 +259,8 @@ This project would need to implement several plugins for several editors. Ideall
 
 **Difficulty**: Medium
 
+**Related issue(s)**: 
+
 ## coala Website
 
 **Possible mentor(s)**: @AbdealiJK, @sils1297
@@ -271,6 +273,8 @@ but we're flexible about this.)
 
 **Difficulty**: Medium
 
+**Related issue(s)**: 
+
 ## coala-html
 
 **Possible mentor(s)**: @AbdealiJK, @sils1297
@@ -281,6 +285,8 @@ A prototype of such a static website is available at <http://coala-analyzer.gith
 
 **Difficulty**: Easy
 
+**Related issue(s)**: https://github.com/coala-analyzer/coala-html/issues
+
 ## coala brython demo inside a browser
 
 **Possible mentor(s)**: @AbdealiJK, @sils1297
@@ -288,6 +294,8 @@ A prototype of such a static website is available at <http://coala-analyzer.gith
 We currently have a lot of good methods to show results with coala. One really nice method is to actually run it inside a browser. A lot of bears cannot do this, but about 10-15 of the bears which are pure python or JS projects can be run inside browsers easily. This project invoved refactoring coala and brython appropriately to get the demo inside a browser working.
 
 **Difficulty**: Medium
+
+**Related issue(s)**: https://github.com/coala-analyzer/website/issues/20
 
 ## coala-gui Results View
 
@@ -297,6 +305,8 @@ We currently have a very non functioning gui implementation that only helps in e
 
 **Difficulty**: Medium
 
+**Related issue(s)**: https://github.com/coala-analyzer/coala-gui/issues/9
+
 ## coala-gui Automation Run
 
 **Possible mentor(s)**: @Udayan12167
@@ -304,3 +314,5 @@ We currently have a very non functioning gui implementation that only helps in e
 We want coala to run automatically if the project files changes and some other conditions under which it runs automatically and generates results in the GUI. This is small project could be clubbed with another.
 
 **Difficulty**: Medium
+
+**Related issue(s)**: https://github.com/coala-analyzer/coala-gui/issues/10
