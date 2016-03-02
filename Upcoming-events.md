@@ -24,11 +24,17 @@ German for "Linuxweeks". <linuxwochen.at>
 
 **Participants**: @sils1297 @sims1253
 
-# 28.05-05.06 - Pycon
+# 28.05-05.05 - Pycon
 
 Pycon 2016 is being held in Portland, Oregon **between 28 May and 5 June**. PyCon is the largest annual gathering for the community using and developing the open-source Python programming language. PyCon is organized by the Python community for the community. They try to keep registration far cheaper than most comparable technology conferences, to make PyCon accessible to the widest group possible. PyCon is a diverse conference dedicated to providing an enjoyable experience to everyone.Their code of conduct is intended to help everyone maintain the PyCon spirit.
 
-Participants: Sils1297
+**Date**: May 28 to June 05 (2016)
+
+**Location**: Portland, Oregon
+
+**Participants**: @sils1297, @justuswilhelm
+
+**Activities**: @sils1297 applied for a room so we can do a sprint on coala and engage some newcomers.
 
 # 17.07-24.07 - Europython
 
@@ -36,3 +42,11 @@ It is the largest Python conference in Europe. Regular ticket sales have started
 You can buy tickets @ https://ep2016.europython.eu/en/registration/.
 They have also published the Call for Proposals for EuroPython 2016. This will run until March 6, so please submit your proposals early.
 You can access it at https://ep2016.europython.eu/en/call-for-proposals/. It is being held on **17-24 July** in **Bilbao**.
+
+**Date**: July 17-24 (2016)
+
+**Location**: Bilbao
+
+**Participants**: @sils1297
+
+**Activities**: @sils1297 will do a presentation on coala at least. Maybe something else? A poster may come close to our stand at FOSDEM?
