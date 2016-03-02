@@ -1,13 +1,13 @@
-
 # 18.03-20.03 - Fossasia
 
 Fossasia is bringing together an inspiring community across borders and ages to form a better future with Open Technologies and ICT. It is Organizing training programs and coding meet ups for thousands of young kids, Open Tech developers and designers every year.
 
 Fossasia 2016 is being held in **March 18-20** in **Singapore**! Get your tickets here http://www.eventnook.com/event/register/56463
 
-For more info about coala at Fossasia, check this https://github.com/coala-analyzer/coala/wiki/FOSSASIA.
-
-Participants: Sudheesh, Udayan, Ankitstarski
+**Date**: March 18-20 (2016)
+**Location**: Singapore
+**Participants**: Sudheesh, Udayan, Ankitstarski
+**Wiki Page**: https://github.com/coala-analyzer/coala/wiki/FOSSASIA
 
 # 29.04-30.04 - Linuxtage
 
