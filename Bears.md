@@ -21,26 +21,26 @@ Linters:
  - [ ] - Java - using `java -Xlint`
  - [x] - Java - checkstyle
  - [x] - CSS - csslint
- - [ ] - reStructuredText - rst
+ - [x] - reStructuredText - rst
  - [x] - Markdown - remark
  - [x] - Natural Language: Alex, proselint
  - [x] - C# - using mono's `mcs`
  - [x] - Dockerfile - dockerfile_lint
  - [ ] - Bash : shellcheck
- - [ ] - HTML : HTML-lint or HTML tidy
+ - [x] - HTML : HTML-lint or HTML tidy
  - [ ] - CSV : 
  - [ ] - TEX : chktex
- - [ ] - Matlab : Matlab's mlint
- - [ ] - R : lintr
- - [ ] - XML : xmllint
+ - [x] - Matlab : Matlab's mlint
+ - [x] - R : lintr
+ - [x] - XML : xmllint
  - [ ] - XML schema validation
- - [ ] - YAML : yaml-js
- - [ ] - CoffeScript - coffeelint
- - [ ] - Haskell : hlint
+ - [x] - YAML : yaml-js
+ - [x] - CoffeScript - coffeelint
+ - [x] - Haskell : hlint
  - [ ] - Bootstrap - bootlint
  - [ ] - Gettext - Dennis
- - [ ] - Go : golint
- - [ ] - SQL - sqlint
+ - [x] - Go : golint
+ - [x] - SQL - sqlint
 
 Auto fixers:
  - [x] - Python : autopep8
