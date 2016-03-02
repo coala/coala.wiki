@@ -14,6 +14,8 @@ Fossasia 2016 is being held in **March 18-20** in **Singapore**! Get your ticket
 
 **Activities**: Udayan will have a talk, all will do a stand with lots of stuff.
 
+**Sponsoring**: Google has funded all participant since they are ex GSoC. Viper Development (viperdev.io) will fund t shirts, beer and stuff.
+
 # 28.04-30.04 - Linuxwochen
 
 German for "Linuxweeks". <linuxwochen.at>
@@ -26,6 +28,8 @@ German for "Linuxweeks". <linuxwochen.at>
 
 **Activities**: @sils1297 applied for a lightning talk (introducing coala), a workshop (learning to contribute to an OS project on the example of coala) and a stand (coala - beer and shirts and stuff)
 
+**Sponsoring**: Viper Development (viperdev.io) will fund @sils1297 and partly @sims1253.
+
 # 28.05-05.05 - Pycon
 
 Pycon 2016 is being held in Portland, Oregon **between 28 May and 5 June**. PyCon is the largest annual gathering for the community using and developing the open-source Python programming language. PyCon is organized by the Python community for the community. They try to keep registration far cheaper than most comparable technology conferences, to make PyCon accessible to the widest group possible. PyCon is a diverse conference dedicated to providing an enjoyable experience to everyone.Their code of conduct is intended to help everyone maintain the PyCon spirit.
@@ -37,6 +41,8 @@ Pycon 2016 is being held in Portland, Oregon **between 28 May and 5 June**. PyCo
 **Participants**: @sils1297, @justuswilhelm
 
 **Activities**: @sils1297 applied for a room so we can do a sprint on coala and engage some newcomers.
+
+**Sponsoring**: @sils1297 applied for direct sponsoring from the conference.
 
 # 17.07-24.07 - Europython
 
@@ -52,3 +58,5 @@ You can access it at https://ep2016.europython.eu/en/call-for-proposals/. It is 
 **Participants**: @sils1297
 
 **Activities**: @sils1297 will do a presentation on coala at least. Maybe something else? A poster may come close to our stand at FOSDEM?
+
+**Sponsoring**: Application for direct sponsoring from the conference is still open!
