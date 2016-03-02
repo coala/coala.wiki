@@ -12,18 +12,17 @@ Fossasia 2016 is being held in **March 18-20** in **Singapore**! Get your ticket
 
 **Wiki Page**: https://github.com/coala-analyzer/coala/wiki/FOSSASIA
 
-# 29.04-30.04 - Linuxtage
+**Activities**: Udayan will have a talk, all will do a stand with lots of stuff.
 
-Linuxtage is an upcoming event coming to Austria on **29-30th April 2016**. It is roughly translated to english into "Linux days". The theme of the next Linux Days is "Nobody has to steal the intention your data". The Linux Days are organized entirely by voluntary helpers - only through hundreds of hours of voluntary work is one such event happen! If you want to be there, to organize a great event with, log in graz16@linuxtage.at ! There is something for everybody:
+# 28.04-30.04 - Linuxwochen
 
-* Graphic design (posters, flyers, programs)
-* PR, social media support
-* taking photos
-* Film
-* Supervision of lecturer
-* Website Programming
+German for "Linuxweeks". <linuxwochen.at>
 
-Participants: Sils1297, Sims1253
+**Date**: April 28-30 (2016)
+
+**Location**: Vienna
+
+**Participants**: @sils1297 @sims1253
 
 # 28.05-05.06 - Pycon
 
