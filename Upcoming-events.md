@@ -14,7 +14,7 @@ Fossasia 2016 is being held in **March 18-20** in **Singapore**! Get your ticket
 
 **Activities**: Udayan will have a talk, all will do a stand with lots of stuff.
 
-**Sponsoring**: Google has funded all participant since they are ex GSoC. Viper Development (viperdev.io) will fund t shirts, beer and stuff.
+**Sponsoring**: Google has funded all participant since they are ex GSoC. Viper Development (viperdev.io) will fund t shirts, beer and stuff. All donations will go to a new coala fund.
 
 # 28.04-30.04 - Linuxwochen
 
