@@ -5,8 +5,11 @@ Fossasia is bringing together an inspiring community across borders and ages to 
 Fossasia 2016 is being held in **March 18-20** in **Singapore**! Get your tickets here http://www.eventnook.com/event/register/56463
 
 **Date**: March 18-20 (2016)
+
 **Location**: Singapore
+
 **Participants**: Sudheesh, Udayan, Ankitstarski
+
 **Wiki Page**: https://github.com/coala-analyzer/coala/wiki/FOSSASIA
 
 # 29.04-30.04 - Linuxtage
