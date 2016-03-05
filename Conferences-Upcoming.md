@@ -69,3 +69,23 @@ You can access it at https://ep2016.europython.eu/en/call-for-proposals/. It is 
 **Sponsoring**: Application for direct sponsoring from the conference is still open!
 
 **Channel**: https://gitter.im/coala-analyzer/coala/europython
+
+# 12.08. - 17.08. GUADEC
+
+GUADEC is the main conference for GNOME users, developers, foundation leaders, individuals, governments and businesses worldwide. GUADEC is not just a software conference though! People come together to meet collaborators from chat rooms and mailing lists, to network, to visit old friends and make new ones, and to have fun.
+
+**Date**: August 12-17 (2016)
+
+**Location**: Kahrlsruhe
+
+**Participants**: @sils1297, hopefully all GSoC students
+
+**Activities**:
+
+- @sils1297 will do a lightning talk on how coala goes, many people might remember it from last time
+- Anyone wants to do a full talk on something coala related?
+- It should be easy to get a room for a BoF.
+
+**Sponsoring**: Application for sponsorship from GNOME not open yet. We'll ask PSF for sponsorship for GSoC students.
+
+**Channel**: https://gitter.im/coala-analyzer/coala/GUADEC
