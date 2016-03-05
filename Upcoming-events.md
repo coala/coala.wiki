@@ -28,7 +28,7 @@ German for "Linuxweeks". <linuxwochen.at>
 
 **Participants**: @sils1297 @sims1253
 
-**Activities**: @sils1297 applied for a lightning talk (introducing coala), a workshop (learning to contribute to an OS project on the example of coala) and a stand (coala - beer and shirts and stuff)
+**Activities**: @https://gitter.im/coala-analyzer/fossasiasils1297 applied for a lightning talk (introducing coala), a workshop (learning to contribute to an OS project on the example of coala) and a stand (coala - beer and shirts and stuff)
 
 **Sponsoring**: Viper Development (viperdev.io) will fund @sils1297 and partly @sims1253.
 
@@ -57,9 +57,13 @@ You can access it at https://ep2016.europython.eu/en/call-for-proposals/. It is 
 
 **Location**: Bilbao
 
-**Participants**: @sils1297
+**Participants**: @sils1297, @tushar-rishav if sponsored
 
-**Activities**: @sils1297 will do a presentation on coala at least. Maybe something else? A poster may come close to our stand at FOSDEM?
+**Activities**:
+
+- @sils1297 will do a presentation on coala
+- @tushar-rishav plans to do a "contribute to OS" workshop for newcomers where people go through the coala newcomer program
+- Maybe something else? A poster may come close to our stand at FOSDEM?
 
 **Sponsoring**: Application for direct sponsoring from the conference is still open!
 
