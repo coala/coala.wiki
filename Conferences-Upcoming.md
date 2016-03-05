@@ -106,6 +106,8 @@ Annually bringing ownCloud Contributors from around the world together for a wee
 
 # 02.10.- 03.10. PyCon India 2016
 
+PyCon India, the premier conference in India on using and developing the Python programming language is conducted annually by the Python developer community. It attracts the best Python programmers from across the country and abroad.
+
 **Date**: October 2 - 3 (2016)
 
 **Location**: New Delhi, India
