@@ -103,3 +103,15 @@ Annually bringing ownCloud Contributors from around the world together for a wee
 **Activities**: TODO
 
 **Sponsoring**: Maybe we can convince Jos that if we come and add lots of coafiles improving ownCloud code quality we'll get some sponsoring?
+
+# 02.10.- 03.10. PyCon India 2016
+
+**Date**: October 2 - 3 (2016)
+
+**Location**: New Delhi, India
+
+**Participants**: @SanketDG
+
+**Activities**: We should try getting a stand there.
+
+**Sponsoring**: https://in.pycon.org/2016/sponsorship.html
