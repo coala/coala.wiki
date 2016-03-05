@@ -62,7 +62,8 @@ You can access it at https://ep2016.europython.eu/en/call-for-proposals/. It is 
 **Activities**:
 
 - @sils1297 will do a presentation on coala
-- @tushar-rishav plans to do a "contribute to OS" workshop for newcomers where people go through the coala newcomer program
+- @tushar-rishav plans to do a "contribute to OS" workshop for newcomers where people go through the coala newcomer program and learn git, rebase, commit messages and so on. After that they are qualified to contribute to other OS projects as well since we have rather high guidelines on contributions.
+- We will hopefully do a sprint! All coala hackers present in one room and potentially newcomers!
 - Maybe something else? A poster may come close to our stand at FOSDEM?
 
 **Sponsoring**: Application for direct sponsoring from the conference is still open!
