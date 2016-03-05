@@ -98,7 +98,7 @@ Annually bringing ownCloud Contributors from around the world together for a wee
 
 **Location**: Berlin
 
-**Participants**: @sils1297, possibly @AbdealiJK, others?
+**Participants**: @sils1297, others?
 
 **Activities**: TODO
 
