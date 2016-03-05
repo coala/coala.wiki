@@ -16,6 +16,8 @@ Fossasia 2016 is being held in **March 18-20** in **Singapore**! Get your ticket
 
 **Sponsoring**: Google has funded all participant since they are ex GSoC. Viper Development (viperdev.io) will fund t shirts, beer and stuff. All donations will go to a new coala fund.
 
+**Channel**: https://gitter.im/coala-analyzer/fossasia
+
 # 28.04-30.04 - Linuxwochen
 
 German for "Linuxweeks". <linuxwochen.at>
@@ -60,3 +62,5 @@ You can access it at https://ep2016.europython.eu/en/call-for-proposals/. It is 
 **Activities**: @sils1297 will do a presentation on coala at least. Maybe something else? A poster may come close to our stand at FOSDEM?
 
 **Sponsoring**: Application for direct sponsoring from the conference is still open!
+
+**Channel**: https://gitter.im/coala-analyzer/coala/europython
