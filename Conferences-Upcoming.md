@@ -89,3 +89,17 @@ GUADEC is the main conference for GNOME users, developers, foundation leaders, i
 **Sponsoring**: Application for sponsorship from GNOME not open yet. We'll ask PSF for sponsorship for GSoC students.
 
 **Channel**: https://gitter.im/coala-analyzer/coala/GUADEC
+
+# 09.09.-15.09. ownCloud Contributor Conference
+
+Annually bringing ownCloud Contributors from around the world together for a week of coding, design, discussion, talks & fun.
+
+**Date**: September 9 - 15 (2016)
+
+**Location**: Berlin
+
+**Participants**: @sils1297, possibly @AbdealiJK, others?
+
+**Activities**: TODO
+
+**Sponsoring**: Maybe we can convince Jos that if we come and add lots of coafiles improving ownCloud code quality we'll get some sponsoring?
