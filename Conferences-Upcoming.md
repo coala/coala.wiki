@@ -117,3 +117,5 @@ PyCon India, the premier conference in India on using and developing the Python 
 **Activities**: We should try getting a stand there.
 
 **Sponsoring**: https://in.pycon.org/2016/sponsorship.html
+
+**Channel**: https://gitter.im/coala-analyzer/pycon-india
