@@ -1,4 +1,4 @@
-![coala image](https://avatars2.githubusercontent.com/coala-analyzer?&s=210)
+![coala image](https://avatars2.githubusercontent.com/coala-analyzer?&s=200)
 coala
 =====
 
