@@ -1,5 +1,4 @@
-[[[https://raw.githubusercontent.com/coala-analyzer/coala-artwork/master/artwork/logo/coala_color.svg|alt="coala Logo"|height=210px|width=210px]]](http://coala-analyzer.org/)
-
+![coala image](https://avatars2.githubusercontent.com/coala-analyzer?&s=210)
 coala
 =====
 
