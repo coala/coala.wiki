@@ -33,6 +33,7 @@ Please follow the **proposal template** at <https://wiki.python.org/moin/SummerO
 projects**, not necessarily on GitHub or related to coala! Example:
     - https://github.com/coala-analyzer/coala/commits/master?author=YOUR_USER_NAME
     - https://github.com/coala-analyzer/coala-bears/commits/master?author=YOUR_USER_NAME
+- Will you be able to join us for a conference such as EuroPython or GUADEC and present your work if at least partial sponsorship will be provided? (See https://github.com/coala-analyzer/coala/wiki/Conferences-Upcoming)
 - We love having twitter handles so we can tell people publicly about your great project and successes at <https://twitter.com/coala_analyzer>! (Not required but recommended.)
 
 If needed, you can get further information about GSoC at <http://write.flossmanuals.net/gsocstudentguide/what-is-google-summer-of-code/>.
