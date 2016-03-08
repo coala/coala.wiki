@@ -13,6 +13,7 @@ You can contact all mentors and admins on our Gitter coala GSoC channel <https:/
 - [@AbdealiJK](https://github.com/AbdealiJK)
 - [@Udayan12167](https://github.com/Udayan12167)
 - [@fneu](https://github.com/fneu)
+- [@justuswilhelm](https://github.com/justuswilhelm)
 
 If you have particular questions or problems with a mentor (or an admin), feel free to approach our GSoC administrators @Makman2, @sils1297 or @fneu privately on [Gitter](https://gitter.im/coala-analyzer/coala/gsoc) so we can help you resolving it. If you have problems contacting your mentor, contact us ASAP.
 
