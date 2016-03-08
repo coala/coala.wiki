@@ -23,11 +23,17 @@ If you have particular questions or problems with a mentor (or an admin), feel f
 
 Please ping @sils1297 or @AbdealiJK if you plan to apply, we're currently doing some central coordination to help you avoid clashes with other good participants to increase the chances of everybody getting accepted.
  
-Please design your project in a way that you have multiple checkpoints. We'd like you to specify at least three partial goals so if something goes wrong for a valid reason, we can rearrange your schedule meaningfully. Each of those goals has to be merged into the main coala codebase in order for it to be considered "complete". You should be aware of what that involves for you (writing tests, going through extensive code review, learning :), reiterating).
+Please design your project in a way that you have **multiple checkpoints**. We'd like you to specify at least three partial goals so if something goes wrong for a valid reason, we can rearrange your schedule meaningfully. Each of those goals has to be merged into the main coala codebase in order for it to be considered "complete". You should be aware of what that involves for you (writing tests, going through extensive code review, learning :), reiterating).
 
 You can use any project idea listed here or one that came out of your mind - however be sure to make us aware of your plans and start planning your project with us so we can coordinate and - in the worst case - prohibit waste of time from your side. At all cost make sure you find something that interests you. We want this to be a fun and educating experience for you!
 
-Please follow the proposal template at <https://wiki.python.org/moin/SummerOfCode/ApplicationTemplate2016>. All fields are required if not explicitly indicated otherwise. We love having twitter handles so we can tell people publicly about your great project and successes at <https://twitter.com/coala_analyzer>!
+Please follow the **proposal template** at <https://wiki.python.org/moin/SummerOfCode/ApplicationTemplate2016>. All fields are required if not explicitly indicated otherwise. Be sure to fill in the following information specific to the coala sub org:
+
+- Please list links to your Open Source contributions to coala **and other
+projects**, not necessarily on GitHub or related to coala! Example:
+    - https://github.com/coala-analyzer/coala/commits/master?author=YOUR_USER_NAME
+    - https://github.com/coala-analyzer/coala-bears/commits/master?author=YOUR_USER_NAME
+- We love having twitter handles so we can tell people publicly about your great project and successes at <https://twitter.com/coala_analyzer>! (Not required but recommended.)
 
 If needed, you can get further information about GSoC at <http://write.flossmanuals.net/gsocstudentguide/what-is-google-summer-of-code/>.
 
