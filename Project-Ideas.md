@@ -44,7 +44,7 @@ There are a few things you should be aware of:
 
 1. In order to pass the evaluations we require your contributions to be reviewed and merged. Your mentor should ordinarily review your work within 24 hours, but be prepared for lots of constructive feedback.
 2. You should be already aware that we require full test coverage for your code to be accepted.
-3. We require you to do a blog post at least every two weeks, it will be aggregated on <planet.coala-analyzer.org>.
+3. We require you to do a blog post at least every two weeks, it will be aggregated on <http://planet.coala-analyzer.org/>.
 4. Your mentor will do a weekly meeting with you to make sure none of your questions remain unasked. :)
 5. Sooner or later you will be (or have already been) asked to review PRs of other students and newcomers. Code review is not an activity for some privileged members of the community but an important experience that should be part of your GSoC! Of course especially in the beginning we'll be there to guide you to that so don't worry!
 
