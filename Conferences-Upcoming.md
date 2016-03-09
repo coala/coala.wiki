@@ -28,7 +28,7 @@ German for "Linuxweeks". <linuxwochen.at>
 
 **Participants**: @sils1297 @sims1253
 
-**Activities**: @https://gitter.im/coala-analyzer/fossasiasils1297 applied for a lightning talk (introducing coala), a workshop (learning to contribute to an OS project on the example of coala) and a stand (coala - beer and shirts and stuff)
+**Activities**: @sils1297 applied for a lightning talk (introducing coala), a workshop (learning to contribute to an OS project on the example of coala) and a stand (coala - beer and shirts and stuff)
 
 **Sponsoring**: Viper Development (viperdev.io) will fund @sils1297 and partly @sims1253.
 
