@@ -1,30 +1,14 @@
 ```
-11:18 PM <coala_gitter> [paraschetal] thanks :+1:
-11:18 PM <coala_gitter> [Adrianzatreanu] sure, but it was quite over :p
-11:18 PM <coala_gitter> [Adrianzatreanu] i was just saying i havent seen fneu lately on here, maybe he's only online when im not or idk
-11:18 PM <coala_gitter> [sils1297] @Adrianzatreanu no you asked about the tale of coala!
-11:18 PM <coala_gitter> [Adrianzatreanu] did i?
 11:19 PM <coala_gitter> [sils1297] @sils1297 sits down and lights a candle
-11:19 PM <coala_gitter> [sils1297] > you started this coala thing at 20-21 years old?
-11:19 PM <coala_gitter> I do have a long answer for that :P
-11:19 PM <coala_gitter> [sils1297] @sils1297 lights another candle
 11:19 PM <coala_gitter> [sils1297] Once upon a time
-
-New messages since you tabbed out
-11:19 PM <coala_gitter> [Adrianzatreanu] you have a template on the wiki page for this too?
 11:19 PM <coala_gitter> [sils1297] there was me.
-11:20 PM <coala_gitter> [sils1297] (Not yet but it may be nice to have that, quite some people ask about it but it's always fun to find a new way to explain history)
 11:20 PM <coala_gitter> [sils1297] And I wrote a small little program called YAFOS
-11:20 PM <coala_gitter> [Adrianzatreanu] shoot then
 11:20 PM <coala_gitter> [sils1297] which is yet another free operating system.
 11:20 PM <coala_gitter> [sils1297] Back then, when google code was cool
 11:20 PM <coala_gitter> [arafsheikh] @arafsheikh eagerly listens..
 11:20 PM <coala_gitter> [sils1297] https://github.com/sils1297/yafos
 11:21 PM <coala_gitter> [sils1297] So yafos is a kernel
-11:21 PM <coala_gitter> [paraschetal] I have to say, you people have an amazing newcomer's guide :clap:
-11:21 PM <coala_gitter> [Adrianzatreanu] @Adrianzatreanu feels good to hear that
 11:21 PM <coala_gitter> [sils1297] because lectures were boring I had to do something fin, right?
-11:21 PM <coala_gitter> [sils1297] @paraschetal @Adrianzatreanu wrote it, thank him :)
 11:21 PM <coala_gitter> [Adrianzatreanu] yeah who doesnt write a linux kernel in his free time ....
 11:22 PM <coala_gitter> [sils1297] come on, don't destroy it, it's quite natural!
 11:22 PM <coala_gitter> [sils1297] if you're bored you gotta do *something*
@@ -63,7 +47,6 @@ New messages since you tabbed out
 11:31 PM <coala_gitter> [sils1297] so we were able to do a neat architecture
 11:31 PM <coala_gitter> [sils1297] it was fully unittested
 11:31 PM <coala_gitter> [sils1297] rather early we started caring about the history and did the fast forwarding stuff
-11:32 PM <coala_gitter> [srisankethu] @sils1297 on storyteller mode ( I find it really interesting :clap: )
 11:32 PM <coala_gitter> [sils1297] so thats about when @Makman2 came into the game
 11:32 PM <coala_gitter> [sils1297] he was a student in one of the excercises I supervised at the university
 11:33 PM <coala_gitter> [sils1297] and he was really good
