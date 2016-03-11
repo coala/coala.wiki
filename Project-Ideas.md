@@ -4,6 +4,8 @@ Please see also https://github.com/coala-analyzer/coala/wiki/Writing-a-Thesis-wi
 
 https://github.com/coala-analyzer/coala/wiki/Getting-Started-to-Contribute will help you getting started with coala.
 
+**Note:** We have a lot of interested applicants this year and we would recommend that new applicants apply to other organizations if given the opportunity.
+
 ## Contacting Us
 
 You can contact all mentors and admins on our Gitter coala GSoC channel <https://gitter.im/coala-analyzer/coala/gsoc>. The following people are potential mentors and all have extensive experience:
