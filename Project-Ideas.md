@@ -2,7 +2,7 @@
 
 Please see also https://github.com/coala-analyzer/coala/wiki/Writing-a-Thesis-with-coala if you're interested in scientific work. Students are expected to work out a full project proposal in cooperation with us, especially the mentor. Any application without prior contribution to coala cannot be evaluated and will be rejected. We will help you aiming your proposal to reasonable goals but we won't proofread it. (You can ask fellow students to do that.)
 
-https://github.com/coala-analyzer/coala/wiki/Getting-Started-to-Contribute will help you getting started with coala.
+http://coala.readthedocs.org/en/latest/Getting_Involved/Newcomers.html will help you getting started with coala.
 
 **Note:** We have a lot of interested applicants this year and we would recommend that new applicants apply to other organizations if given the opportunity.
 
