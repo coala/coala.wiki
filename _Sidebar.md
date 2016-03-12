@@ -12,7 +12,7 @@ coala
 - [Upcoming](https://github.com/coala-analyzer/coala/wiki/Conferences-Upcoming)
 
 ### GSoC
-- [GSoC 2016 Application](https://github.com/coala-analyzer/coala/wiki/GSoC-2015)
+- [GSoC 2016 Application](https://github.com/coala-analyzer/coala/wiki/GSoC-2016-Application)
   - [GSoC 2016 Application Feedback](https://github.com/coala-analyzer/coala/wiki/GSoC-2016-Application-Feedback)
   - [GSoC 2016 Application Profile](https://github.com/coala-analyzer/coala/wiki/GSoC-2016-Application-Profile)
 - [Project Ideas](https://github.com/coala-analyzer/coala/wiki/Project-Ideas)
