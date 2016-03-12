@@ -33,7 +33,7 @@ You can use any project idea listed here or one that came out of your mind - how
 
 Please follow the **proposal template** at [PSF-ApplicationTemplate2016](https://wiki.python.org/moin/SummerOfCode/ApplicationTemplate2016). All fields are required if not explicitly indicated otherwise.
 
-**In the `code sample` section:** Please list links to your contributions to coala **and any other OpenSource project**. Your contributions may or may not be available on github or related to coala!
+**In the `code sample` section:** Please list links to your contributions to coala **or any other OpenSource project**. Your contributions may or may not be available on github or related to coala!
 For example, to list your contributions to coala you can mention:
  - https://github.com/coala-analyzer/coala/commits/master?author=YOUR_USER_NAME for coala repo
  - https://github.com/coala-analyzer/coala-bears/commits/master?author=YOUR_USER_NAME for coala-bears repo
