@@ -201,9 +201,6 @@ using the `Pdb` module already integrated into Python) and step out as soon as t
 
 On this way it would be useful retrieving profiling information while debugging/running.
 
-See issues https://github.com/coala-analyzer/coala/issues/565 and
-https://github.com/coala-analyzer/coala/issues/1101.
-
 **Difficulty**: Medium
 
 **Requirements**: Familiarity with `pdb` is a plus.
