@@ -60,7 +60,7 @@ There are a few things you should be aware of:
 
 ## Improve Diff Handling
 
-**Possible mentor(s)**: @sils1297, @AbdealiJK
+**Possible mentor(s)**: @sils1297
 
 We want the bears to be able to submit multiple possible patches for one problem and patch generators for one problem. In the end, users should be able to choose between different patches (e.g. for different possible spelling corrections) and perform e.g. variable renamings (coala asks them for the new name and the generated function provided by the bear will generate a patch from that).
 
@@ -69,6 +69,8 @@ That needs some concept (to be worked out for the proposal together with us befo
 **Difficulty**: Hard
 
 **Requirements**: Talk to us about your proposal! The concept needs to be solid.
+
+**Related issue(s)**: https://github.com/coala-analyzer/coala/issues/1021
 
 
 ***
