@@ -36,9 +36,18 @@ German for "Linuxweeks". <linuxwochen.at>
 
 **Participants**: @sils1297 @sims1253 @Uran198
 
-**Activities**: @sils1297 applied for a lightning talk (introducing coala), a workshop (learning to contribute to an OS project on the example of coala) and a stand (coala - beer and shirts and stuff)
+**Activities**:
 
-**Sponsoring**: Viper Development (viperdev.io) will fund @sils1297 and partly @sims1253.
+- [ ] @sils1297 will do a 45 min talk (needs prep still, will happen soon)
+- [ ] @sils1297 will do a 3 hour workshop, how to contribute to OS, we need plenty of newcomer issues for that
+- [ ] @sils1297 waits for confirmation for accommodation, requested
+- [ ] @sils1297 waits for visa invitation for @Uran198, requested
+- [ ] We need to print shirts, @Uran198 needs an L shirt and @sims1253 an S shirt.
+- [ ] We need to print beer stickers, @cw1 still has some I think and can possibly print more for us. Also awaiting info on how to get beer locally from the organizers.
+- [ ] We need to print stickers
+- [ ] Who wants business cards?
+
+**Sponsoring**: Viper Development (viperdev.io) will fund @sils1297
 
 **Channel**: https://telegram.me/joinchat/AuL-lwdAB9pxH2NQa4RUNQ
 
