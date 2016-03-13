@@ -10,7 +10,7 @@ Fossasia 2016 is being held in **March 18-20** in **Singapore**! Get your ticket
 
 **Participants**: Sudheesh, Udayan, Ankitstarski
 
-**Wiki Page**: https://github.com/coala-analyzer/coala/wiki/FOSSASIA
+**Wiki Page**: https://github.com/coala-analyzer/coala/wiki/Conferences-FOSSASIA
 
 **Activities**:
 
