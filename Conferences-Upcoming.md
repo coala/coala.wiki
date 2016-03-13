@@ -26,7 +26,7 @@ German for "Linuxweeks". <linuxwochen.at>
 
 **Location**: Vienna
 
-**Participants**: @sils1297 @sims1253
+**Participants**: @sils1297 @sims1253 @Uran198
 
 **Activities**: @sils1297 applied for a lightning talk (introducing coala), a workshop (learning to contribute to an OS project on the example of coala) and a stand (coala - beer and shirts and stuff)
 
