@@ -32,6 +32,8 @@ German for "Linuxweeks". <linuxwochen.at>
 
 **Sponsoring**: Viper Development (viperdev.io) will fund @sils1297 and partly @sims1253.
 
+**Channel**: https://telegram.me/joinchat/AuL-lwdAB9pxH2NQa4RUNQ
+
 # 28.05-05.05 - Pycon
 
 Pycon 2016 is being held in Portland, Oregon **between 28 May and 5 June**. PyCon is the largest annual gathering for the community using and developing the open-source Python programming language. PyCon is organized by the Python community for the community. They try to keep registration far cheaper than most comparable technology conferences, to make PyCon accessible to the widest group possible. PyCon is a diverse conference dedicated to providing an enjoyable experience to everyone.Their code of conduct is intended to help everyone maintain the PyCon spirit.
