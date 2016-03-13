@@ -12,7 +12,15 @@ Fossasia 2016 is being held in **March 18-20** in **Singapore**! Get your ticket
 
 **Wiki Page**: https://github.com/coala-analyzer/coala/wiki/FOSSASIA
 
-**Activities**: Udayan will have a talk, all will do a stand with lots of stuff.
+**Activities**:
+
+- [x] @Udayan12167 has a talk on coala (30 min IIRC)
+- [x] @Udayan12167 has printed shirts for the stand
+- [ ] We should organize a screen from locals
+- [ ] High quality coala Stickers like https://goo.gl/photos/BEthjTTqgpubkkfQ9
+- [ ] Low quality coala beer stickers
+- [ ] Informational flyers
+- [ ] Business Cards ideally
 
 **Sponsoring**: Google has funded all participant since they are ex GSoC. Viper Development (viperdev.io) will fund t shirts, beer and stuff. All donations will go to a new coala fund.
 
