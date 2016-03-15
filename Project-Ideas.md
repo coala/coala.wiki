@@ -125,7 +125,10 @@ coala's results already have a severity, but this is not really the same as the 
 
 **Possible mentor(s)**: @AbdealiJK, @sils1297
 
-Currently coala holds all bears one repository. This results in a lot of dependencies for the coala project - you can either get all bears or none of them. The goal of this project is to move out each bear in an own PyPI package. Part of that is setting up continuous integration and release automation so those can be managed easily, i.e. packages should be automatically released and updated if they changed. This also involves the creation of a `coala-bears` dependency management tool.
+Currently coala holds all 50+ bears in one [repository](https://github.com/coala-analyzer/coala-bears/). This results in a lot of dependencies for the coala project - you have to install all 50+ bears when you need only 1. You can either get all bears or none of them. The goals of this project are: 
+* Move out each bear in an own PyPI package. 
+* Setting up continuous integration and release automation so those can be managed easily, i.e. packages should be automatically released and updated if they changed. 
+* Creation of a `coala-bears` dependency management tool which allows the user to install coala-bears with `coala bear install <bearname>` like command.
 
 **Difficulty**: Medium
 
