@@ -132,13 +132,13 @@ Currently coala holds all 50+ bears in one [repository](https://github.com/coala
 This involved writing a script which can possible generate a setup.py file. The setup.py file can then be used by `twine` to deploy the package to pip like how the coala-bears package is currently deployed. This would involve handling metadata and packages that need to be bundled.
 
 
-* Setting up continuous integration and release automation
+**Setting up continuous integration and release automation**
 
 We need to test the bears properly. In this new structure we want the CI to work and this would involve a bit of configuring. The current coala-bears CI has been set up and runs for most bears in appveyor, travis and runs for all bears in circleci. Other than configuring getting more bears to run on travis and appveyor would be great.
 
 We do not want to create 50+ development releases every time a PR gets merged into master (with rultor). So, we need some sort of method to check which files have changed in a PR and only deploy the bears which have been affected.
 
-* Handle dependencies using some dependency management tool.
+**Handle dependencies using some dependency management tool.**
 
 We also want bears to be install-able using pypi and hence pip. Hence, it would be a good idea to make a new library which allows setuptools to install packages from `npm`, `goop`, `gems`, etc. This can be done by simply calling the package manager using subprocess. Hence this will be a very thin wrapper over the current package managers.
 
