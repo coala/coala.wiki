@@ -166,11 +166,29 @@ Recently, coala switched from a home grown testing framwork to PyTest. This allo
 ***
 
 
-## coala git integration
+## coala vcs integration
 
 **Possible mentor(s)**: @sils1297, @fneu
 
-This allows to run coala over a commit or the current changes. Ideally support for hg and others may be added later. Take inspiration from git-lint. A prototype of a coala script that runs incrementally over git commits is available at <https://gitlab.com/gitmate/coala-incremental/>.
+The aim of the project here is to enforce coala on devs. i.e. not to let them push unless coala says the code has no issues.
+
+This allows to run coala over a commit or the current changes. git is important and widely used, and ideally support for hg and others may be added later. Take inspiration from git-lint. A prototype of a coala script that runs incrementally over git commits is available at <https://gitlab.com/gitmate/coala-incremental/>.
+
+**git hook**
+
+We already have a bit of documentation on using coala as a pre-commit hook - http://coala.readthedocs.org/en/latest/Users/Git_Hooks.html
+
+using this we can run coala before a push, but it's not ideal and is too slow.
+
+**Cache system**
+
+coala curretnly doesn't cache results. We have a tagging system to tag results and then no show the same result the next time (This is what coala-incremental does). But the analysis still takes a fair bit of time on large projects. We don't want users to wait for a minute when they do a `git push`. Hence, we should cache the files that coala has already run and have some method of finding which files have changed since the last time. If a  file has not changed, LocalBears need not run on that. Global bears would still need to be run.
+
+The cache system should be independent of git/vcs. On running coala the first time, it may take 30 sec, but if nothing has changed, the second time should take <1sec as the results will be cached already.
+
+**Cache in git hooks**
+
+Once the above cache system, we can get the modified files from git and run coala only on these files. This would make it fast. Also, we need to somehow identify all the new commits added to this branch and run coala on all of them (if the user wants to, using some config?). And only allow the push if coala passes on all of the new commits. This would allow users to have a local gitmate :)
 
 **Difficulty**: Easy
 
