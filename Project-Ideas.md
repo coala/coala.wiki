@@ -126,9 +126,21 @@ coala's results already have a severity, but this is not really the same as the 
 **Possible mentor(s)**: @AbdealiJK, @sils1297
 
 Currently coala holds all 50+ bears in one [repository](https://github.com/coala-analyzer/coala-bears/). This results in a lot of dependencies for the coala project - you have to install all 50+ bears when you need only 1. You can either get all bears or none of them. The goals of this project are: 
-* Move out each bear in an own PyPI package. 
-* Setting up continuous integration and release automation so those can be managed easily, i.e. packages should be automatically released and updated if they changed. 
-* Creation of a `coala-bears` dependency management tool which allows the user to install coala-bears with `coala bear install <bearname>` like command.
+
+**Move out each bear in an own PyPI package**
+
+This involved writing a script which can possible generate a setup.py file. The setup.py file can then be used by `twine` to deploy the package to pip like how the coala-bears package is currently deployed. This would involve handling metadata and packages that need to be bundled.
+
+
+* Setting up continuous integration and release automation
+
+We need to test the bears properly. In this new structure we want the CI to work and this would involve a bit of configuring. The current coala-bears CI has been set up and runs for most bears in appveyor, travis and runs for all bears in circleci. Other than configuring getting more bears to run on travis and appveyor would be great.
+
+We do not want to create 50+ development releases every time a PR gets merged into master (with rultor). So, we need some sort of method to check which files have changed in a PR and only deploy the bears which have been affected.
+
+* Handle dependencies using some dependency management tool.
+
+We also want bears to be install-able using pypi and hence pip. Hence, it would be a good idea to make a new library which allows setuptools to install packages from `npm`, `goop`, `gems`, etc. This can be done by simply calling the package manager using subprocess. Hence this will be a very thin wrapper over the current package managers.
 
 **Difficulty**: Medium
 
@@ -352,11 +364,23 @@ What we're looking for is a view that can show old results inside the editor eas
 ***
 
 
-## coala general Plugins
+## Better editor support
 
 **Possible mentor(s)**: @AbdealiJK, @sils1297
 
-This project would need to implement several plugins for several editors. Ideally that list should include vim, emacs, IntelliJ/PyCharm, Notepad++ .... Part of this project would be coming up with an efficient strategy to make sure all plugins are tested and maintained properly.
+This project would need to implement several plugins for several editors. Ideally that list should include vim, emacs, IntelliJ/PyCharm, Notepad++, and many more. Part of this project would be coming up with an efficient strategy to make sure all plugins are tested and maintained properly.
+
+**Supporting the plugin** 
+
+We consider any bit of code "supported" only if we have regular Continuous Integration and tests running to ensure it works. What this involves for this project is to setup tests for the current editor plugins. And then to configure the CI to run these tests once in a few days using the newest coala version. For some editors like sublime and gedit, running tests is not easy and there is no api to do it. In such cases we would want to use dogtail (a GUI tester) or similar to do this.
+
+**Documentation**
+
+We need better documentation on how to write a plugin and setup the CI for it. We could take 23 plugins and write details instructions on how they were made.
+
+**Making plugins**
+
+Developers are lazy. Hence, we need to be able to provide coala to them right inside editors and IDEs. This could involve any from the huge list of editors at https://en.wikipedia.org/wiki/List_of_text_editors or any that you personally like :)
 
 **Difficulty**: Medium
 
