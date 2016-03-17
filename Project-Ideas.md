@@ -129,7 +129,7 @@ Currently coala holds all 50+ bears in one [repository](https://github.com/coala
 
 **Move out each bear in an own PyPI package**
 
-This involved writing a script which can possible generate a setup.py file. The setup.py file can then be used by `twine` to deploy the package to pip like how the coala-bears package is currently deployed. This would involve handling metadata and packages that need to be bundled.
+This involves writing a script which can possible generate a setup.py file. The setup.py file can then be used by `twine` to deploy the package to pip like how the coala-bears package is currently deployed. This would involve handling metadata and packages that need to be bundled.
 
 
 **Setting up continuous integration and release automation**
