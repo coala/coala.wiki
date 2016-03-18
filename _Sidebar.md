@@ -9,6 +9,7 @@ coala
 - [FOSDEM](https://github.com/coala-analyzer/coala/wiki/Conferences-FOSDEM)
   - [FOSDEM Aftermath](https://github.com/coala-analyzer/coala/wiki/Conferences-FOSDEM-Aftermath)
 - [FOSSASIA](https://github.com/coala-analyzer/coala/wiki/Conferences-FOSSASIA)
+  - [FOSSASIA Aftermath](https://github.com/coala-analyzer/coala/wiki/FOSSASIA-Aftermath)
 - [Upcoming](https://github.com/coala-analyzer/coala/wiki/Conferences-Upcoming)
 
 ### GSoC
