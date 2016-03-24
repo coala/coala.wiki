@@ -23,6 +23,8 @@ all members decide for one party.
 
 Members may receive financial help from funds available to coala for conferences.
 
+Members are also encouraged to register on https://liberapay.com/coala/ and take a cut when (if) any donations are coming in.
+
 # Misc
 
 We'd love it if you look at
