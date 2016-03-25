@@ -131,7 +131,7 @@ PyCon India, the premier conference in India on using and developing the Python 
 
 **Location**: New Delhi, India
 
-**Participants**: @SanketDG
+**Participants**: @SanketDG, @abhsag24
 
 **Activities**: We should try getting a stand there.
 
