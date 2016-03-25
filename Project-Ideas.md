@@ -10,7 +10,7 @@ http://coala.readthedocs.org/en/latest/Getting_Involved/Newcomers.html will help
 
 You can contact all mentors and admins on our Gitter coala GSoC channel <https://gitter.im/coala-analyzer/coala/gsoc>.
 
-The following people are primary mentors:
+The following people are potential primary mentors:
 
 - [@sils1297](https://github.com/sils1297)
 - [@Makman2](https://github.com/Makman2)
@@ -19,6 +19,7 @@ The following people are primary mentors:
 - [@Uran198](https://github.com/Uran198)
 - [@justuswilhelm](https://github.com/justuswilhelm)
 - [@manoranjanp](https://github.com/manoranjanp)
+- [@harshdattani](https://github.com/harshdattani)
 
 The following people are secondary (co) mentors:
 
