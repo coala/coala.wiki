@@ -139,3 +139,5 @@ PyCon India, the premier conference in India on using and developing the Python 
 **Sponsoring**: https://in.pycon.org/2016/sponsorship.html
 
 **Channel**: https://gitter.im/coala-analyzer/pycon-india
+
+**Call for Proposal**: [Creating Lint Bears](https://in.pycon.org/cfp/2016/proposals/creating-lint-bears-with-coala/) submitted by mr-karan
