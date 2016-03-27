@@ -6,11 +6,9 @@ coala
 - [Vision * Mission](https://github.com/coala-analyzer/coala/wiki/VISION-&-MISSION)
 
 ### Conferences
-- [FOSDEM](https://github.com/coala-analyzer/coala/wiki/Conferences-FOSDEM)
-  - [FOSDEM Aftermath](https://github.com/coala-analyzer/coala/wiki/Conferences-FOSDEM-Aftermath)
-- [FOSSASIA](https://github.com/coala-analyzer/coala/wiki/Conferences-FOSSASIA)
-  - [FOSSASIA Aftermath](https://github.com/coala-analyzer/coala/wiki/FOSSASIA-Aftermath)
+
 - [Upcoming](https://github.com/coala-analyzer/coala/wiki/Conferences-Upcoming)
+- [Past Conferences](https://github.com/coala-analyzer/coala/wiki/Conferences-That-Passed)
 
 ### GSoC
 - [GSoC 2016 Application](https://github.com/coala-analyzer/coala/wiki/GSoC-2016-Application)
