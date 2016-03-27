@@ -1,3 +1,7 @@
+# 30.01.-31.01. - FOSDEM
+
+**Wiki Page**: https://github.com/coala-analyzer/coala/wiki/Conferences-FOSDEM, https://github.com/coala-analyzer/coala/wiki/Conferences-FOSDEM-Aftermath
+
 # 18.03-20.03 - Fossasia
 
 Fossasia is bringing together an inspiring community across borders and ages to form a better future with Open Technologies and ICT. It is Organizing training programs and coding meet ups for thousands of young kids, Open Tech developers and designers every year.
