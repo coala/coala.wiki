@@ -1,31 +1,3 @@
-# 18.03-20.03 - Fossasia
-
-Fossasia is bringing together an inspiring community across borders and ages to form a better future with Open Technologies and ICT. It is Organizing training programs and coding meet ups for thousands of young kids, Open Tech developers and designers every year.
-
-Fossasia 2016 is being held in **March 18-20** in **Singapore**! Get your tickets here http://www.eventnook.com/event/register/56463
-
-**Date**: March 18-20 (2016)
-
-**Location**: Singapore
-
-**Participants**: Sudheesh, Udayan, Ankitstarski
-
-**Wiki Page**: https://github.com/coala-analyzer/coala/wiki/Conferences-FOSSASIA
-
-**Activities**:
-
-- [x] @Udayan12167 has a talk on coala (30 min IIRC)
-- [x] @Udayan12167 has printed shirts for the stand
-- [ ] We should organize a screen from locals
-- [ ] High quality coala Stickers like https://goo.gl/photos/BEthjTTqgpubkkfQ9
-- [ ] Low quality coala beer stickers
-- [ ] Informational flyers
-- [ ] Business Cards ideally
-
-**Sponsoring**: Google has funded all participant since they are ex GSoC. Viper Development (viperdev.io) will fund t shirts, beer and stuff. All donations will go to a new coala fund.
-
-**Channel**: https://gitter.im/coala-analyzer/fossasia
-
 # 28.04-30.04 - Linuxwochen
 
 German for "Linuxweeks". <linuxwochen.at>
