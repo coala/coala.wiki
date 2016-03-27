@@ -59,11 +59,11 @@ Pycon 2016 is being held in Portland, Oregon **between 28 May and 5 June**. PyCo
 
 **Location**: Portland, Oregon
 
-**Participants**: @sils1297, @justuswilhelm
+**Participants**: @sils1297 alone :(
 
-**Activities**: @sils1297 applied for a room so we can do a sprint on coala and engage some newcomers.
+**Activities**: @sils1297 applied for a room so we can do a sprint on coala and engage some newcomers. Maybe he can do a lightning talk somewhere, much more won't be possible anymore.
 
-**Sponsoring**: @sils1297 applied for direct sponsoring from the conference.
+**Sponsoring**: @sils1297 got a reduced ticket only and his pocket
 
 # 17.07-24.07 - Europython
 
@@ -80,13 +80,10 @@ You can access it at https://ep2016.europython.eu/en/call-for-proposals/. It is 
 
 **Activities**:
 
-- @sils1297 will do a presentation on coala
-- @tushar-rishav plans to do a "contribute to OS" workshop for newcomers where people go through the coala newcomer program and learn git, rebase, commit messages and so on. After that they are qualified to contribute to other OS projects as well since we have rather high guidelines on contributions.
-- @manojpandey have proposed a talk for [Web scraping using Python](https://ep2016.europython.eu/conference/talks/an-introduction-to-web-scraping-using-python), waiting for results !
-- We will hopefully do a sprint! All coala hackers present in one room and potentially newcomers!
-- Maybe something else? A poster may come close to our stand at FOSDEM?
+- @tushar-rishav will do a "contribute to OS" workshop for newcomers where people go through the coala newcomer program and learn git, rebase, commit messages and so on. After that they are qualified to contribute to other OS projects as well since we have rather high guidelines on contributions.
+- We will hopefully do a sprint! All coala hackers present in one room and potentially newcomers! We're listed on https://wiki.python.org/moin/EuroPython2016/Sprints.
 
-**Sponsoring**: Application for direct sponsoring from the conference is still open!
+**Sponsoring**: Application for direct sponsoring from the conference is still open! @sils1297 tries to get some general sponsoring for GSoC students.
 
 **Channel**: https://gitter.im/coala-analyzer/coala/europython
 
