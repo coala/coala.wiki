@@ -9,7 +9,6 @@
 
  - [x] AlexBear
  - [x] BootLintBear
- - [x] BootLintBear
  - [x] CMakeLintBear
  - [x] CPPCleanBear
  - [x] CPPLintBear
