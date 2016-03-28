@@ -70,6 +70,7 @@
  - [x] SpaceConsistencyBear
  - [x] TSLintBear
  - [x] VintBear
+-  [x] XMLBear
  - [x] YAMLLintBear
  - [x] reSTLintBear
 
