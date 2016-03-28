@@ -5,45 +5,81 @@
 
 ### Linter based bears
 
-Possible softwares to add support for:
+ Bears added till now: 
 
+ - [x] AlexBear
+ - [x] BootLintBear
+ - [x] BootLintBear
+ - [x] CMakeLintBear
+ - [x] CPPCleanBear
+ - [x] CPPLintBear
+ - [x] CSSLintBear
+ - [x] CSharpLintBear
+ - [x] CheckstyleBear
+ - [x] ClangASTPrintBear
+ - [x] ClangBear
+ - [x] ClangCloneDetectionBear
+ - [x] ClangFunctionDifferenceBear
+ - [x] CoffeeLintBear
+ - [x] DartLintBear
+ - [x] DockerfileLintBear
+ - [x] ESLintBear
+ - [x] FormatRBear
+ - [x] GNUIndentBear
+ - [x] GitCommitBear
+ - [x] GoErrCheckBear
+ - [x] GoImportsBear
+ - [x] GoLintBear
+ - [x] GoReturnsBear
+ - [x] GoVetBear
+ - [x] GofmtBear
+ - [x] HTMLLintBear
+ - [x] HaskellLintBear
+ - [x] InferBear
+ - [x] InvalidLinkBear
+ - [x] JSComplexityBear
+ - [x] JSHintBear
+ - [x] JSONFormatBear
+ - [x] JuliaLintBear
+ - [x] KeywordBear
+ - [x] LanguageToolBear
+ - [x] LatexLintBear
+ - [x] LineCountBear
+ - [x] LineLengthBear
+ - [x] LuaLintBear
+ - [x] MarkdownBear
+ - [x] MatlabIndentationBear
+ - [x] PEP8Bear
+ - [x] PHPLintBear
+ - [x] PerlCriticBear
+ - [x] PostCSSBear
+ - [x] ProseLintBear
+ - [x] PuppetLintBear
+ - [x] PyCommentedCodeBear
+ - [x] PyDocStyleBear
+ - [x] PyImportSortBear
+ - [x] PyLintBear
+ - [x] PyUnusedCodeBear
+ - [x] RLintBear
+ - [x] RadonBear
+ - [x] RuboCopBear
+ - [x] RubySyntaxBear
+ - [x] SCSSLintBear
+ - [x] SQLintBear
+ - [x] ScalaLintBear
+ - [x] ShellCheckBear
+ - [x] SpaceConsistencyBear
+ - [x] TSLintBear
+ - [x] VintBear
+ - [x] YAMLLintBear
+ - [x] reSTLintBear
 
-Linters:
- - [x] - JSON : using python's `json` module
- - [ ] - JSON Schema validation: https://people.collabora.com/~pwith/walbottle/ ?
- - [x] - Python - PyLint
- - [x] - Javascript - JSHint
- - [ ] - JS - eslint
- - [x] - C/CPP - cpplint, clang
- - [x] - PHP - using `php -l`
- - [x] - Ruby - using `ruby -wc`
- - [ ] - Ruby (Bakeman)
- - [ ] - Java - using `java -Xlint`
- - [x] - Java - checkstyle
- - [x] - CSS - csslint
- - [x] - reStructuredText - rst
- - [x] - Markdown - remark
- - [x] - Natural Language: Alex, proselint
- - [x] - C# - using mono's `mcs`
- - [x] - Dockerfile - dockerfile_lint
- - [ ] - Bash : shellcheck
- - [x] - HTML : HTML-lint or HTML tidy
- - [ ] - CSV : 
- - [ ] - TEX : chktex
- - [x] - Matlab : Matlab's mlint
- - [x] - R : lintr
- - [x] - XML : xmllint
- - [ ] - XML schema validation
- - [x] - YAML : yaml-js
- - [x] - CoffeScript - coffeelint
- - [x] - Haskell : hlint
- - [ ] - Bootstrap - bootlint
- - [ ] - Gettext - Dennis
- - [x] - Go : golint
- - [x] - SQL - sqlint
+Bears in development:
 
-Auto fixers:
- - [x] - Python : autopep8
- - [ ] - JS : fixmyjs
- - [ ] - JS : eslint
- - [ ] - PHP : Php code sniffer
+- [ ] [gitlint](https://github.com/coala-analyzer/coala-bears/issues/295)
+- [ ] [travis-yaml lint](https://github.com/coala-analyzer/coala-bears/issues/294)
+- [ ] [HLSL](https://github.com/coala-analyzer/coala-bears/issues/292)
+- [ ] [GLSL](https://github.com/coala-analyzer/coala-bears/issues/291)
+- [ ] [Jade](https://github.com/coala-analyzer/coala-bears/issues/290)
+- [ ] [Haml](https://github.com/coala-analyzer/coala-bears/issues/289)
+- [ ] [PostCSS](https://github.com/coala-analyzer/coala-bears/issues/282)
