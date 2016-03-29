@@ -136,3 +136,14 @@ PyCon India, the premier conference in India on using and developing the Python 
 **Channel**: https://gitter.im/coala-analyzer/pycon-india
 
 **Call for Proposal**: [Creating Lint Bears](https://in.pycon.org/cfp/2016/proposals/creating-lint-bears-with-coala/) submitted by mr-karan
+
+# 17.10-19.10 - O'Reilly Open Source Convention
+
+OSCON is where all of the pieces come together: developers, innovators, businesspeople, and investors. Dig deep into the business of open source at OSCON, where you'll encounter the open source ecosystem in its entirety—the full open source stack—exactly as you approach it in your work. You'll learn about the latest developments, add to your skills, and discover how other people are solving the same problems you're working on.
+
+
+**Date**: October 17 - 19 (2016)
+
+**Location**: London, United Kingdom
+
+**Participants**: None yet.
