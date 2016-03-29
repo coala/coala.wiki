@@ -1,4 +1,4 @@
-# 21.04-24.04 GNOME.Asia Summit
+# 21.04-24.04 - GNOME.Asia Summit
 
 GNOME.Asia Summit is the featured annual GNOME Conference in Asia. The event focuses primarily on the GNOME desktop, but also covers applications and the development platform tools. It brings together the GNOME community in Asia to provide a forum for users, developers, foundation leaders, governments and businesses to discuss the present technology and future developments.
 
@@ -47,7 +47,7 @@ Pycon 2016 is being held in Portland, Oregon **between 28 May and 5 June**. PyCo
 
 **Sponsoring**: @sils1297 got a reduced ticket only and his pocket
 
-# 03.06-05.06 PyCon Taiwan
+# 03.06-05.06 PyCon - Taiwan
 
 **Date**: June 03 to June 05 (2016)
 
@@ -55,7 +55,7 @@ Pycon 2016 is being held in Portland, Oregon **between 28 May and 5 June**. PyCo
 
 **Participants**: None yet.
 
-# 24.06-25.06 HKOSCon
+# 24.06-25.06 - HKOSCon
 
 **Date**: June 24 to June 25 (2016)
 
