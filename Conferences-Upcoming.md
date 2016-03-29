@@ -65,6 +65,16 @@ Pycon 2016 is being held in Portland, Oregon **between 28 May and 5 June**. PyCo
 
 **Participants**: None yet.
 
+# 10.06-12.06 - SouthEast LinuxFest
+
+The SouthEast LinuxFest is a community event for anyone who wants to learn more about Linux and Open Source Software. It is part educational conference and part social gathering. Like Linux itself, it is shared with attendees of all skill levels to communicate tips and ideas, and to benefit all who use Linux and Open Source Software.  SELF is the place to learn, to make new friends, to network with new business partners, and most importantly, to have fun!
+
+**Date**: June 10 to June 12 (2016)
+
+**Location**: Charlotte, NC
+
+**Participants**: None yet.
+
 # 24.06-25.06 - HKOSCon
 
 **Date**: June 24 to June 25 (2016)
