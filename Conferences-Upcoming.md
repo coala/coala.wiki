@@ -105,6 +105,16 @@ The event attracts students, researchers, social movements for freedom of inform
 
 **Participants**: None yet.
 
+# 13.07-15.07 - LinuxCon Japan
+
+LinuxCon Japan is the premier Linux conference in Asia that brings together a unique blend of core developers, administrators, users, community managers and industry experts.It is designed not only to encourage collaboration but to support future interaction between Japan and other Asia Pacific countries and the rest of the global Linux community. The conference includes presentations, tutorials, birds of a feather sessions, keynotes, and sponsored mini-summits.
+
+**Date**: July 13 - 15
+
+**Location**: Tokyo, Japan
+
+**Participants**: None yet.
+
 # 17.07-24.07 - Europython
 
 It is the largest Python conference in Europe. Regular ticket sales have started. Get your ticket as long as they last.
