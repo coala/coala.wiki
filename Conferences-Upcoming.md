@@ -178,6 +178,16 @@ The National Information Technology Authority-Uganda (NITA-U) is pleased to anno
 
 **Participants**: None yet.
 
+# 22.08-24.08 - LinuxCon North America
+
+Where developers, sys admins, architects and all levels of technical talent gather together under one roof for education, collaboration and problem-solving to further the Linux platform.
+
+**Date**: August 22-24
+
+**Location**: Toronto, Ontario, Canada
+
+**Participants**: None yet.
+
 # 09.09-15.09 ownCloud Contributor Conference
 
 Annually bringing ownCloud Contributors from around the world together for a week of coding, design, discussion, talks & fun.
