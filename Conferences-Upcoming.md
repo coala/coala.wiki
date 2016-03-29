@@ -168,7 +168,17 @@ GUADEC is the main conference for GNOME users, developers, foundation leaders, i
 
 **Channel**: https://gitter.im/coala-analyzer/coala/GUADEC
 
-# 09.09.-15.09. ownCloud Contributor Conference
+# 15.08-19.08 - IDLELO7
+
+The National Information Technology Authority-Uganda (NITA-U) is pleased to announce the African Conference on Free and Open Source Software (FOSS) and the Digital Commons (IDLELO) 2016.
+
+**Date**: August 15-19
+
+**Location**: Kampala, Uganda
+
+**Participants**: None yet.
+
+# 09.09-15.09 ownCloud Contributor Conference
 
 Annually bringing ownCloud Contributors from around the world together for a week of coding, design, discussion, talks & fun.
 
