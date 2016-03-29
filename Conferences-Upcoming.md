@@ -83,6 +83,16 @@ The SouthEast LinuxFest is a community event for anyone who wants to learn more 
 
 **Participants**: None yet.
 
+# 26.06-29.06 - DevNation
+
+An open source conference, by and for developers across the globe.
+
+**Date**: June 26 to June 29 (2016)
+
+**Location**: San Francisco, CA, USA
+
+**Participants**: None yet.
+
 # 17.07-24.07 - Europython
 
 It is the largest Python conference in Europe. Regular ticket sales have started. Get your ticket as long as they last.
