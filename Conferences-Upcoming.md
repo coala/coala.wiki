@@ -6,7 +6,7 @@ GNOME.Asia Summit is the featured annual GNOME Conference in Asia. The event foc
 
 **Location**: Delhi, at the Manav Rachna International University 
 
-**Participants**: None yet.
+**Participants**: @Udayan12167
 
 # 28.04-30.04 - Linuxwochen
 
