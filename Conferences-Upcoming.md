@@ -251,3 +251,5 @@ T-DOSE is a free and yearly event held in The Netherlands to promote use and dev
 **Date**: November 12-13 (2016)
 
 **Location**: Eindhoven, Netherlands
+
+Speakers are welcome to submit abstracts, until 30 September.
