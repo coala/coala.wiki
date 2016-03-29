@@ -23,7 +23,7 @@ German for "Linuxweeks". <linuxwochen.at>
 
 **Channel**: https://telegram.me/joinchat/AuL-lwdAB9pxH2NQa4RUNQ
 
-# 28.05-05.05 - Pycon
+# 28.05-05.06 - Pycon
 
 Pycon 2016 is being held in Portland, Oregon **between 28 May and 5 June**. PyCon is the largest annual gathering for the community using and developing the open-source Python programming language. PyCon is organized by the Python community for the community. They try to keep registration far cheaper than most comparable technology conferences, to make PyCon accessible to the widest group possible. PyCon is a diverse conference dedicated to providing an enjoyable experience to everyone.Their code of conduct is intended to help everyone maintain the PyCon spirit.
 
@@ -36,6 +36,22 @@ Pycon 2016 is being held in Portland, Oregon **between 28 May and 5 June**. PyCo
 **Activities**: @sils1297 applied for a room so we can do a sprint on coala and engage some newcomers. Maybe he can do a lightning talk somewhere, much more won't be possible anymore.
 
 **Sponsoring**: @sils1297 got a reduced ticket only and his pocket
+
+# 03.06-05.06 PyCon Taiwan
+
+**Date**: June 03 to June 05 (2016)
+
+**Location**: Taiwan
+
+**Participants**: None yet.
+
+# 24.06-25.06 HKOSCon
+
+**Date**: June 24 to June 25 (2016)
+
+**Location**: Hong Kong, Telegraph Bay
+
+**Participants**: None yet.
 
 # 17.07-24.07 - Europython
 
