@@ -243,3 +243,11 @@ OSCON is where all of the pieces come together: developers, innovators, business
 **Location**: London, United Kingdom
 
 **Participants**: None yet.
+
+# 12.11-13.11 - T-Dose Conference Eindhoven NL
+
+T-DOSE is a free and yearly event held in The Netherlands to promote use and development of Open Source Software. During this event Open Source projects, developers and visitors can exchange ideas and knowledge. This years event will be held at the Fontys University of Applied Science in Eindhoven.
+
+**Date**: November 12-13 (2016)
+
+**Location**: Eindhoven, Netherlands
