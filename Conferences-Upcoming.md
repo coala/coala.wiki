@@ -115,6 +115,17 @@ LinuxCon Japan is the premier Linux conference in Asia that brings together a un
 
 **Participants**: None yet.
 
+# 15.07-16.07 - RIOT Summit 2016
+
+RIOT is the friendly operating system for the Internet of Things. The first summit of the RIOT open source community will be held from July 15 – 16, 2016, at Freie Universität Berlin.
+The RIOT Summit aims for bringing together RIOTers, beginners and experts, as well as people interested in the IoT in general and decision makers who plan to deploy RIOT in the future. The event combines plenary talks, hands-on tutorials, and demos. The Summit will not only inform about latest developments and recent case studies, but will also help to gather feedback from the community to shape the future of RIOT. Registration for the event is required but no fees will be charged.
+
+**Date**: July 15 - 16
+
+**Location**: Berlin, Germany
+
+**Participants**: None yet.
+
 # 17.07-24.07 - Europython
 
 It is the largest Python conference in Europe. Regular ticket sales have started. Get your ticket as long as they last.
