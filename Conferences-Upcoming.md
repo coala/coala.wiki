@@ -1,3 +1,13 @@
+# 21.04-24.04 GNOME.Asia Summit
+
+GNOME.Asia Summit is the featured annual GNOME Conference in Asia. The event focuses primarily on the GNOME desktop, but also covers applications and the development platform tools. It brings together the GNOME community in Asia to provide a forum for users, developers, foundation leaders, governments and businesses to discuss the present technology and future developments.
+
+**Date**: April 21-24 (2016)
+
+**Location**: Delhi, at the Manav Rachna International University 
+
+**Participants**: None yet.
+
 # 28.04-30.04 - Linuxwochen
 
 German for "Linuxweeks". <linuxwochen.at>
