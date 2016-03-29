@@ -202,6 +202,11 @@ Annually bringing ownCloud Contributors from around the world together for a wee
 
 **Sponsoring**: Maybe we can convince Jos that if we come and add lots of coafiles improving ownCloud code quality we'll get some sponsoring?
 
+# 26.09-27.09 - Open Source Backup Conference
+
+**Date**: September 26-27 (2016)
+**Location**: Köln, Germany
+
 # 02.10.- 03.10. PyCon India 2016
 
 PyCon India, the premier conference in India on using and developing the Python programming language is conducted annually by the Python developer community. It attracts the best Python programmers from across the country and abroad.
