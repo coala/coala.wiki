@@ -225,6 +225,14 @@ PyCon India, the premier conference in India on using and developing the Python 
 
 **Call for Proposal**: [Creating Lint Bears](https://in.pycon.org/cfp/2016/proposals/creating-lint-bears-with-coala/) submitted by mr-karan
 
+# 04.10-06.10 - LinuxCon Europe
+
+Where developers, sys admins, architects and all levels of technical talent gather together under one roof for education, collaboration and problem-solving to further the Linux platform.  
+
+**Date**: Octomber 04-06 (2016)
+
+**Location**: Berlin, Germany
+
 # 17.10-19.10 - O'Reilly Open Source Convention
 
 OSCON is where all of the pieces come together: developers, innovators, businesspeople, and investors. Dig deep into the business of open source at OSCON, where you'll encounter the open source ecosystem in its entirety—the full open source stack—exactly as you approach it in your work. You'll learn about the latest developments, add to your skills, and discover how other people are solving the same problems you're working on.
