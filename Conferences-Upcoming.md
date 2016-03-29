@@ -93,6 +93,18 @@ An open source conference, by and for developers across the globe.
 
 **Participants**: None yet.
 
+# 08.07-11.07 - FISL 16
+
+Fórum Internacional do Software Livre (FISL) (International Free Software Forum) is an event sponsored by Associação Software Livre.Org (Free Software Association), a Brazilian NGO that, among other goals, seeks the promotion and adoption of free software. It takes place every year in Porto Alegre, the capital of Rio Grande Do Sul, the southernmost state of Brazil.
+
+The event attracts students, researchers, social movements for freedom of information, entrepreneurs, Information Technology (IT) enterprises, governments, and other interested people. It is considered one of the world´s largest free software events.
+
+**Date**: July 08 - 11
+
+**Location**: Porto Alegre, Brazil
+
+**Participants**: None yet.
+
 # 17.07-24.07 - Europython
 
 It is the largest Python conference in Europe. Regular ticket sales have started. Get your ticket as long as they last.
