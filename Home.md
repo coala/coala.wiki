@@ -21,4 +21,6 @@ of showing these issues to users in a friendly manner, is versatile and
 can be used in any environment. Patches to automatically fix code will
 be managed too. coala has a set of official bears (plugins) to provide
 an out-of-the-box analysis functionality for many popular languages in
-addition to some generically applicable algorithms.
+addition to some generically applicable algorithms. A list of all
+available bears can be found [here] (https://github.com/coala-analyzer/coala-bears/wiki/Available-bears)
+and all supported languages [here] (https://github.com/coala-analyzer/coala-bears/wiki/Supported-languages).
