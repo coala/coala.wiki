@@ -1,11 +1,16 @@
+Here is a list of all bears coala has right now:
+
 ## Generic bears
 
- - AST bears
- - Linter/Correction based bears
+ - InvalidLinkBear
+ - KeywordBear
+ - LineCountBear
+ - LineLengthBear
+ - SpaceConsistencyBear
 
 ### Linter based bears
 
- Bears added till now: 
+ Bears added until now: 
 
  - [x] AlexBear
  - [x] BootLintBear
