@@ -168,6 +168,13 @@ GUADEC is the main conference for GNOME users, developers, foundation leaders, i
 
 **Channel**: https://gitter.im/coala-analyzer/coala/GUADEC
 
+**CfP**: The call for talks will have the following timeline:
+
+  1. Wednesday, April 27th: deadline for submitting your talk proposals through guadec.org
+  2. Friday, May 8th: speakers will be notified if their talk has been accepted
+  3. August 12-14th: core conference days in Karlsruhe, Germany
+Submit your proposals before April 27th through the online submission system available on the GUADEC website:https://registration.guadec.org
+
 # 15.08-19.08 - IDLELO7
 
 The National Information Technology Authority-Uganda (NITA-U) is pleased to announce the African Conference on Free and Open Source Software (FOSS) and the Digital Commons (IDLELO) 2016.
