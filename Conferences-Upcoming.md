@@ -51,7 +51,7 @@ Pycon 2016 is being held in Portland, Oregon **between 28 May and 5 June**. PyCo
 
 **Location**: Portland, Oregon
 
-**Participants**: @sils1297 alone :(
+**Participants**: @sils1297, @Makman2
 
 **Activities**: @sils1297 applied for a room so we can do a sprint on coala and engage some newcomers. Maybe he can do a lightning talk somewhere, much more won't be possible anymore.
 
