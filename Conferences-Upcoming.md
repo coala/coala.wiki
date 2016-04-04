@@ -146,7 +146,7 @@ You can access it at https://ep2016.europython.eu/en/call-for-proposals/. It is 
 
 **Sponsoring**: Application for direct sponsoring from the conference is still open! @sils1297 tries to get some general sponsoring for GSoC students.
 
-**Channel**: https://gitter.im/coala-analyzer/coala/europython
+**Channel**: https://gitter.im/coala-analyzer/conferences
 
 # 12.08. - 17.08. GUADEC
 
@@ -166,7 +166,7 @@ GUADEC is the main conference for GNOME users, developers, foundation leaders, i
 
 **Sponsoring**: Application for sponsorship from GNOME not open yet. We'll ask PSF for sponsorship for GSoC students.
 
-**Channel**: https://gitter.im/coala-analyzer/coala/GUADEC
+**Channel**: https://gitter.im/coala-analyzer/conferences
 
 **CfP**: The call for talks will have the following timeline:
 
@@ -228,7 +228,7 @@ PyCon India, the premier conference in India on using and developing the Python 
 
 **Sponsoring**: https://in.pycon.org/2016/sponsorship.html
 
-**Channel**: https://gitter.im/coala-analyzer/pycon-india
+**Channel**: https://gitter.im/coala-analyzer/conferences
 
 **Call for Proposal**: [Creating Lint Bears](https://in.pycon.org/cfp/2016/proposals/creating-lint-bears-with-coala/) submitted by mr-karan
 
