@@ -18,6 +18,8 @@ There are several ideas for raising funds for coala:
 
 By the members. We might want to establish something like a board that is elected or something.
 
+https://github.com/coala-analyzer/coala/wiki/Managing-Assets
+
 ## Fundraiser
 
 We need:
