@@ -13,3 +13,7 @@ There are several ideas for raising funds for coala:
 
 - A fundraiser (indiegogo/generosity).
 - Doing community aided workshops on several universities and conferences, the community receives a donation for their support.
+
+## Fundraiser
+
+## Workshops
