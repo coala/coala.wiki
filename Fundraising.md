@@ -16,4 +16,20 @@ There are several ideas for raising funds for coala:
 
 ## Fundraiser
 
+We need:
+
+
+- A really cool video
+- A list of perks
+    - Workshops
+    - A coala cola or beer at the next conference we meet
+    - Set up a coafile for your project
+    - Write a custom bear for you
+    - coala-relevant upstream contributions
+    - Your logo somewhere on a number of T Shirts we print next
+    - ...?
+- A platform (generosity.com? Own website?)
+- A plan to get social media attention
+
+
 ## Workshops
