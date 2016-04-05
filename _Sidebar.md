@@ -25,3 +25,7 @@ coala
 - [coala for scientific work](https://github.com/coala-analyzer/coala/wiki/coala-for-scientific-work)
 - [Writing your thesis with coala](https://github.com/coala-analyzer/coala/wiki/Writing-a-Thesis-with-coala)
   - [coala GSoC for your thesis](https://github.com/coala-analyzer/coala/wiki/Use-coala-for-your-thesis---Advertisement-Text)
+
+### Misc
+
+- [The Tale of coala (don't read without candles)](https://github.com/coala-analyzer/coala/wiki/The-Tale-of-coala)
