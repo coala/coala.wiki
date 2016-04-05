@@ -32,3 +32,5 @@ We need:
 - A plan to get social media attention
 
 ## Workshops
+
+Idea: @tushar-rishav travels through all universities of the world and does cool workshops. From what he earns he subtracts what he needs (travel, meal) and donates the rest :D
