@@ -31,5 +31,4 @@ We need:
 - A platform (generosity.com? Own website?)
 - A plan to get social media attention
 
-
 ## Workshops
