@@ -20,6 +20,7 @@ coala
 ### Membership
 - [Membership](https://github.com/coala-analyzer/coala/wiki/Membership)
 - [Membership Agreement](https://github.com/coala-analyzer/coala/wiki/Membership-Agreement)
+- [Fundraising](https://github.com/coala-analyzer/coala/wiki/Fundraising)
 
 ### Scientific work
 - [coala for scientific work](https://github.com/coala-analyzer/coala/wiki/coala-for-scientific-work)
