@@ -40,11 +40,11 @@ We need:
 ## Workshops
 
 Idea: coala developers travel through all universities of the world and conduct cool workshops. From what they earn they subtract what they need (travel, meal) and donate the rest :D
-The idea is to start the experiment from two favourable cities in India:
+The idea is to start the experiment from two favorable cities in India:
 * Bangalore
 * Hyderabad
 
-Both the cities have favorable culture for software industries and host dozens of colleges. Ideally we can reduce the travel cost and increase the revenue by targeting the host spots.
+Both the cities have favorable culture for software industries and host dozens of colleges. Ideally we can reduce the travel cost and increase the revenue by targeting the hot spots.
 
 ###### coala developers who'd conduct the workshops:
 * @tushar-rishav
