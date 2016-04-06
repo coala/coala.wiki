@@ -43,4 +43,11 @@ Idea: coala developers travel through all universities of the world and conduct 
 The idea is to start the experiment from two favourable cities in India:
 * Bangalore
 * Hyderabad
+
 Both the cities have favorable culture for software industries and host dozens of colleges. Ideally we can reduce the travel cost and increase the revenue by targeting the host spots.
+
+###### coala developers who'd conduct the workshops:
+* @tushar-rishav
+* @abhsag24
+* @manojpandey
+* ..?
