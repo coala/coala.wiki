@@ -11,7 +11,7 @@ coala is free and awesome. Still we need money for doing some of the cool stuff 
 
 There are several ideas for raising funds for coala:
 
-- A fundraiser (indiegogo/generosity).
+- A fundraiser ( [indiegogo](https://www.indiegogo.com/)/[generosity](https://www.generosity.com/)).
 - Doing community aided workshops on several universities and conferences, the community receives a donation for their support.
 
 # How Will the Money be Managed
@@ -39,4 +39,8 @@ We need:
 
 ## Workshops
 
-Idea: @tushar-rishav travels through all universities of the world and does cool workshops. From what he earns he subtracts what he needs (travel, meal) and donates the rest :D
+Idea: coala developers travel through all universities of the world and conduct cool workshops. From what they earn they subtract what they need (travel, meal) and donate the rest :D
+The idea is to start the experiment from two favourable cities in India:
+* Bangalore
+* Hyderabad
+Both the cities have favorable culture for software industries and host dozens of colleges. Ideally we can reduce the travel cost and increase the revenue by targeting the host spots.
