@@ -75,6 +75,15 @@ The SouthEast LinuxFest is a community event for anyone who wants to learn more 
 
 **Participants**: None yet.
 
+# 22.06-26.06 - openSUSE Conference
+
+The openSUSE Conference is the annual openSUSE community event that brings people from around the world together to meet and collaborate. The organized talks, workshops, and BoF sessions provide a framework around more casual meet ups and hack sessions. A party here and there provides the time to relax and have fun, making connections on a more personal level.
+**Date**: June 22 to June 26 (2016)
+
+**Location**: Nurnberg, Germany
+
+**Participants**: @sils1297.
+
 # 24.06-25.06 - HKOSCon
 
 **Date**: June 24 to June 25 (2016)
