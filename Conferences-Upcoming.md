@@ -22,11 +22,11 @@ German for "Linuxweeks". <linuxwochen.at>
 
 - [ ] @sils1297 will do a 45 min talk (needs prep still, will happen soon)
 - [ ] @sils1297 will do a 3 hour workshop, how to contribute to OS, we need plenty of newcomer issues for that
-- [ ] @sils1297 waits for confirmation for accommodation, requested
-- [ ] @sils1297 waits for visa invitation for @Uran198, requested
-- [ ] We need to print shirts, @Uran198 needs an L shirt and @sims1253 an S shirt.
+- [x] @sils1297 has organized 
+- [ ] @sils1297 waits for visa invitation for @Uran198, requested, pinged
+- [ ] @sils1297 has paid for shirts that are to arrive soon
 - [ ] We need to print beer stickers, @cw1 still has some I think and can possibly print more for us. Also awaiting info on how to get beer locally from the organizers.
-- [ ] We need to print stickers
+- [x] @sils1297 has printed 1000 coala stickers :)
 - [ ] Who wants business cards?
 
 **Sponsoring**: Viper Development (viperdev.io) will fund @sils1297
