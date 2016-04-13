@@ -22,7 +22,7 @@ coala
 - [Membership Agreement](https://github.com/coala-analyzer/coala/wiki/Membership-Agreement)
 - [Managing Assets](https://github.com/coala-analyzer/coala/wiki/Managing-Assets)
 - [Fundraising](https://github.com/coala-analyzer/coala/wiki/Fundraising)
-- [Reply Templates](https://github.com/coala-analyzer/coala/wiki/Useful-Saved-Replies)
+- [Reply Templates](https://github.com/coala-analyzer/coala/wiki/Reply-Templates)
 
 ### Scientific work
 - [coala for scientific work](https://github.com/coala-analyzer/coala/wiki/coala-for-scientific-work)
