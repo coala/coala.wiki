@@ -1,5 +1,33 @@
 # For Maintainers
 
+## Please Rebase
+
+    Hi,
+
+    it looks like your PR is out of date and needs a rebase. [This page](http://coala.readthedocs.org/en/latest/Users/Tutorials/Git_Help.html) may help you to get started on this. (*Do not press the update branch button. It's evil.*)
+
+    Add the original coala repository as a remote:
+
+    ```
+    git remote add upstream https://github.com/coala-analyzer/coala.git
+    ```
+
+    Then go to your branch and rebase it onto our master:
+
+    ```
+    git checkout <yourbranch>
+    git fetch upstream
+    git rebase --interactive upstream/master
+    ```
+
+    Now push it up. You will need to do a force push because you change history here (do not do this on master branches :)):
+
+    ```
+    git push --force
+    ```
+
+    Ping us on [our gitter channel](https://gitter.im/coala-analyzer/coala) if you need help!
+
 ## Do You Need Help
 
 ```
