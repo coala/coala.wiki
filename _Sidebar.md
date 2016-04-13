@@ -17,7 +17,7 @@ coala
 - [Project Ideas](https://github.com/coala-analyzer/coala/wiki/Project-Ideas)
 - [Google Code In (GCI)](https://github.com/coala-analyzer/coala/wiki/Google-Code-In)
 
-### Membership
+### Maintainer's Corner
 - [Membership](https://github.com/coala-analyzer/coala/wiki/Membership)
 - [Membership Agreement](https://github.com/coala-analyzer/coala/wiki/Membership-Agreement)
 - [Managing Assets](https://github.com/coala-analyzer/coala/wiki/Managing-Assets)
