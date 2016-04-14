@@ -27,9 +27,8 @@ German for "Linuxweeks". <linuxwochen.at>
 - [ ] @sils1297 has paid for shirts that are to arrive soon
 - [ ] We need to print beer stickers, @cw1 still has some I think and can possibly print more for us. Also awaiting info on how to get beer locally from the organizers.
 - [x] @sils1297 has printed 1000 coala stickers :)
-- [ ] Who wants business cards?
 
-**Sponsoring**: Viper Development (viperdev.io) will fund @sils1297
+**Sponsoring**: Accommodation will be sponsored by the organizers. Be sure to thank them.
 
 **Channel**: https://telegram.me/joinchat/AuL-lwdAB9pxH2NQa4RUNQ
 
@@ -84,6 +83,8 @@ The openSUSE Conference is the annual openSUSE community event that brings peopl
 **Location**: Nurnberg, Germany
 
 **Participants**: @sils1297.
+
+**Activities**: @sils1297 applied for a workshop (how to contribute to OS), talk (how to make a project newcomer friendly) and lightning talk (what is coala?)
 
 # 24.06-25.06 - HKOSCon
 
