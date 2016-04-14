@@ -36,6 +36,14 @@ Hi,
 do you need help figuring this out? We're all happy to help you on [our gitter channel](https://gitter.im/coala-analyzer/coala), just drop by and ask us anything :)
 ```
 
+## Missing Newline Before EOF
+
+```
+Hi,
+
+it looks like you're missing a railing newline before the end of the file here. [This article](http://stackoverflow.com/a/5813359/3212182) has more information about this issue.
+```
+
 # For Admins
 
 ## Community Invitation's Out
