@@ -137,6 +137,16 @@ The RIOT Summit aims for bringing together RIOTers, beginners and experts, as we
 
 **Participants**: None yet.
 
+# 16.07-17.07 - PyGotham 2016
+
+PyGotham is a New York City based, eclectic, Py-centric conference covering many topics.PyGotham attracts developers of various backgrounds and skill levels from the New York metropolitan area and beyond. Activities include two full days of talks, lightning talk sessions, and a social event.
+
+**Date**: July 16 - 17
+
+**Location**: New York, USA
+
+**Participants**: None yet.
+
 # 17.07-24.07 - Europython
 
 It is the largest Python conference in Europe. Regular ticket sales have started. Get your ticket as long as they last.
@@ -185,6 +195,16 @@ GUADEC is the main conference for GNOME users, developers, foundation leaders, i
   2. Friday, May 8th: speakers will be notified if their talk has been accepted
   3. August 12-14th: core conference days in Karlsruhe, Germany
 Submit your proposals before April 27th through the online submission system available on the GUADEC website:https://registration.guadec.org
+
+# 12.08-16.08 - PyCon Australia
+
+PyCon Australia 2016 will be the seventh national conference for users and developers of the Python programming language. This year it will be held at the Melbourne Convention and Exhibition Centre. Call for proposals ends on 8h May. More info at [website](https://2016.pycon-au.org/)
+
+**Date**: August 12-16
+
+**Location**: Melbourne
+
+**Participants**: None yet.
 
 # 15.08-19.08 - IDLELO7
 
