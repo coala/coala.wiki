@@ -139,7 +139,7 @@ The RIOT Summit aims for bringing together RIOTers, beginners and experts, as we
 
 # 16.07-17.07 - PyGotham 2016
 
-PyGotham is a New York City based, eclectic, Py-centric conference covering many topics.PyGotham attracts developers of various backgrounds and skill levels from the New York metropolitan area and beyond. Activities include two full days of talks, lightning talk sessions, and a social event.
+PyGotham is a New York City based, eclectic, Py-centric conference covering many topics.PyGotham attracts developers of various backgrounds and skill levels from the New York metropolitan area and beyond. Activities include two full days of talks, lightning talk sessions, and a social event. More info at [website](https://2016.pygotham.org/)
 
 **Date**: July 16 - 17
 
