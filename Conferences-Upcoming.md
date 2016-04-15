@@ -198,13 +198,15 @@ Submit your proposals before April 27th through the online submission system ava
 
 # 12.08-16.08 - PyCon Australia
 
-PyCon Australia 2016 will be the seventh national conference for users and developers of the Python programming language. This year it will be held at the Melbourne Convention and Exhibition Centre. Call for proposals ends on 8h May. More info at [website](https://2016.pycon-au.org/)
+PyCon Australia 2016 will be the seventh national conference for users and developers of the Python programming language. This year it will be held at the Melbourne Convention and Exhibition Centre. More info at [website](https://2016.pycon-au.org/)
 
 **Date**: August 12-16
 
 **Location**: Melbourne
 
 **Participants**: None yet.
+
+**Call for Proposal**: Ends on 8th May
 
 # 15.08-19.08 - IDLELO7
 
