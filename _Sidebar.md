@@ -4,6 +4,7 @@ coala
 
 - [Home](https://github.com/coala-analyzer/coala/wiki)
 - [Vision * Mission](https://github.com/coala-analyzer/coala/wiki/VISION-&-MISSION)
+- [Engagement](https://github.com/coala-analyzer/coala/wiki/Engagement)
 
 ### Conferences
 
