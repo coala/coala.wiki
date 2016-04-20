@@ -1,4 +1,4 @@
-This is how you can help spread the word about coala.
+This is how you can help spread the word about coala. Initiatives can be tracked and documented at <https://github.com/coala-analyzer/engagement/>.
 
 ## Local coala groups
 
