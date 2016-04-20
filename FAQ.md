@@ -17,7 +17,7 @@ TODO: http://coala.readthedocs.org/en/latest/Users/Tutorials/Tutorial.html
 
 # Where can I contact the community?
 
-Most coala development members are available on [Gitter](https://gitter.im/coala-analyzer/coala). Please feel free to ask any questions you might have to get a quick response.
+Most coala development members are available on [Gitter](https://gitter.im/coala-analyzer/coala). Please feel free to ask any questions that you want to be quickly answered. Besides that we have a [community mailing list](https://groups.google.com/forum/#!forum/coala-devel). We also have a twitter handle [@coala_analyzer](https://twitter.com/coala_analyzer) for updates of features and bears!
 
 # I Want to Help! How can I do That?
 
