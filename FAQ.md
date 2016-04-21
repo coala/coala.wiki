@@ -4,7 +4,7 @@ coala stands for "COde AnaLysis Application", works well with animals and thus i
 
 # Is there Corporate Backing Behind coala? What are your intentions?
 
-coala was founded for fun. coala was, is and will always be free software and is developed mostly by students and there's no corporate interest. If you want to back us, contact us on our [gitter](https://gitter.im/coala-analyzer/coala) channel.
+coala was founded for fun. coala was, is and will always be free software and is developed mostly by students and there's no corporate interest and no CLA. If you want to back us, contact us on our [gitter](https://gitter.im/coala-analyzer/coala) channel.
 
 # What sort of analysis does coala do? What languages are supported?
 
