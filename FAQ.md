@@ -7,6 +7,8 @@ coala stands for "COde AnaLysis Application", works well with animals and thus i
 
 TODO: https://github.com/coala-analyzer/coala-bears/wiki/Supported-languages
 
+An incomplete feature-per-language list is available at https://docs.google.com/spreadsheets/d/1ZJTe1nFsWuKxVdRgHOlpKNI1cLHb4QgY7aAq9tOaa9w/edit#gid=0.
+
 # How does coala do language agnostic analysis?
 
 TODO
