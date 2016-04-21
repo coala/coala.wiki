@@ -13,15 +13,10 @@ An incomplete feature-per-language list is available at https://docs.google.com/
 
 TODO
 
-# How do I get started?
+# How do I get Started Using coala?
 
-- You can start by having a look at our [newcomers guide](https://coala.readthedocs.org/en/latest/Getting_Involved/Newcomers.html)
- 
-- Any help in understanding coala, might be found in the [tutorial](http://coala.readthedocs.org/en/latest/Users/Tutorials/Tutorial.html)
-or you can also ping us on [gitter](https://gitter.im/coala-analyzer/coala).
-
--  you might want to try a hand at our newcomer issues on the [coala repo](https://github.com/coala-analyzer/coala/issues?q=is%3Aopen+is%3Aissue+label%3Adifficulty%2Fnewcomer) and
-also on the [coala-bears repo](https://github.com/coala-analyzer/coala-bears/issues?q=is%3Aopen+is%3Aissue+label%3Adifficulty%2Fnewcomer)
+There's a [tutorial](http://coala.readthedocs.org/en/latest/Users/Tutorials/Tutorial.html) to help you get started.
+If you like, don't like or have a problem with coala ping us on [gitter](https://gitter.im/coala-analyzer/coala) - we're always happy to help you!
 
 # Where can I contact the community?
 
