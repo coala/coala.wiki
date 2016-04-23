@@ -22,7 +22,7 @@ Not rule, but would be nice: You could have at least one post that would be rela
 
 # How to get in
 
-Getting in for Planet coala is fairly easy. All you have to do is enter [here](https://github.com/coala-analyzer/engagement/issues) and open an issue regarding Planet coala, explaining you would like to be part of it. We will get back to you in low time.
+Getting in for Planet coala is fairly easy. All you have to do is enter [here](https://github.com/coala-analyzer/engagement/issues/13) and comment with your RSS feed link, after verifying it as stated in the link.
 
 # After getting in
 
