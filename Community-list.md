@@ -11,8 +11,10 @@ Manoranjan Padhy               |[manoranjanp](https://github.com/manoranjanp)   
 Adrian Zatreanu                |[Adrianzatreanu](https://github.com/Adrianzatreanu)     |https://twitter.com/Adrianzatreanu
 Adhityaa Chandrasekar          |[hypothesist](https://github.com/hypothesist)           |missing
 Attila                         |[Uran198](https://github.com/Uran198)                   |https://twitter.com/ATovt
+Sudheesh Singanamalla          |[sudheesh001](https://github.com/sudheesh001)           |https://twitter.com/sudheesh001
 Sanket Dasgupta                |[SanketDG](https://github.com/SanketDG)                 |https://twitter.com/SanketDG
 Abhay Raizada                  |[abhsag24](https://github.com/abhsag24)                 |https://twitter.com/RaizadaAbhay
 Karan Sharma                   |[mr-karan](https://github.com/mr-karan)                 |http://twitter.com/karansharma1295
 Sheikh Araf                    |[arafsheikh](https://github.com/arafsheikh)             |https://twitter.com/arafsheikh
 Djimeli Konrad                 |[djkonro](https://github.com/djkonro)                   |https://twitter.com/djkonro35
+Alexandru Achiritoaei          |[aachiroaei](https://github.com/aachiritoaei)           |
