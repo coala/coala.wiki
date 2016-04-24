@@ -5,6 +5,7 @@ Lasse Schuirmann               |[sils1297](https://github.com/sils1297)         
 Abdeali J Kothari              |[AdealiJK](https://github.com/AbdealiJK)                |https://twitter.com/AbdealiJK
 Fabian Neuschmidt              |[fneu](https://github.com/fneu)                         |missing
 Udayan Tandon                  |[Udayan12167](https://github.com/Udayan12167)           |missing
+Tushar Rishav                  |[tushar-rishav](https://github.com/tushar-rishav)       |missing
 Adrian Zatreanu                |[Adrianzatreanu](https://github.com/Adrianzatreanu)     |https://twitter.com/Adrianzatreanu
 Adhityaa Chandrasekar          |[hypothesist](https://github.com/hypothesist)           |missing
 Attila                         |[Uran198](https://github.com/Uran198)                   |https://twitter.com/ATovt
