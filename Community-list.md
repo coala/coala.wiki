@@ -4,6 +4,7 @@ Mischa Krüger                  |[Makman2](https://github.com/Makman2)          
 Lasse Schuirmann               |[sils1297](https://github.com/sils1297)                 |https://twitter.com/Lschuirmann
 Abdeali J Kothari              |[AdealiJK](https://github.com/AbdealiJK)                |https://twitter.com/AbdealiJK
 Fabian Neuschmidt              |[fneu](https://github.com/fneu)                         |missing
+Udayan Tandon                  |[Udayan12167](https://github.com/Udayan12167)           |missing
 Adrian Zatreanu                |[Adrianzatreanu](https://github.com/Adrianzatreanu)     |https://twitter.com/Adrianzatreanu
 Attila                         |[Uran198](https://github.com/Uran198)                   |https://twitter.com/ATovt
 Sanket Dasgupta                |[SanketDG](https://github.com/SanketDG)                 |https://twitter.com/SanketDG
