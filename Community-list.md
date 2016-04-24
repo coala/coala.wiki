@@ -6,6 +6,7 @@ Abdeali J Kothari              |[AdealiJK](https://github.com/AbdealiJK)        
 Fabian Neuschmidt              |[fneu](https://github.com/fneu)                         |missing
 Udayan Tandon                  |[Udayan12167](https://github.com/Udayan12167)           |missing
 Adrian Zatreanu                |[Adrianzatreanu](https://github.com/Adrianzatreanu)     |https://twitter.com/Adrianzatreanu
+Adhityaa Chandrasekar          |[hypothesist](https://github.com/hypothesist)           |missing
 Attila                         |[Uran198](https://github.com/Uran198)                   |https://twitter.com/ATovt
 Sanket Dasgupta                |[SanketDG](https://github.com/SanketDG)                 |https://twitter.com/SanketDG
 Abhay Raizada                  |[abhsag24](https://github.com/abhsag24)                 |https://twitter.com/RaizadaAbhay
