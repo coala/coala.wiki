@@ -6,6 +6,7 @@ Abdeali J Kothari              |[AdealiJK](https://github.com/AbdealiJK)        
 Fabian Neuschmidt              |[fneu](https://github.com/fneu)                         |missing
 Udayan Tandon                  |[Udayan12167](https://github.com/Udayan12167)           |missing
 Tushar Rishav                  |[tushar-rishav](https://github.com/tushar-rishav)       |missing
+Justus Perlwitz                |[justuswilhelm](https://github.com/justuswilhelm)       |missing
 Alexandros Dimos               |[Redridge](https://github.com/Redridge)                 |missing
 Manoranjan Padhy               |[manoranjanp](https://github.com/manoranjanp)           |missing
 Adrian Zatreanu                |[Adrianzatreanu](https://github.com/Adrianzatreanu)     |https://twitter.com/Adrianzatreanu
