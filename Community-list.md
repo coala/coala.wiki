@@ -18,4 +18,4 @@ Abhay Raizada                  |[abhsag24](https://github.com/abhsag24)         
 Karan Sharma                   |[mr-karan](https://github.com/mr-karan)                 |http://twitter.com/karansharma1295
 Sheikh Araf                    |[arafsheikh](https://github.com/arafsheikh)             |https://twitter.com/arafsheikh
 Djimeli Konrad                 |[djkonro](https://github.com/djkonro)                   |https://twitter.com/djkonro35
-Alexandru Achiritoaei          |[aachiroaei](https://github.com/aachiritoaei)           |https://twitter.com/achirialex
+Alexandru Achiritoaei          |[aachiritoaei](https://github.com/aachiritoaei)           |https://twitter.com/achirialex
