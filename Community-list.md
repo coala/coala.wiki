@@ -5,7 +5,7 @@ Lasse Schuirmann               |[sils1297](https://github.com/sils1297)         
 Abdeali J Kothari              |[AdealiJK](https://github.com/AbdealiJK)                |https://twitter.com/AbdealiJK
 Fabian Neuschmidt              |[fneu](https://github.com/fneu)                         |missing
 Udayan Tandon                  |[Udayan12167](https://github.com/Udayan12167)           |missing
-Tushar Gautam                  |[tushar-rishav](https://github.com/tushar-rishav)       |twitter.com/tushar_rishav
+Tushar Gautam                  |[tushar-rishav](https://github.com/tushar-rishav)       |https://twitter.com/tushar_rishav
 Justus Perlwitz                |[justuswilhelm](https://github.com/justuswilhelm)       |missing
 Alexandros Dimos               |[Redridge](https://github.com/Redridge)                 |missing
 Manoranjan Padhy               |[manoranjanp](https://github.com/manoranjanp)           |missing
