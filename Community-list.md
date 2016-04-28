@@ -20,3 +20,4 @@ Sheikh Araf                    |[arafsheikh](https://github.com/arafsheikh)     
 Djimeli Konrad                 |[djkonro](https://github.com/djkonro)                   |https://twitter.com/djkonro35
 Alexandru Achiritoaei          |[aachiritoaei](https://github.com/aachiritoaei)           |https://twitter.com/achirialex
 Ibrahim Jarif          |[jarifibrahim](https://github.com/jarifibrahim)           |https://twitter.com/_iamibrahim
+Max Scholz                     |[sims1253](https://github.com/sims1253)                 |http://twitter.com/m0havvk 
