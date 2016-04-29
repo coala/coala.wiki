@@ -1,7 +1,9 @@
 # What does coala do (for me)?
 
-coala is like a spell and grammer checker for source code. Imagine using LibreOffice Writer to spellcheck something in english. Why should you have to write LibreOfficES to check something written in spanish?
+coala is like a spell and grammar checker for source code. Imagine using LibreOffice Writer to spellcheck something in English. Why should you have to write LibreOfficES to check something written in Spanish?
 That is what coala  tries to fix. Why write the whole thing again if you actually just want another analyzing routine? Thats what bears are for. You want to use clang or pylint on your project? We got you covered. One command and one configuration to lint all languages in your project.
+
+You have an awesome idea for a new kind of code analysis but can't be bothered to write a CLI? Write just the parameters your custom analysis needs and the analysis part, we'll take care of the rest. Everything is handled by coala.
 
 All in all coala does two things:
 - Make it easy to use existing static code analyzers by unifying and simplifying the configs
