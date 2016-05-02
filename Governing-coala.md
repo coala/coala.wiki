@@ -18,6 +18,7 @@ availability of members doing it. The proposed teams are:
 
 - core
 - bears
+- research
 - docs
 - plugins
 - engagement
