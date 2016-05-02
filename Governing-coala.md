@@ -22,7 +22,7 @@ availability of members doing it. The proposed teams are:
 - docs
 - plugins
 - engagement
-- website
+- websiteand worked out in a plac
 - review
 - GSoC
 
@@ -39,10 +39,7 @@ excluding him/herself. Abstaining is possible.
 TODO
 ----
 
-Leader max 2 per company
-Leaders may resign at any point. Reelections if more than a month left
-Membership need renewal after 2 years
-Members get a coala Mail alias
-5 board members are elected, 5 votes per person
-Board members may decide stuff with a majority vote
-Monthly board member meeting
+- Leader max 2 per company
+- Leaders may resign at any point. Reelections if more than a month left
+- Membership need renewal after 2 years
+- Members get a coala Mail alias
