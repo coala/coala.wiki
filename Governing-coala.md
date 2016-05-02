@@ -22,7 +22,7 @@ availability of members doing it. The proposed teams are:
 - docs
 - plugins
 - engagement
-- websiteand worked out in a plac
+- website
 - review
 - GSoC
 
