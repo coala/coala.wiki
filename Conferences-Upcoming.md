@@ -228,6 +228,20 @@ Where developers, sys admins, architects and all levels of technical talent gath
 
 **Participants**: None yet.
 
+# 09.09-11.09 Python Unconference 2016
+
+We are happy to announce, that we will organize a Python Unconference in Hamburg in 2016 again. It will take place from 9th to 11th of September 2016. Friday will be filled with workshops, turorials and sprints while the unconference happens on saturday and sunday.
+
+**Date**: September 9 - 11 (2016)
+
+**Location**: Hamburg
+
+**Participants**: @sils1297, others?
+
+**Activities**: @sils1297 asked if there's interest in us doing a workshop or something
+
+**Sponsoring**: At least some of us are local.
+
 # 09.09-15.09 ownCloud Contributor Conference
 
 Annually bringing ownCloud Contributors from around the world together for a week of coding, design, discussion, talks & fun.
