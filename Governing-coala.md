@@ -47,6 +47,22 @@ TODO
 Comments
 --------
 
+Abo> ut the teams:
+
+>  * Engagement and website should be the same. Engagement would be a super set of website (Including things like planet coala, etc)
+>  * You should add triaging/issue managing, label creation, etc to review
+>    Instead of GSoC, make it internship programs ? (GCI, Outreachy, etc)
+
+> Also (just idle thoughts) I think it would be a swell Idea if we can do a documentation project in Outreachy. It'd get us introduced to outreachy with a non-coding task (ensuring we can finish it) and also get us a good member on the documentation team possibly
+
+> Also,
+
+> > Leaders may resign at any point.
+
+> is not something you would want to advertise I think ?
+
+-- *Abdeali*
+
 > Do you think it would be better if we break up core a little further? It's a pretty big thing. Maybe 2-3 subcategories?
 
 -- *hypothesist*
