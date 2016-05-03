@@ -49,4 +49,4 @@ Comments
 
 > Do you think it would be better if we break up core a little further? It's a pretty big thing. Maybe 2-3 subcategories?
 
-> -- *hypothesist*
+-- *hypothesist*
