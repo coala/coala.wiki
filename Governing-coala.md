@@ -43,3 +43,10 @@ TODO
 - Leaders may resign at any point. Reelections if more than a month left
 - Membership need renewal after 2 years
 - Members get a coala Mail alias
+
+Comments
+--------
+
+> Do you think it would be better if we break up core a little further? It's a pretty big thing. Maybe 2-3 subcategories?
+
+> -- *hypothesist*
