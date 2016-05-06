@@ -1,6 +1,36 @@
-# 30.01.-31.01. - FOSDEM
+# 28.04-30.04 - Linuxwochen
 
-**Wiki Page**: https://github.com/coala-analyzer/coala/wiki/Conferences-FOSDEM, https://github.com/coala-analyzer/coala/wiki/Conferences-FOSDEM-Aftermath
+German for "Linuxweeks". <linuxwochen.at>
+
+**Date**: April 28-30 (2016)
+
+**Location**: Vienna
+
+**Participants**: @sils1297 @sims1253 @Uran198
+
+**Activities**:
+
+- [x] @sils1297 will do a 45 min talk (needs prep still, will happen soon)
+- [x] @sils1297 will do a 3 hour workshop, how to contribute to OS, we need plenty of newcomer issues for that
+- [x] @sils1297 has organized 
+- [x] @sils1297 waits for visa invitation for @Uran198, requested, pinged
+- [x] @sils1297 has paid for shirts that are to arrive soon
+- [x] We need to print beer stickers, @cw1 still has some I think and can possibly print more for us. Also awaiting info on how to get beer locally from the organizers.
+- [x] @sils1297 has printed 1000 coala stickers :)
+
+**Sponsoring**: Accommodation will be sponsored by the organizers. Be sure to thank them.
+
+**Channel**: https://telegram.me/joinchat/AuL-lwdAB9pxH2NQa4RUNQ
+
+# 21.04-24.04 - GNOME.Asia Summit
+
+GNOME.Asia Summit is the featured annual GNOME Conference in Asia. The event focuses primarily on the GNOME desktop, but also covers applications and the development platform tools. It brings together the GNOME community in Asia to provide a forum for users, developers, foundation leaders, governments and businesses to discuss the present technology and future developments.
+
+**Date**: April 21-24 (2016)
+
+**Location**: Delhi, at the Manav Rachna International University 
+
+**Participants**: @Udayan12167
 
 # 18.03-20.03 - Fossasia
 
@@ -29,3 +59,7 @@ Fossasia 2016 is being held in **March 18-20** in **Singapore**! Get your ticket
 **Sponsoring**: Google has funded all participant since they are ex GSoC. @Udayan12167 has funded swag.
 
 **Channel**: https://gitter.im/coala-analyzer/fossasia
+
+# 30.01.-31.01. - FOSDEM
+
+**Wiki Page**: https://github.com/coala-analyzer/coala/wiki/Conferences-FOSDEM, https://github.com/coala-analyzer/coala/wiki/Conferences-FOSDEM-Aftermath
