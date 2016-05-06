@@ -1,47 +1,3 @@
-# 21.04-24.04 - GNOME.Asia Summit
-
-GNOME.Asia Summit is the featured annual GNOME Conference in Asia. The event focuses primarily on the GNOME desktop, but also covers applications and the development platform tools. It brings together the GNOME community in Asia to provide a forum for users, developers, foundation leaders, governments and businesses to discuss the present technology and future developments.
-
-**Date**: April 21-24 (2016)
-
-**Location**: Delhi, at the Manav Rachna International University 
-
-**Participants**: @Udayan12167
-
-# 28.04-30.04 - Linuxwochen
-
-German for "Linuxweeks". <linuxwochen.at>
-
-**Date**: April 28-30 (2016)
-
-**Location**: Vienna
-
-**Participants**: @sils1297 @sims1253 @Uran198
-
-**Activities**:
-
-- [ ] @sils1297 will do a 45 min talk (needs prep still, will happen soon)
-- [ ] @sils1297 will do a 3 hour workshop, how to contribute to OS, we need plenty of newcomer issues for that
-- [x] @sils1297 has organized 
-- [ ] @sils1297 waits for visa invitation for @Uran198, requested, pinged
-- [ ] @sils1297 has paid for shirts that are to arrive soon
-- [ ] We need to print beer stickers, @cw1 still has some I think and can possibly print more for us. Also awaiting info on how to get beer locally from the organizers.
-- [x] @sils1297 has printed 1000 coala stickers :)
-
-**Sponsoring**: Accommodation will be sponsored by the organizers. Be sure to thank them.
-
-**Channel**: https://telegram.me/joinchat/AuL-lwdAB9pxH2NQa4RUNQ
-
-# 02.05-03.05 - PyCon Israel
-
-The first ever PyCon in Israel!
-
-**Date**: May 2 - 3
-
-**Location**: Ramat-Gan, Israel
-
-**Participants**: None yet.
-
 # 28.05-05.06 - Pycon
 
 Pycon 2016 is being held in Portland, Oregon **between 28 May and 5 June**. PyCon is the largest annual gathering for the community using and developing the open-source Python programming language. PyCon is organized by the Python community for the community. They try to keep registration far cheaper than most comparable technology conferences, to make PyCon accessible to the widest group possible. PyCon is a diverse conference dedicated to providing an enjoyable experience to everyone.Their code of conduct is intended to help everyone maintain the PyCon spirit.
@@ -52,7 +8,7 @@ Pycon 2016 is being held in Portland, Oregon **between 28 May and 5 June**. PyCo
 
 **Participants**: @sils1297, @Makman2
 
-**Activities**: @sils1297 applied for a room so we can do a sprint on coala and engage some newcomers. Maybe he can do a lightning talk somewhere, much more won't be possible anymore.
+**Activities**: @sils1297 got us a room so we can do a sprint on coala and engage some newcomers. Maybe he can do a lightning talk somewhere, much more won't be possible anymore.
 
 **Sponsoring**: @sils1297 got a reduced ticket only and his pocket
 
