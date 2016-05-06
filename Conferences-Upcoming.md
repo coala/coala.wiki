@@ -40,7 +40,11 @@ The openSUSE Conference is the annual openSUSE community event that brings peopl
 
 **Participants**: @sils1297.
 
-**Activities**: @sils1297 applied for a workshop (how to contribute to OS), talk (how to make a project newcomer friendly) and lightning talk (what is coala?)
+**Activities**:
+
+- [x] @sils1297 does a workshop (how to contribute to OS)
+- [ ] @sils1297 applied for a talk (how to make a project newcomer friendly)
+- [x] @sils1297 got a lightning talk (what is coala?)
 
 # 24.06-25.06 - HKOSCon
 
