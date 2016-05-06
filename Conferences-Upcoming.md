@@ -158,7 +158,7 @@ You can access it at https://ep2016.europython.eu/en/call-for-proposals/. It is 
 
 **Location**: Bilbao
 
-**Participants**: @sils1297, @tushar-rishav, @manojpandey if sponsored
+**Participants**: @sils1297, @tushar-rishav, @manojpandey if sponsored, @rmariano
 
 **Activities**:
 
