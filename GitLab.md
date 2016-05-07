@@ -4,11 +4,17 @@ GitLab is a code hosting program. https://gitlab.com has the enterprise version,
 
 ### GitLab is more in the spirit of free software
 
-`coala` is free software, so why would we depend on a proprietary code hosting system?
+`coala` is (mostly) free software, so why would we depend on a proprietary code hosting system?
 
 ### GitLab has an awesome integration continuous integration system
 
 Based of Docker, you can basically create your own - very flexible - ci system.
+
+There's also no need to wait for builds, gitlab spawns new workers as needed
+
+### GitLab has a rebase button
+
+This is easier for newcomers (vs. `git rebase ...`)
 
 ## Why we don't want GitLab
 
