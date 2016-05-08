@@ -7,6 +7,7 @@ coala
 - [Vision * Mission](https://github.com/coala-analyzer/coala/wiki/VISION-&-MISSION)
 - [Engagement](https://github.com/coala-analyzer/coala/wiki/Engagement)
 - [Blogging for coala](https://github.com/coala-analyzer/coala/wiki/Planet-coala)
+- [Mailing Lists](https://github.com/coala-analyzer/coala/wiki/Mailing-Lists)
 
 ### Conferences
 
