@@ -5,6 +5,7 @@ Channel Name|Purpose
 [coala-analyzer/coala](https://gitter.im/coala-analyzer/coala) | Main Channel
 [coala-analyzer/conferences](https://gitter.im/coala-analyzer/conferences) | For Conference-Happy People!
 [coala-analyzer/coala/workshops](https://gitter.im/coala-analyzer/coala/workshops) | When performing `Contributing to OS` workshops, participants can be sent here. Lurk here if you want to help review in such situations!
+[coala-analyzer/coala/artwork-corner](https://gitter.im/coala-analyzer/coala/artwork-corner) | Artwork related discussions
 
 ## Private Gitter Channels
 
