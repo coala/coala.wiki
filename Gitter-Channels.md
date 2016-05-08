@@ -1,0 +1,17 @@
+## Public Gitter Channels
+
+Channel Name|Purpose
+--- | ---
+[coala-analyzer/coala](https://gitter.im/coala-analyzer/coala) | Main Channel
+[coala-analyzer/conferences](https://gitter.im/coala-analyzer/conferences) | For Conference-Happy People!
+[coala-analyzer/coala/workshops](https://gitter.im/coala-analyzer/coala/workshops) | When performing `Contributing to OS` workshops, participants can be sent here. Lurk here if you want to help review in such situations!
+
+## Private Gitter Channels
+
+If you think you should be on one of those lists, please request an invitation for it.
+
+Channel Name|Purpose
+--- | ---
+[coala-analyzer/coala/maintainers](https://gitter.im/coala-analyzer/coala/maintainers) | For Maintainer Discussions
+[coala-analyzer/coala/gsoc-students](https://gitter.im/coala-analyzer/coala/gsoc-students) | For Private GSoC Student/Mentor Discussions
+[coala-analyzer/coala/gsoc-mentors](https://gitter.im/coala-analyzer/coala/gsoc-mentors) | Private GSoC Mentor Only Communication
