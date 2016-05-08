@@ -1,3 +1,5 @@
+See also our [Mailing Lists](https://github.com/coala-analyzer/coala/wiki/Mailing-Lists)!
+
 ## Public Gitter Channels
 
 Channel Name|Purpose
