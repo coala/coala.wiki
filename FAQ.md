@@ -51,3 +51,5 @@ There are several ways you can start contributing to coala. Some of them are:
 - File bugs or feature requests - When you discover a bug, please report the bug by filing a new issue. You are also welcome to request new features you may want in coala.
 - Write a bear - writing a simple bear for your favorite language is one of the easier, yet significant, way to start contributing to the community. For a more detailed explanation on how to do this, please [click here](http://coala.readthedocs.org/en/latest/Users/Tutorials/Writing_Bears.html). We're happy to help you!
 - Fix an issue - while we strive to write error-free code, some bugs inevitably creep in. You can help us fix them by submitting patches. Use our [newcomers guide](http://coala.readthedocs.org/en/latest/Getting_Involved/Newcomers.html) to get started!
+- Test it!
+- Document things you found out that are yet to be brought to light!
