@@ -36,6 +36,8 @@ TODO
 There's a [tutorial](http://coala.readthedocs.org/en/latest/Users/Tutorials/Tutorial.html) to help you get started.
 If you like, don't like or have a problem with coala ping us on [gitter](https://gitter.im/coala-analyzer/coala) - we're always happy to help you!
 
+If you are willing to contribute to coala, follow [this page](http://coala.readthedocs.io/en/latest/Getting_Involved/Newcomers.html), created especially for newcomers!
+
 # Where can I contact the community?
 
 Most coala development members are available on [Gitter](https://gitter.im/coala-analyzer/coala). Please feel free to ask any questions that you want to be quickly answered. Besides that we have a [community mailing list](https://groups.google.com/forum/#!forum/coala-devel). We also have a twitter handle [@coala_analyzer](https://twitter.com/coala_analyzer) for updates of features and bears!
