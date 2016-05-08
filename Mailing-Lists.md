@@ -10,6 +10,7 @@ List Name|Description
 ------------- | -------------
 [coala-announcements](https://groups.google.com/d/forum/coala-announcements) | Release and important announcements only
 [coala-devel](https://groups.google.com/d/forum/coala-devel) | Anything that affects the whole development community
+[coala-conferences](https://groups.google.com/d/forum/coala-conferences) | When we're going to a conf, it'll be announced here!
 [coala-gsoc](https://groups.google.com/d/forum/coala-gsoc) | Anything Google Summer of Code related. Students must be subscribed!
 
 ## Private Mailing Lists
