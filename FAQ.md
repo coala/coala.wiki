@@ -53,3 +53,21 @@ There are several ways you can start contributing to coala. Some of them are:
 - Fix an issue - while we strive to write error-free code, some bugs inevitably creep in. You can help us fix them by submitting patches. Use our [newcomers guide](http://coala.readthedocs.org/en/latest/Getting_Involved/Newcomers.html) to get started!
 - Test it!
 - Document things you found out that are yet to be brought to light!
+
+# Installation is Failing! Help!
+
+Don't panic!
+
+Scroll down the error log, you will probably see something like `ValueError: ('Expected version spec in', 'appdirs ~=1.4.0', 'at', ' ~=1.4.0')` there. If not, [ask us!](https://gitter.im/coala-analyzer/coala)
+
+If so, you're probably on a Debian with an outdated pip that doesn't support our version specifiers yet. You have to create a virtual environment with a newer pip:
+
+```
+pip3 install virtualenv
+virtualenv -p python3 ~/venvs/coala
+. ~/venv/coala/bin/activate
+pip install -U pip
+pip install coala-bears
+```
+
+should do the job. You have to activate this virtualenv on every terminal session you want to use coala though (tip: add it to bashrc!)
