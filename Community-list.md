@@ -7,7 +7,7 @@ Fabian Neuschmidt              |[fneu](https://github.com/fneu)                 
 Udayan Tandon                  |[Udayan12167](https://github.com/Udayan12167)           |missing
 Tushar Gautam                  |[tushar-rishav](https://github.com/tushar-rishav)       |https://twitter.com/tushar_rishav
 Justus Perlwitz                |[justuswilhelm](https://github.com/justuswilhelm)       |missing
-Alexandros Dimos               |[Redridge](https://github.com/Redridge)                 |missing
+Alexandros Dimos               |[Redridge](https://github.com/Redridge)                 |Has None
 Manoranjan Padhy               |[manoranjanp](https://github.com/manoranjanp)           |missing
 Adrian Zatreanu                |[Adrianzatreanu](https://github.com/Adrianzatreanu)     |https://twitter.com/Adrianzatreanu
 Adhityaa Chandrasekar          |[hypothesist](https://github.com/hypothesist)           |missing
