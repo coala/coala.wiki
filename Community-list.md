@@ -4,7 +4,7 @@ Mischa Krüger                  |[Makman2](https://github.com/Makman2)          
 Lasse Schuirmann               |[sils1297](https://github.com/sils1297)                 |https://twitter.com/Lschuirmann
 Abdeali J Kothari              |[AdealiJK](https://github.com/AbdealiJK)                |https://twitter.com/AbdealiJK
 Fabian Neuschmidt              |[fneu](https://github.com/fneu)                         |missing
-Udayan Tandon                  |[Udayan12167](https://github.com/Udayan12167)           |missing
+Udayan Tandon                  |[Udayan12167](https://github.com/Udayan12167)           |https://twitter.com/kevinfire2006
 Tushar Gautam                  |[tushar-rishav](https://github.com/tushar-rishav)       |https://twitter.com/tushar_rishav
 Justus Perlwitz                |[justuswilhelm](https://github.com/justuswilhelm)       |missing
 Alexandros Dimos               |[Redridge](https://github.com/Redridge)                 |Has None
