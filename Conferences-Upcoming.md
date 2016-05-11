@@ -188,6 +188,17 @@ Where developers, sys admins, architects and all levels of technical talent gath
 
 **Participants**: None yet.
 
+# 02.09-04.09 FSFE European Summit
+
+In 2016 the FSFE is celebrating 15 years of its existence and will celebrate this with its first ever European summit. This is the call for your participation in a unique environment where several vibrant Free Software communities will meet and share a weekend of knowledge sharing with a great participatory spirit.
+The FSFE summit will take place from September 2 – 4, 2016, in the Berlin Congress Center. We aim to gather Free Software enthusiasts and the FSFE community from all over Europe to exchange insights and outsides, to build new friendships and to find allies. It's time to connect and collaborate. We invite you to come together to use, study, share and improve your skills and knowledge; come network with Free Software and beyond.
+
+**Date**: September 2-4
+
+**Location**: Berlin Congress Center, Germany
+
+**Participants**: None yet.
+
 # 09.09-11.09 Python Unconference 2016
 
 We are happy to announce, that we will organize a Python Unconference in Hamburg in 2016 again. It will take place from 9th to 11th of September 2016. Friday will be filled with workshops, turorials and sprints while the unconference happens on saturday and sunday.
