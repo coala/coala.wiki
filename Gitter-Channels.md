@@ -5,6 +5,7 @@ See also our [Mailing Lists](https://github.com/coala-analyzer/coala/wiki/Mailin
 Channel Name|Purpose
 --- | ---
 [coala-analyzer/coala](https://gitter.im/coala-analyzer/coala) | Main Channel
+[coala-analyzer/coala-bears](https://gitter.im/coala-analyzer/coala-bears) | Any bear related discussions
 [coala-analyzer/documentation](https://gitter.im/coala-analyzer/documentation) | Documentation Channel
 [coala-analyzer/conferences](https://gitter.im/coala-analyzer/conferences) | For Conference-Happy People!
 [coala-analyzer/coala/workshops](https://gitter.im/coala-analyzer/coala/workshops) | When performing `Contributing to OS` workshops, participants can be sent here. Lurk here if you want to help review in such situations!
