@@ -38,3 +38,4 @@ coala
 
 - [The Tale of coala (don't read without candles)](https://github.com/coala-analyzer/coala/wiki/The-Tale-of-coala)
 - [Community list](https://github.com/coala-analyzer/coala/wiki/Community-list)
+- [coala Steam Offer](https://github.com/coala-analyzer/coala/wiki/coala-Steam-Offer)
