@@ -10,7 +10,7 @@ Justus Perlwitz                |[justuswilhelm](https://github.com/justuswilhelm
 Alexandros Dimos               |[Redridge](https://github.com/Redridge)                 |Has None
 Manoranjan Padhy               |[manoranjanp](https://github.com/manoranjanp)           |missing
 Adrian Zatreanu                |[Adrianzatreanu](https://github.com/Adrianzatreanu)     |https://twitter.com/Adrianzatreanu
-Adhityaa Chandrasekar          |[hypothesist](https://github.com/hypothesist)           |missing
+Adhityaa Chandrasekar          |[hypothesist](https://github.com/hypothesist)           |has none
 Attila                         |[Uran198](https://github.com/Uran198)                   |https://twitter.com/ATovt
 Sudheesh Singanamalla          |[sudheesh001](https://github.com/sudheesh001)           |https://twitter.com/sudheesh001
 Sanket Dasgupta                |[SanketDG](https://github.com/SanketDG)                 |https://twitter.com/SanketDG
