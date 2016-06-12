@@ -1,7 +1,8 @@
 Where do you Want to go?
 ------------------------
 
-- `General Information About coala <http://coala-analyzer.org/>`__
+- `Official Website <http://coala-analyzer.org/>`__
+- `Demo Video <https://asciinema.org/a/42968?autoplay=1>`__
 
 Build Status
 --------------
