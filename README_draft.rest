@@ -1,8 +1,13 @@
+What is This?
+-------------
+
+This is the core coala project. It holds the coala framework and executables, but no analysis routines.
+
 Where do you Want to go?
 ------------------------
 
 - `Official Website <http://coala-analyzer.org/>`__
-- `Demo Video <https://asciinema.org/a/42968?autoplay=1>`__
+- `coala Demo Video <https://asciinema.org/a/42968?autoplay=1>`__
 
 Build Status
 --------------
