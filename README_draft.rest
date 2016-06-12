@@ -6,7 +6,7 @@ coala is a **language agnostic code analysis toolkit**. With coala, users can cr
 
 coala has a set of official bears (plugins) for 37 languages including **C/C++**, **Python**, **JavaScript**, **CSS** and many more in addition to some generic language independent algorithms.
 
-|Linux Build Status| |Windows Build status| |Scrutinizer Code Quality| |codecov.io| |Documentation Status| |Gitmate| |gitter|
+|Linux Build Status| |Windows Build status| |Scrutinizer Code Quality| |codecov.io| |Documentation Status| |Gitmate|
 
 ================================================= ================================================ =========================================================
 `Official Website <http://coala-analyzer.org/>`__ `Twitter <https://twitter.com/coala_analyzer>`__ `Video Demo <https://asciinema.org/a/42968?autoplay=1>`__
@@ -71,13 +71,17 @@ Support
 
 Feel free to contact us at our `Gitter page <https://gitter.im/coala-analyzer/coala>`__, we'd be happy to help!
 
+|gitter|
+
 -----
 
 ================
 Getting Involved
 ================
 
-If you would like to contribute, please take a look at our `Getting Involved <http://coala.readthedocs.io/en/latest/Getting_Involved/README.html>`__ page. We appreciate any help!
+If you would like to contribute, please take a look at our `Getting Involved <http://coala.readthedocs.io/en/latest/Getting_Involved/README.html>`__ page or ask us at our gittern channel. We appreciate any help!
+
+|gitter|
 
 -----
 
