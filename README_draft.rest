@@ -14,9 +14,7 @@ Build Status
 
 |Linux Build Status| |Windows Build status|
 
-|Scrutinizer Code Quality| |codecov.io|
-
-|Documentation Status| |Gitmate|
+|Scrutinizer Code Quality| |codecov.io| |Documentation Status| |Gitmate|
 
 License
 -------
