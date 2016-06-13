@@ -65,7 +65,7 @@ If so, you're probably on a Debian with an outdated pip that doesn't support our
 ```
 pip3 install virtualenv
 virtualenv -p python3 ~/venvs/coala
-. ~/venv/coala/bin/activate
+. ~/venvs/coala/bin/activate
 pip install -U pip
 pip install coala-bears
 ```
