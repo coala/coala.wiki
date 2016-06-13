@@ -1,6 +1,6 @@
 coala-bears is a Python package containing all the bears that are officially
 supported by coala. It features more than **65 bears** covering **32 languages**.
-You can see all of them [here] (https://github.com/coala-analyzer/coala-bears/wiki/Available-bears).
+You can see all of them [here] (https://github.com/coala-analyzer/coala/wiki/Available-bears).
 
 This list grows every day! If you want to see any particular functionality be
 sure to submit an issue [here] (https://github.com/coala-analyzer/coala-bears/issues).
