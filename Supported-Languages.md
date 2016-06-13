@@ -1,0 +1,41 @@
+This page lists languages coala has algorithms for specifically. coala supports all languages with some generic algorithms that work for everything.
+
+This list only covers officially supported analysis.
+
+ - C
+ - C++
+ - C#
+ - CMake
+ - CoffeeScript
+ - CSS
+ - Dart
+ - Fortran
+ - Go
+ - Haskell
+ - HTML
+ - Java
+ - JavaScript
+ - JSP
+ - Julia
+ - Latex
+ - Lua
+ - Markdown
+ - Matlab/Octave
+ - Natural Language (English)
+ - Perl
+ - PHP
+ - Python 2
+ - Python 3
+ - R
+ - reStructured Text
+ - Ruby
+ - Scala
+ - SCSS
+ - sh & bash scripts
+ - SQL
+ - Swift
+ - TypeScript
+ - VHDL
+ - Vimscript
+ - XML
+ - YAML
