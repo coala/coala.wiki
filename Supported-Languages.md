@@ -1,13 +1,20 @@
-This page lists languages coala has algorithms for specifically. coala supports all languages with some generic algorithms that work for everything.
+This page lists all the bears used by coala. coala can be run on any language, even if not mentioned here, using the generic bears.
 
-This list only covers officially supported analysis.
-
+ - Generic
+   - [AnnotationBear](https://github.com/coala-analyzer/coala-bears/blob/master/bears/general/AnnotationBear.py)
+   - [FilenameBear](https://github.com/coala-analyzer/coala-bears/blob/master/bears/general/FilenameBear.py)
+   - [InvalidLinkBear](https://github.com/coala-analyzer/coala-bears/blob/master/bears/general/InvalidLinkBear.py)
+   - [KeywordBear](https://github.com/coala-analyzer/coala-bears/blob/master/bears/general/KeywordBear.py)
+   - [LineCountBear](https://github.com/coala-analyzer/coala-bears/blob/master/bears/general/LineCountBear.py)
+   - [LineLengthBear](https://github.com/coala-analyzer/coala-bears/blob/master/bears/general/LineLengthBear.py)
+   - [SpaceConsistencyBear](https://github.com/coala-analyzer/coala-bears/blob/master/bears/general/SpaceConsistencyBear.py)
  - C
    - [CPPCheckBear](https://github.com/coala-analyzer/coala-bears/blob/master/bears/c_languages/CPPCheckBear.py)
    - [ClangBear](https://github.com/coala-analyzer/coala-bears/blob/master/bears/c_languages/ClangBear.py)
    - [ClangComplexityBear](https://github.com/coala-analyzer/coala-bears/blob/master/bears/c_languages/ClangComplexityBear.py)
    - [GNUIndentBear](https://github.com/coala-analyzer/coala-bears/blob/master/bears/c_languages/GNUIndentBear.py)
  - C++
+   - [CPDBear](https://github.com/coala-analyzer/coala-bears/blob/master/bears/general/CPDBear.py)
    - [CPPCheckBear](https://github.com/coala-analyzer/coala-bears/blob/master/bears/c_languages/CPPCheckBear.py)
    - [CPPCleanBear](https://github.com/coala-analyzer/coala-bears/blob/master/bears/c_languages/CPPCleanBear.py)
    - [CPPLintBear](https://github.com/coala-analyzer/coala-bears/blob/master/bears/c_languages/CPPLintBear.py)
@@ -15,6 +22,7 @@ This list only covers officially supported analysis.
    - [ClangComplexityBear](https://github.com/coala-analyzer/coala-bears/blob/master/bears/c_languages/ClangComplexityBear.py)
    - [GNUIndentBear](https://github.com/coala-analyzer/coala-bears/blob/master/bears/c_languages/GNUIndentBear.py)
  - C#
+   - [CPDBear](https://github.com/coala-analyzer/coala-bears/blob/master/bears/general/CPDBear.py)
    - [CSharpLintBear](https://github.com/coala-analyzer/coala-bears/blob/master/bears/c_languages/CSharpLintBear.py)
  - CMake
    - [CMakeLintBear](https://github.com/coala-analyzer/coala-bears/blob/master/bears/cmake/CMakeLintBear.py)
@@ -26,7 +34,9 @@ This list only covers officially supported analysis.
  - Dart
    - [DartLintBear](https://github.com/coala-analyzer/coala-bears/blob/master/bears/dart/DartLintBear.py)
  - Fortran
+   - [CPDBear](https://github.com/coala-analyzer/coala-bears/blob/master/bears/general/CPDBear.py)
  - Go
+   - [CPDBear](https://github.com/coala-analyzer/coala-bears/blob/master/bears/general/CPDBear.py)
    - [GoErrCheckBear](https://github.com/coala-analyzer/coala-bears/blob/master/bears/go/GoErrCheckBear.py)
    - [GoImportsBear](https://github.com/coala-analyzer/coala-bears/blob/master/bears/go/GoImportsBear.py)
    - [GoLintBear](https://github.com/coala-analyzer/coala-bears/blob/master/bears/go/GoLintBear.py)
@@ -41,14 +51,17 @@ This list only covers officially supported analysis.
    - [HTMLLintBear](https://github.com/coala-analyzer/coala-bears/blob/master/bears/hypertext/HTMLLintBear.py)
  - Java
    - [CheckstyleBear](https://github.com/coala-analyzer/coala-bears/blob/master/bears/java/CheckstyleBear.py)
+   - [CPDBear](https://github.com/coala-analyzer/coala-bears/blob/master/bears/general/CPDBear.py)
    - [InferBear](https://github.com/coala-analyzer/coala-bears/blob/master/bears/java/InferBear.py)
    - [JavaPMDBear](https://github.com/coala-analyzer/coala-bears/blob/master/bears/java/JavaPMDBear.py)
  - JavaScript
+   - [CPDBear](https://github.com/coala-analyzer/coala-bears/blob/master/bears/general/CPDBear.py)
    - [ESLintBear](https://github.com/coala-analyzer/coala-bears/blob/master/bears/js/ESLintBear.py)
    - [JSComplexityBear](https://github.com/coala-analyzer/coala-bears/blob/master/bears/js/JSComplexityBear.py)
    - [JSHintBear](https://github.com/coala-analyzer/coala-bears/blob/master/bears/js/JSHintBear.py)
    - [JSONFormatBear](https://github.com/coala-analyzer/coala-bears/blob/master/bears/js/JSONFormatBear.py)
  - JSP
+   - [CPDBear](https://github.com/coala-analyzer/coala-bears/blob/master/bears/general/CPDBear.py)
  - Julia
    - [JuliaLintBear](https://github.com/coala-analyzer/coala-bears/blob/master/bears/julia/JuliaLintBear.py)
  - Latex
@@ -58,16 +71,23 @@ This list only covers officially supported analysis.
  - Markdown
    - [MarkdownBear](https://github.com/coala-analyzer/coala-bears/blob/master/bears/markdown/MarkdownBear.py)
  - Matlab/Octave
+   - [CPDBear](https://github.com/coala-analyzer/coala-bears/blob/master/bears/general/CPDBear.py)
    - [MatlabIndentationBear](https://github.com/coala-analyzer/coala-bears/blob/master/bears/matlab/MatlabIndentationBear.py)
  - Natural Language (English)
    - [AlexBear](https://github.com/coala-analyzer/coala-bears/blob/master/bears/natural_language/AlexBear.py)
    - [LanguageToolBear](https://github.com/coala-analyzer/coala-bears/blob/master/bears/natural_language/LanguageToolBear.py)
    - [ProseLintBear](https://github.com/coala-analyzer/coala-bears/blob/master/bears/natural_language/ProseLintBear.py)
+ - Objective-C
+   - [ClangBear](https://github.com/coala-analyzer/coala-bears/blob/master/bears/c_languages/ClangBear.py)
+   - [ClangComplexityBear](https://github.com/coala-analyzer/coala-bears/blob/master/bears/c_languages/ClangComplexityBear.py)
+   - [CPDBear](https://github.com/coala-analyzer/coala-bears/blob/master/bears/general/CPDBear.py)
  - Perl
    - [PerlCriticBear](https://github.com/coala-analyzer/coala-bears/blob/master/bears/perl/PerlCriticBear.py)
  - PHP
+   - [CPDBear](https://github.com/coala-analyzer/coala-bears/blob/master/bears/general/CPDBear.py)
    - [PHPLintBear](https://github.com/coala-analyzer/coala-bears/blob/master/bears/php/PHPLintBear.py)
  - Python 2
+   - [CPDBear](https://github.com/coala-analyzer/coala-bears/blob/master/bears/general/CPDBear.py)
    - [PEP8Bear](https://github.com/coala-analyzer/coala-bears/blob/master/bears/python/PEP8Bear.py)
    - [PyCommentedCodeBear](https://github.com/coala-analyzer/coala-bears/blob/master/bears/python/PyCommentedCodeBear.py)
    - [PyDocStyleBear](https://github.com/coala-analyzer/coala-bears/blob/master/bears/python/PyDocStyleBear.py)
@@ -76,6 +96,7 @@ This list only covers officially supported analysis.
    - [PyUnusedCodeBear](https://github.com/coala-analyzer/coala-bears/blob/master/bears/python/PyUnusedCodeBear.py)
    - [RadonBear](https://github.com/coala-analyzer/coala-bears/blob/master/bears/python/RadonBear.py)
  - Python 3
+   - [CPDBear](https://github.com/coala-analyzer/coala-bears/blob/master/bears/general/CPDBear.py)
    - [PEP8Bear](https://github.com/coala-analyzer/coala-bears/blob/master/bears/python/PEP8Bear.py)
    - [PyCommentedCodeBear](https://github.com/coala-analyzer/coala-bears/blob/master/bears/python/PyCommentedCodeBear.py)
    - [PyDocStyleBear](https://github.com/coala-analyzer/coala-bears/blob/master/bears/python/PyDocStyleBear.py)
@@ -89,18 +110,22 @@ This list only covers officially supported analysis.
  - reStructured Text
    - [reSTLintBear](https://github.com/coala-analyzer/coala-bears/blob/master/bears/rest/reSTLintBear.py)
  - Ruby
+   - [CPDBear](https://github.com/coala-analyzer/coala-bears/blob/master/bears/general/CPDBear.py)
    - [RuboCopBear](https://github.com/coala-analyzer/coala-bears/blob/master/bears/ruby/RuboCopBear.py)
    - [RubySmellBear](https://github.com/coala-analyzer/coala-bears/blob/master/bears/ruby/RubySmellBear.py)
    - [RubySyntaxBear](https://github.com/coala-analyzer/coala-bears/blob/master/bears/ruby/RubySyntaxBear.py)
  - Scala
+   - [CPDBear](https://github.com/coala-analyzer/coala-bears/blob/master/bears/general/CPDBear.py)
    - [ScalaLintBear](https://github.com/coala-analyzer/coala-bears/blob/master/bears/scala/ScalaLintBear.py)
  - SCSS
    - [SCSSLintBear](https://github.com/coala-analyzer/coala-bears/blob/master/bears/scss/SCSSLintBear.py)
  - sh & bash scripts
    - [ShellCheckBear](https://github.com/coala-analyzer/coala-bears/blob/master/bears/shell/ShellCheckBear.py)
  - SQL
+   - [CPDBear](https://github.com/coala-analyzer/coala-bears/blob/master/bears/general/CPDBear.py)
    - [SQLintBear](https://github.com/coala-analyzer/coala-bears/blob/master/bears/sql/SQLintBear.py)
  - Swift
+   - [CPDBear](https://github.com/coala-analyzer/coala-bears/blob/master/bears/general/CPDBear.py)
    - [TailorBear](https://github.com/coala-analyzer/coala-bears/blob/master/bears/swift/TailorBear.py)
  - TypeScript
    - [TSLintBear](https://github.com/coala-analyzer/coala-bears/blob/master/bears/typescript/TSLintBear.py)
