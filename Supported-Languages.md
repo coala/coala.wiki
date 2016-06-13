@@ -69,7 +69,7 @@ This list only covers officially supported analysis.
    - [PHPLintBear](https://github.com/coala-analyzer/coala-bears/blob/master/bears/php/PHPLintBear.py)
  - Python 2
    - [PEP8Bear](https://github.com/coala-analyzer/coala-bears/blob/master/bears/python/PEP8Bear.py)
-   - [PyCommentedCodeBear](https://github.com/coala-analyzer/coala-bears/blob/master/bears/python/PyCommentedCodeBear.py
+   - [PyCommentedCodeBear](https://github.com/coala-analyzer/coala-bears/blob/master/bears/python/PyCommentedCodeBear.py)
    - [PyDocStyleBear](https://github.com/coala-analyzer/coala-bears/blob/master/bears/python/PyDocStyleBear.py)
    - [PyImportSortBear](https://github.com/coala-analyzer/coala-bears/blob/master/bears/python/PyImportSortBear.py)
    - [PyLintBear](https://github.com/coala-analyzer/coala-bears/blob/master/bears/python/PyLintBear.py)
@@ -77,7 +77,7 @@ This list only covers officially supported analysis.
    - [RadonBear](https://github.com/coala-analyzer/coala-bears/blob/master/bears/python/RadonBear.py)
  - Python 3
    - [PEP8Bear](https://github.com/coala-analyzer/coala-bears/blob/master/bears/python/PEP8Bear.py)
-   - [PyCommentedCodeBear](https://github.com/coala-analyzer/coala-bears/blob/master/bears/python/PyCommentedCodeBear.py
+   - [PyCommentedCodeBear](https://github.com/coala-analyzer/coala-bears/blob/master/bears/python/PyCommentedCodeBear.py)
    - [PyDocStyleBear](https://github.com/coala-analyzer/coala-bears/blob/master/bears/python/PyDocStyleBear.py)
    - [PyImportSortBear](https://github.com/coala-analyzer/coala-bears/blob/master/bears/python/PyImportSortBear.py)
    - [PyLintBear](https://github.com/coala-analyzer/coala-bears/blob/master/bears/python/PyLintBear.py)
