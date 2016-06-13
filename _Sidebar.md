@@ -47,5 +47,5 @@ coala-bears
 ===========
 
 - [Home](https://github.com/coala-analyzer/coala/wiki/Home---coala-bears)
-- [Available Bears]()
-- [Supported Languages]()
+- [Available Bears](https://github.com/coala-analyzer/coala/wiki/Available-bears)
+- [Supported Languages](https://github.com/coala-analyzer/coala/wiki/Supported-Languages)
