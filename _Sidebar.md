@@ -16,6 +16,7 @@ coala
 - [Past Conferences](https://github.com/coala-analyzer/coala/wiki/Conferences-That-Passed)
 
 ### GSoC
+
 - [GSoC 2016 Application](https://github.com/coala-analyzer/coala/wiki/GSoC-2016-Application)
   - [GSoC 2016 Application Feedback](https://github.com/coala-analyzer/coala/wiki/GSoC-2016-Application-Feedback)
   - [GSoC 2016 Application Profile](https://github.com/coala-analyzer/coala/wiki/GSoC-2016-Application-Profile)
@@ -23,6 +24,7 @@ coala
 - [Google Code In (GCI)](https://github.com/coala-analyzer/coala/wiki/Google-Code-In)
 
 ### Maintainer's Corner
+
 - [Membership](https://github.com/coala-analyzer/coala/wiki/Membership)
 - [Membership Agreement](https://github.com/coala-analyzer/coala/wiki/Membership-Agreement)
 - [Managing Assets](https://github.com/coala-analyzer/coala/wiki/Managing-Assets)
@@ -30,12 +32,20 @@ coala
 - [Reply Templates](https://github.com/coala-analyzer/coala/wiki/Reply-Templates)
 
 ### Scientific work
+
 - [coala for scientific work](https://github.com/coala-analyzer/coala/wiki/coala-for-scientific-work)
 - [Writing your thesis with coala](https://github.com/coala-analyzer/coala/wiki/Writing-a-Thesis-with-coala)
-  - [coala GSoC for your thesis](https://github.com/coala-analyzer/coala/wiki/Use-coala-for-your-thesis---Advertisement-Text)
+- [coala GSoC for your thesis](https://github.com/coala-analyzer/coala/wiki/Use-coala-for-your-thesis---Advertisement-Text)
 
 ### Misc
 
 - [The Tale of coala (don't read without candles)](https://github.com/coala-analyzer/coala/wiki/The-Tale-of-coala)
 - [Community list](https://github.com/coala-analyzer/coala/wiki/Community-list)
 - [coala Steam Offer](https://github.com/coala-analyzer/coala/wiki/coala-Steam-Offer)
+
+coala-bears
+===========
+
+- [Home]()
+- [Available Bears]()
+- [Supported Languages]()
