@@ -1,4 +1,4 @@
-This page lists all the bears used by coala. coala can be run on any language, even if not mentioned here, using the generic bears.
+This page lists all the bears used by *coala*. *coala* can be run on any language, even if not mentioned here, using the generic bears.
 
  - Generic
    - [AnnotationBear](https://github.com/coala-analyzer/coala-bears/blob/master/bears/general/AnnotationBear.py)
