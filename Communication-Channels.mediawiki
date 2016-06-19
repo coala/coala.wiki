@@ -1,4 +1,6 @@
-See also our [Mailing Lists](https://github.com/coala-analyzer/coala/wiki/Mailing-Lists)!
+## Mailing List
+
+Please refer to [this document](https://github.com/coala-analyzer/coala/wiki/Mailing-Lists) to find out about our mailing lists.
 
 ## Public Gitter Channels
 
