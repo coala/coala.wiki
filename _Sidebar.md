@@ -8,7 +8,7 @@ coala
 - [Engagement](https://github.com/coala-analyzer/coala/wiki/Engagement)
 - [Blogging for coala](https://github.com/coala-analyzer/coala/wiki/Planet-coala)
 - [Mailing Lists](https://github.com/coala-analyzer/coala/wiki/Mailing-Lists)
-- [Gitter Channels](https://github.com/coala-analyzer/coala/wiki/Gitter-Channels)
+- [Communication Channels](https://github.com/coala-analyzer/coala/wiki/Communication-Channels)
 
 ### Conferences
 
