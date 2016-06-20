@@ -1,4 +1,13 @@
 # Content
 
+Here is an outline of the topics we will talk about. The examples will be interactive. I will share my screen and we will solve simple unit testing problems together.
+
+- Motivation: Where do they come from? Why are they used?
+- Example A: Testing a simple function using unit tests
+- Unit tests in Python: Quick overview of unit testing frameworks in Python
+- Example B: Testing classes with unit tests.
+- Unit tests vs. doctests: When to use which method of testing
+- Example C: Testing interaction between two stateful classes.
+- Q&A
 # Time and Place
 ### The workshop will be held June 25. 18:00 CET
