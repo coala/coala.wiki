@@ -1,5 +1,7 @@
 # This is a list of all workshops, held and planned.
 
-## https://github.com/coala-analyzer/coala/wiki/Workshop:-Doctests
+## Planned:
 
-## https://github.com/coala-analyzer/coala/wiki/Workshop:-Unit-Tests-and-You
+### [Doctests](https://github.com/coala-analyzer/coala/wiki/Workshop:-Doctests)
+
+### [Unit Tests and You] (https://github.com/coala-analyzer/coala/wiki/Workshop:-Unit-Tests-and-You)
