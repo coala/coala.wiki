@@ -27,6 +27,8 @@ Channel Name|Purpose
 
 ## Mumble Server
 
+We have a mumble server where you can hang out and VoiP with other coalaians! To use it, you need to install the mumble client. You will need the following data:
+
 Server hostname: _mumble.justus.pw_
 
 Password: _north-coala-is-best-coala_
