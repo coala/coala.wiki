@@ -10,6 +10,14 @@ Here is an outline of the topics we will talk about. The examples will be intera
 - Example C: Testing interaction between two stateful classes.
 - Q&A
 
+# Requirements
+
+Please make sure you have the following ready:
+
+- Python 3.5
+- An editor you are comfortable with
+- Terminal to use Python 3.5
+
 # Time and Place
 
 ### The workshop will be held June 25. 18:00 CET
