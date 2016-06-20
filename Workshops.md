@@ -5,6 +5,6 @@ Workshops will be announced here and in the [workshops channel](https://gitter.i
 During the workshop communication will be over [mumble](https://github.com/coala-analyzer/coala/wiki/Communication-Channels#mumble-server), [jit.si](https://meet.jit.si/workshops) and the gitter channel. 
 ## Planned
 
-### [Doctests](https://github.com/coala-analyzer/coala/wiki/Workshop:-Doctests)
+### [Doctests (no date set so far)](https://github.com/coala-analyzer/coala/wiki/Workshop:-Doctests)
 
-### [Unit Tests and You] (https://github.com/coala-analyzer/coala/wiki/Workshop:-Unit-Tests-and-You)
+### [Unit Tests and You (June 25. 18:00 CET)] (https://github.com/coala-analyzer/coala/wiki/Workshop:-Unit-Tests-and-You)
