@@ -9,5 +9,7 @@ Here is an outline of the topics we will talk about. The examples will be intera
 - Unit tests vs. doctests: When to use which method of testing
 - Example C: Testing interaction between two stateful classes.
 - Q&A
+
 # Time and Place
+
 ### The workshop will be held June 25. 18:00 CET
