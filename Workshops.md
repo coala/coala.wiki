@@ -1,6 +1,8 @@
 # This is a list of all workshops, held and planned.
 
 ## Communication
+**Please tell the workshop leader if you want to join so we can plan the number of participants!**
+
 Workshops will be announced here and in the [workshops channel](https://gitter.im/coala-analyzer/coala/workshops).
 During the workshop communication will be over [mumble](https://github.com/coala-analyzer/coala/wiki/Communication-Channels#mumble-server), [jit.si](https://meet.jit.si/workshops) and the gitter channel. 
 ## Planned
