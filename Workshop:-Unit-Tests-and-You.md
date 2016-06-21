@@ -1,7 +1,7 @@
 # Attendants (Max 10)
 Please write your name here
 
-- Zatreanu Adrian-Gabriel (@Adrianzatreanu
+- Zatreanu Adrian-Gabriel (@Adrianzatreanu)
 
 # Content
 
