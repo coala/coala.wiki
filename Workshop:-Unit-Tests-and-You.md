@@ -1,3 +1,9 @@
+# Attendants (Max 10)
+Please write your name here
+
+- One Name
+- Another Name
+
 # Content
 
 Here is an outline of the topics we will talk about. The examples will be interactive. I will share my screen and we will solve simple unit testing problems together.
