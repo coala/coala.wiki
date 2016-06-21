@@ -3,6 +3,7 @@ If you can edit this wiki page, you may enter your name in the following list yo
 
 - Zatreanu Adrian-Gabriel (@Adrianzatreanu)
 - Maximilian Scholz (@sims1253)
+- Lasse Schuirmann (@sils1297)
 
 # Content
 
