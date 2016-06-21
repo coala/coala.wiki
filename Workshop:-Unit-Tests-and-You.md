@@ -20,4 +20,4 @@ Please make sure you have the following ready:
 
 # Time and Place
 
-### The workshop will be held June 25. 18:00 CET
+### The workshop will be held 2016.06.25 18:00 CET
