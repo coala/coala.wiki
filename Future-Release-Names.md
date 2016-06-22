@@ -25,7 +25,7 @@ This is a very large bear, so a large changelog should suit this (another 1.0 ca
 Yogi
 ----
 
-https://en.wikipedia.org/wiki/Yogi_Bear :package: 
+https://en.wikipedia.org/wiki/Yogi_Bear :P
 
 Kung Fu Panda
 -------------
