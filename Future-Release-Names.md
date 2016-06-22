@@ -21,3 +21,8 @@ Kodiak
 ------
 
 This is a very large bear, so a large changelog should suit this (another 1.0 candidate IMO)
+
+Yogi
+----
+
+https://en.wikipedia.org/wiki/Yogi_Bear :P
