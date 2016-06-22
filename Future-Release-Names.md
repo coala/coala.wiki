@@ -1,5 +1,11 @@
 This page holds ideas for future release names and when to apply them.
 
+Beorn
+-----
+Skinchanger from the Hobbit
+
+for the last release before 1.0
+
 Weasel
 ------
 
