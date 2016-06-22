@@ -10,6 +10,8 @@ Panserbjørn
 
 When we do a lot of hardening, bug fixes and stuff.
 
+See http://hdm.wikia.com/wiki/Panserbj%C3%B8rn
+
 Grizzly
 -------
 
