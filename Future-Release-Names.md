@@ -13,4 +13,9 @@ When we do a lot of hardening, bug fixes and stuff.
 Grizzly
 -------
 
-?
+Fast, powerful bear (maybe 1.0?)
+
+Kodiak
+------
+
+This is a very large bear, so a large changelog should suit this (another 1.0 candidate IMO)
