@@ -37,3 +37,7 @@ Kung Fu Panda
 -------------
 
 Although watch out for trademark/copyright issues
+
+Mormont
+-------
+Sigil of house mormont is a bear, they also live on Bear Island.
