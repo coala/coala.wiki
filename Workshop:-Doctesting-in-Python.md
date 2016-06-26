@@ -2,10 +2,16 @@
 
 - Why to use doctests?
 - How to use doctests?
-- Excercise: let's use doctests!
+- Excercise: Use doctests!
 - When *not* to use doctests!
+- Discussion: How to use doctests in coala.
 
-# Metadata
+# Requirements
+
+- Basic Python knowledge
+- A WebRTC capable browser
+
+# What you Need to Know
 
 | Key           | Value         |
 | ------------- | ------------- |
