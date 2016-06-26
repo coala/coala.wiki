@@ -15,6 +15,7 @@
 
 | Key           | Value         |
 | ------------- | ------------- |
+| Instructor    | Lasse Schuirmann (@sils1297) |
 | Date          | [July 3rd, 4pm UTC](https://www.google.com/calendar/event?eid=djVtaXZidWNvdDhxYjVjY3A5NTVraDEwNjggaGwzajc5NzFtaG9vNnJoZmtuM2ZjZjVhZmtAZw) |
 | Duration      | About 1.5 hours plus Q/A |
 | Registration  | <http://goo.gl/forms/YyQnMr5OHdFIySAV2> |
