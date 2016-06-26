@@ -8,10 +8,10 @@ During the workshop communication will be over [mumble](https://github.com/coala
 
 ## Upcoming Workshops
 
-### [Doctesting in Python (July 3rd, 4pm UTC)](https://github.com/coala-analyzer/coala/wiki/Workshop:-Doctesting-in-Python)
+- [Doctesting in Python (July 3rd, 4pm UTC)](https://github.com/coala-analyzer/coala/wiki/Workshop:-Doctesting-in-Python)
 
 ## Past Workshops
 
 Please click on the workshop page to access recordings.
 
-### [Unit Tests and You (June 25. 18:00 CET)] (https://github.com/coala-analyzer/coala/wiki/Workshop:-Unit-Tests-and-You)
+- [Unit Tests and You (June 25. 18:00 CET)] (https://github.com/coala-analyzer/coala/wiki/Workshop:-Unit-Tests-and-You)
