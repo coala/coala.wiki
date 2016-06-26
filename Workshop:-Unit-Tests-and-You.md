@@ -1,3 +1,5 @@
+**This workshop is over. The recording is currently being uploaded.**
+
 # Attendants (Max 10)
 If you can edit this wiki page, you may enter your name in the following list yourself. In all cases, please let me know if you are planning to attend. I will make sure your name is on this list. Thank you!
 
