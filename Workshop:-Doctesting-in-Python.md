@@ -24,3 +24,4 @@ Doctests in python are a great way to test your code while documenting it. This 
 | Duration      | About 1.5 hours plus Q/A |
 | Registration  | <http://goo.gl/forms/YyQnMr5OHdFIySAV2> |
 | Difficulty Level | easy                  |
+| Where can I join? | <https://meet.jit.si/workshops> |
