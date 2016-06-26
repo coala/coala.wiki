@@ -6,6 +6,10 @@
 - When *not* to use doctests!
 - Discussion: How to use doctests in coala.
 
+# Abstract
+
+Doctests in python are a great way to test your code while documenting it. This workshop introduces participants to the concept, conscious use of doctests and enables them to doctest their code efficiently!
+
 # Requirements
 
 - Basic Python knowledge
