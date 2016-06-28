@@ -23,9 +23,9 @@ coala was founded for fun. coala was, is and will always be free software and is
 
 # What sort of analysis does coala do? What languages are supported?
 
-TODO: https://github.com/coala-analyzer/coala-bears/wiki/Supported-languages
+A list of all analysis routines and supported languages is here: https://github.com/coala-analyzer/bear-docs/blob/master/README.rst#supported-languages - fully browsable.
 
-An incomplete feature-per-language list is available at https://docs.google.com/spreadsheets/d/1ZJTe1nFsWuKxVdRgHOlpKNI1cLHb4QgY7aAq9tOaa9w/edit#gid=0.
+For a top level view on what languages support what kind of analysis roughly, consult https://docs.google.com/spreadsheets/d/1bm63TQHndmGf3HQ33fp9UEmGKNYI7dTkjMyFIof2PqA/edit?usp=sharing.
 
 # How does coala do language agnostic analysis?
 
