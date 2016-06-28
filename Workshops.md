@@ -16,3 +16,5 @@ Please click on the workshop page to access recordings.
 ## Workshop Ideas
 
 - IPython Notebook - Bence?
+- Tests: mocking - Mischa?
+- Tests: pytest - fixtures, ... - Bence?
