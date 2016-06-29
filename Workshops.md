@@ -17,4 +17,5 @@ Please click on the workshop page to access recordings.
 
 - IPython Notebook - Bence?
 - Tests: mocking - Mischa?
+- Code review: mischa!
 - Tests: pytest - fixtures, ... - Bence?
