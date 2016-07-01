@@ -79,7 +79,7 @@ Feel free to contact us at our `Gitter page <https://gitter.im/coala-analyzer/co
 Getting Involved
 ================
 
-If you would like to contribute, please take a look at our `Getting Involved <http://coala.readthedocs.io/en/latest/Getting_Involved/README.html>`__ page or ask us at our gittern channel. We appreciate any help!
+If you would like to contribute, please take a look at our `Getting Involved <http://coala.readthedocs.io/en/latest/Getting_Involved/README.html>`__ page or ask us at our gitter channel. We appreciate any help!
 
 |gitter|
 
