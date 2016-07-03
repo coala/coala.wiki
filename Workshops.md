@@ -7,12 +7,11 @@ On social media, use #coalaWorkshop!
 
 ## Upcoming Workshops
 
-- [Doctesting in Python (July 3rd, 4pm UTC)](https://github.com/coala-analyzer/coala/wiki/Workshop:-Doctesting-in-Python)
-
 ## Past Workshops
 
 Please click on the workshop page to access recordings.
 
+- [Doctesting in Python (July 3rd, 4pm UTC)](https://github.com/coala-analyzer/coala/wiki/Workshop:-Doctesting-in-Python)
 - [Unit Tests and You (June 25. 18:00 CET)] (https://github.com/coala-analyzer/coala/wiki/Workshop:-Unit-Tests-and-You)
 
 ## Workshop Ideas
