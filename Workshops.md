@@ -6,7 +6,7 @@ If you plan to do a workshop, read [our guide](https://github.com/coala-analyzer
 On social media, use #coalaWorkshop!
 
 ## Upcoming Workshops
-
+- [Git workshop (July 7th, 4pm UTC)](https://github.com/coala-analyzer/coala/wiki/Git-workshop)
 ## Past Workshops
 
 Please click on the workshop page to access recordings.
