@@ -37,3 +37,5 @@ Doctests in python are a great way to test your code while documenting it. This 
 | Difficulty Level | easy/medium/hard                  |
 | Where can I join? | <https://meet.jit.si/workshops> |
 ```
+
+And don't forget to link it on https://github.com/coala-analyzer/coala/wiki/Workshops and announce it on social media!
