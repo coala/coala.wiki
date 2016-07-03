@@ -1,8 +1,8 @@
 # Setup for Screen Sharing etc.
 
 - We recommend using chromium or chrome so screen sharing works nicely.
-- You can just open <https://meet.jit.si/workshops> to get into the channel for the workshop.
-- Use <https://obsproject.com/> for recording?
+- You can just open <https://meet.jit.si/workshops> to get into the channel for the workshop. Mind that jitsi will record one *window* if you switch windows, you'll have to tell jitsi explicitly to record the new window for participants to see it.
+- Use <https://obsproject.com/> for recording, you can add a pulseaudio in- and output to record your and the participants voices, as well as add a screen to record it.
 
 # New Workshop Markdown Template
 
