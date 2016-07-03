@@ -1,3 +1,36 @@
+# 22.06-26.06 - openSUSE Conference
+
+The openSUSE Conference is the annual openSUSE community event that brings people from around the world together to meet and collaborate. The organized talks, workshops, and BoF sessions provide a framework around more casual meet ups and hack sessions. A party here and there provides the time to relax and have fun, making connections on a more personal level.
+
+**Date**: June 22 to June 26 (2016)
+
+**Location**: Nurnberg, Germany
+
+**Participants**: @sils1297.
+
+**Activities**:
+
+- [x] @sils1297 does a workshop (how to contribute to OS)
+- [x] @sils1297 got a lightning talk (what is coala?)
+
+**Recordings**:
+
+- <https://www.youtube.com/watch?v=oFawYQ0EonY>
+
+# 28.05-05.06 - Pycon
+
+Pycon 2016 is being held in Portland, Oregon **between 28 May and 5 June**. PyCon is the largest annual gathering for the community using and developing the open-source Python programming language. PyCon is organized by the Python community for the community. They try to keep registration far cheaper than most comparable technology conferences, to make PyCon accessible to the widest group possible. PyCon is a diverse conference dedicated to providing an enjoyable experience to everyone.Their code of conduct is intended to help everyone maintain the PyCon spirit.
+
+**Date**: May 28 to June 05 (2016)
+
+**Location**: Portland, Oregon
+
+**Participants**: @sils1297, @Makman2
+
+**Activities**: @sils1297 got us a room so we can do a sprint on coala and engage some newcomers. Maybe he can do a lightning talk somewhere, much more won't be possible anymore.
+
+**Sponsoring**: @sils1297 got a reduced ticket only and his pocket
+
 # 28.04-30.04 - Linuxwochen
 
 German for "Linuxweeks". <linuxwochen.at>
