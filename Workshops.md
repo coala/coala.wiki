@@ -3,6 +3,8 @@ During the workshop communication will be over [jit.si](https://meet.jit.si/work
 
 If you plan to do a workshop, read [our guide](https://github.com/coala-analyzer/coala/wiki/Making-a-Workshop).
 
+On social media, use #coalaWorkshop!
+
 ## Upcoming Workshops
 
 - [Doctesting in Python (July 3rd, 4pm UTC)](https://github.com/coala-analyzer/coala/wiki/Workshop:-Doctesting-in-Python)
