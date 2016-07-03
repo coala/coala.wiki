@@ -1,3 +1,5 @@
+**This workshop is over. The recording will be available soon.**
+
 # Abstract
 
 Doctests in python are a great way to test your code while documenting it. This workshop introduces participants to the concept, conscious use of doctests and enables them to doctest their code efficiently!
