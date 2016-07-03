@@ -1,4 +1,4 @@
-**This workshop is over. The recording will be available soon.**
+**This workshop is over. Recordings are available [here](https://www.youtube.com/playlist?list=PLwYOTlwjGsp2ApIFSbS_PxKdCKzjM82CA).**
 
 # Abstract
 
