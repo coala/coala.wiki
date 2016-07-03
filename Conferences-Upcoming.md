@@ -1,91 +1,3 @@
-# 28.05-05.06 - Pycon
-
-Pycon 2016 is being held in Portland, Oregon **between 28 May and 5 June**. PyCon is the largest annual gathering for the community using and developing the open-source Python programming language. PyCon is organized by the Python community for the community. They try to keep registration far cheaper than most comparable technology conferences, to make PyCon accessible to the widest group possible. PyCon is a diverse conference dedicated to providing an enjoyable experience to everyone.Their code of conduct is intended to help everyone maintain the PyCon spirit.
-
-**Date**: May 28 to June 05 (2016)
-
-**Location**: Portland, Oregon
-
-**Participants**: @sils1297, @Makman2
-
-**Activities**: @sils1297 got us a room so we can do a sprint on coala and engage some newcomers. Maybe he can do a lightning talk somewhere, much more won't be possible anymore.
-
-**Sponsoring**: @sils1297 got a reduced ticket only and his pocket
-
-# 03.06-05.06 PyCon - Taiwan
-
-**Date**: June 03 to June 05 (2016)
-
-**Location**: Taiwan
-
-**Participants**: None yet.
-
-# 10.06-12.06 - SouthEast LinuxFest
-
-The SouthEast LinuxFest is a community event for anyone who wants to learn more about Linux and Open Source Software. It is part educational conference and part social gathering. Like Linux itself, it is shared with attendees of all skill levels to communicate tips and ideas, and to benefit all who use Linux and Open Source Software.  SELF is the place to learn, to make new friends, to network with new business partners, and most importantly, to have fun!
-
-**Date**: June 10 to June 12 (2016)
-
-**Location**: Charlotte, NC
-
-**Participants**: None yet.
-
-# 22.06-26.06 - openSUSE Conference
-
-The openSUSE Conference is the annual openSUSE community event that brings people from around the world together to meet and collaborate. The organized talks, workshops, and BoF sessions provide a framework around more casual meet ups and hack sessions. A party here and there provides the time to relax and have fun, making connections on a more personal level.
-
-**Date**: June 22 to June 26 (2016)
-
-**Location**: Nurnberg, Germany
-
-**Participants**: @sils1297.
-
-**Activities**:
-
-- [x] @sils1297 does a workshop (how to contribute to OS)
-- [ ] @sils1297 applied for a talk (how to make a project newcomer friendly)
-- [x] @sils1297 got a lightning talk (what is coala?)
-
-# 24.06-25.06 - HKOSCon
-
-**Date**: June 24 to June 25 (2016)
-
-**Location**: Hong Kong, Telegraph Bay
-
-**Participants**: None yet.
-
-# 26.06-29.06 - DevNation
-
-An open source conference, by and for developers across the globe.
-
-**Date**: June 26 to June 29 (2016)
-
-**Location**: San Francisco, CA, USA
-
-**Participants**: None yet.
-
-# 08.07-11.07 - FISL 16
-
-Fórum Internacional do Software Livre (FISL) (International Free Software Forum) is an event sponsored by Associação Software Livre.Org (Free Software Association), a Brazilian NGO that, among other goals, seeks the promotion and adoption of free software. It takes place every year in Porto Alegre, the capital of Rio Grande Do Sul, the southernmost state of Brazil.
-
-The event attracts students, researchers, social movements for freedom of information, entrepreneurs, Information Technology (IT) enterprises, governments, and other interested people. It is considered one of the world´s largest free software events.
-
-**Date**: July 08 - 11
-
-**Location**: Porto Alegre, Brazil
-
-**Participants**: None yet.
-
-# 13.07-15.07 - LinuxCon Japan
-
-LinuxCon Japan is the premier Linux conference in Asia that brings together a unique blend of core developers, administrators, users, community managers and industry experts.It is designed not only to encourage collaboration but to support future interaction between Japan and other Asia Pacific countries and the rest of the global Linux community. The conference includes presentations, tutorials, birds of a feather sessions, keynotes, and sponsored mini-summits.
-
-**Date**: July 13 - 15
-
-**Location**: Tokyo, Japan
-
-**Participants**: None yet.
-
 # 15.07-16.07 - RIOT Summit 2016
 
 RIOT is the friendly operating system for the Internet of Things. The first summit of the RIOT open source community will be held from July 15 – 16, 2016, at Freie Universität Berlin.
@@ -94,16 +6,6 @@ The RIOT Summit aims for bringing together RIOTers, beginners and experts, as we
 **Date**: July 15 - 16
 
 **Location**: Berlin, Germany
-
-**Participants**: None yet.
-
-# 16.07-17.07 - PyGotham 2016
-
-PyGotham is a New York City based, eclectic, Py-centric conference covering many topics.PyGotham attracts developers of various backgrounds and skill levels from the New York metropolitan area and beyond. Activities include two full days of talks, lightning talk sessions, and a social event. More info at [website](https://2016.pygotham.org/)
-
-**Date**: July 16 - 17
-
-**Location**: New York, USA
 
 **Participants**: None yet.
 
@@ -120,9 +22,12 @@ You can access it at https://ep2016.europython.eu/en/call-for-proposals/. It is 
 
 **Participants**: @sils1297, @tushar-rishav, @Adrianzatreanu, @mr-karan, @arafsheikh, @Redridge, @abhsag24, @manojpandey, @rmariano, @hypothesist
 
+**coala conference organizer**: @sims1253 
+
 **Activities**:
 
 - @tushar-rishav will do a "contribute to OS" workshop for newcomers where people go through the coala newcomer program and learn git, rebase, commit messages and so on. After that they are qualified to contribute to other OS projects as well since we have rather high guidelines on contributions.
+- @mr-karan got us a helpdesk - we still need people to man it as he can't come it seems/
 - We will hopefully do a sprint! All coala hackers present in one room and potentially newcomers! We're listed on https://wiki.python.org/moin/EuroPython2016/Sprints.
 
 **Sponsoring**: Some students are directly sponsored apparently. EuroPython granted us free accommodation for 5 GSoC students. We hope that we can spread the costs of everybody who has a hard time affording this stuff equally amongst all of us.
@@ -137,24 +42,17 @@ GUADEC is the main conference for GNOME users, developers, foundation leaders, i
 
 **Location**: Kahrlsruhe
 
-**Participants**: @sils1297, hopefully all GSoC students
+**Participants**: @sils1297
 
 **Activities**:
 
 - @sils1297 will do a lightning talk on how coala goes, many people might remember it from last time
-- Anyone wants to do a full talk on something coala related?
-- It should be easy to get a room for a BoF.
+- @sils1297 does a workshop on how to contribute to OS
+- @sils1297 does a talk on how to be a newcomer friendly project
 
-**Sponsoring**: Application for sponsorship from GNOME not open yet. We'll ask PSF for sponsorship for GSoC students.
+**Sponsoring**: @sils1297 applied for sponsorship
 
 **Channel**: https://gitter.im/coala-analyzer/conferences
-
-**CfP**: The call for talks will have the following timeline:
-
-  1. Wednesday, April 27th: deadline for submitting your talk proposals through guadec.org
-  2. Friday, May 8th: speakers will be notified if their talk has been accepted
-  3. August 12-14th: core conference days in Karlsruhe, Germany
-Submit your proposals before April 27th through the online submission system available on the GUADEC website:https://registration.guadec.org
 
 # 12.08-16.08 - PyCon Australia
 
