@@ -4,8 +4,8 @@ This is how you can help spread the word about coala. Initiatives can be tracked
 
 You can gather your friends and people you want, if they are interested in attending meeting, where you can introduce them to coala. You can even start by coming to an existing FOSS group and give a talk there.
 
-If you want you can [start](https://blogs.gnome.org/bastian/2016/04/16/reflections-on-starting-a-local-foss-group/) your own local coala user group and have periodic meetings.
-Also, you can [meet](https://github.com/coala-analyzer/coala/wiki/Meetups) people in informal places and introduce them to coala, help them to get started. Any feedback would be appreciated.
+If you want you can [start](https://blogs.gnome.org/bastian/2016/04/16/reflections-on-starting-a-local-foss-group/) your own local coala user [meetup](https://github.com/coala-analyzer/coala/wiki/Meetups) and have periodic meetings.
+Also, you can meet people in informal places and introduce them to coala, help them to get started. Any feedback would be appreciated.
 
 ## Writing a blog
 
