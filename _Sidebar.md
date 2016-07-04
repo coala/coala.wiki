@@ -12,6 +12,7 @@ coala
 
 ### Conferences
 
+- [Local Groups](https://github.com/coala-analyzer/coala/wiki/Meetups)
 - [Upcoming](https://github.com/coala-analyzer/coala/wiki/Conferences-Upcoming)
 - [Past Conferences](https://github.com/coala-analyzer/coala/wiki/Conferences-That-Passed)
 
