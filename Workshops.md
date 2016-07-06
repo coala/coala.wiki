@@ -8,6 +8,8 @@ On social media, use #coalaWorkshop!
 ## Upcoming Workshops
 
 - [Git workshop (July 7th, 4pm UTC)](https://github.com/coala-analyzer/coala/wiki/Git-workshop)
+- Code Review (No Date Yet, Lasse Schuirmann)
+- Making an Open Source project newcomer friendly
 
 ## Past Workshops
 
