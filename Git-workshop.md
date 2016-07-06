@@ -22,6 +22,6 @@ It is essential to be familiar with git when it comes to contributing to any ope
 | Instructor    | Tushar Gautam (@tushar-rishav) |
 | Date          | [July 7th, 4pm UTC](https://www.google.com/calendar/event?eid=bXBuczRvMzd2aWljanFyY2tuMmdiOTJnNjggaGwzajc5NzFtaG9vNnJoZmtuM2ZjZjVhZmtAZw&ctz=Europe/Berlin) |
 | Duration      | About 1 hours plus Q/A |
-| Registration  | <http://tinyurl.com/coalaGit> |
+| Registration  | <https://www.bigmarker.com/remote-meetup/Git-Workshop-by-coala> |
 | Difficulty Level | easy                  |
-| Where can I join? | <https://meet.jit.si/workshops> |
+| Where can I join? | <https://www.bigmarker.com/remote-meetup/Git-Workshop-by-coala> |
