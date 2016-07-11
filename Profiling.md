@@ -8,6 +8,8 @@ Results of profiling coala:
 
 ## Profiling
 
+snakeviz - interactive, but not that helpful
+
 ## Callgraphs
 
 https://github.com/jrfonseca/gprof2dot - reasonable, noninteractive png
