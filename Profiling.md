@@ -8,7 +8,9 @@ Results of profiling coala:
 
 ## Profiling
 
-snakeviz - interactive, but not that helpful
+- snakeviz - interactive, but not that helpful
+
+- Do `python3 -m cProfile -o /tmp/coala.prof ./coala` to generate the profile. Then do `pyprof2calltree -k -i /tmp/coala.cprof` to generate a call graph (with time spent on each step). cProfile is built-in by default, [pyprof2calltree is available in PyPI.](https://pypi.python.org/pypi/pyprof2calltree/)
 
 ## Callgraphs
 
