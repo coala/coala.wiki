@@ -12,6 +12,8 @@ Results of profiling coala:
 
 - Do `python3 -m cProfile -o /tmp/coala.prof ./coala` to generate the profile. Then do `pyprof2calltree -k -i /tmp/coala.prof` to generate a call graph (with time spent on each step). cProfile is built-in by default, [pyprof2calltree is available in PyPI.](https://pypi.python.org/pypi/pyprof2calltree/)
 
+- `line_profiler` pypi package seems interesting
+
 ## Callgraphs
 
 https://github.com/jrfonseca/gprof2dot - reasonable, noninteractive png
