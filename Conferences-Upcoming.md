@@ -178,3 +178,7 @@ T-DOSE is a free and yearly event held in The Netherlands to promote use and dev
 Speakers are welcome to submit abstracts, until 30 September.
 
 # 02.03-05.03 2017 Socal Linux Expo
+
+**Date**: 2-5 March 2017
+
+**Location**: Pasadena, California
