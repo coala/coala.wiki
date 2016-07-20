@@ -182,3 +182,8 @@ Speakers are welcome to submit abstracts, until 30 September.
 **Date**: 2-5 March 2017
 
 **Location**: Pasadena, California
+
+# TODO
+
+- https://developers.google.com/google-test-automation-conference/2016/registration
+- https://www.socallinuxexpo.org/scale/15x/
