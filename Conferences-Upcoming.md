@@ -125,16 +125,11 @@ Annually bringing ownCloud Contributors from around the world together for a wee
 
 **Sponsoring**: Maybe we can convince Jos that if we come and add lots of coafiles improving ownCloud code quality we'll get some sponsoring?
 
-# 26.09-27.09 - Open Source Backup Conference
-
-**Date**: September 26-27 (2016)
-**Location**: Köln, Germany
-
-# 02.10.- 03.10. PyCon India 2016
+# 23.09.- 25.09. PyCon India 2016
 
 PyCon India, the premier conference in India on using and developing the Python programming language is conducted annually by the Python developer community. It attracts the best Python programmers from across the country and abroad.
 
-**Date**: October 2 - 3 (2016)
+**Date**: September 23 - 25 (2016)
 
 **Location**: New Delhi, India
 
@@ -146,7 +141,16 @@ PyCon India, the premier conference in India on using and developing the Python 
 
 **Channel**: https://gitter.im/coala-analyzer/conferences
 
-**Call for Proposal**: [Creating Lint Bears](https://in.pycon.org/cfp/2016/proposals/creating-lint-bears-with-coala/) submitted by mr-karan
+**Call for Proposal**: 
+
+- [Creating Lint Bears](https://in.pycon.org/cfp/2016/proposals/creating-lint-bears-with-coala/) submitted by mr-karan
+
+- [Attack of Pythons : Gotchas and Landmines in Python](https://in.pycon.org/cfp/2016/proposals/attack-of-pythons-gotchas-and-landmines-in-python~b490d/) submitted by [manojpandey](https://github.com/manojpandey)
+
+# 26.09-27.09 - Open Source Backup Conference
+
+**Date**: September 26-27 (2016)
+**Location**: Köln, Germany
 
 # 04.10-06.10 - LinuxCon Europe
 
