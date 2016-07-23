@@ -125,6 +125,20 @@ Annually bringing ownCloud Contributors from around the world together for a wee
 
 **Sponsoring**: Maybe we can convince Jos that if we come and add lots of coafiles improving ownCloud code quality we'll get some sponsoring?
 
+# 15.09.- 19.09. PyCon UK 2016
+
+PyCon UK is the annual gathering of the UK Python community and its friends from around the world. This year, the conference is held at Cardiff City Hall.
+
+**Date**: September 15 - 19 (2016)
+
+**Location**: Cardiff, United Kingdom
+
+**Participants**: @manojpandey
+
+**Call for Proposal**: 
+
+- [manojpandey](https://github.com/manojpandey) is a confirmed speaker for his talk [An Introduction to Web Scraping using Python](https://slides.com/manojp/introws)
+
 # 23.09.- 25.09. PyCon India 2016
 
 PyCon India, the premier conference in India on using and developing the Python programming language is conducted annually by the Python developer community. It attracts the best Python programmers from across the country and abroad.
