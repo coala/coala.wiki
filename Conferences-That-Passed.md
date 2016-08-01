@@ -1,3 +1,39 @@
+# 15.07-16.07 - RIOT Summit 2016
+
+RIOT is the friendly operating system for the Internet of Things. The first summit of the RIOT open source community will be held from July 15 – 16, 2016, at Freie Universität Berlin.
+The RIOT Summit aims for bringing together RIOTers, beginners and experts, as well as people interested in the IoT in general and decision makers who plan to deploy RIOT in the future. The event combines plenary talks, hands-on tutorials, and demos. The Summit will not only inform about latest developments and recent case studies, but will also help to gather feedback from the community to shape the future of RIOT. Registration for the event is required but no fees will be charged.
+
+**Date**: July 15 - 16
+
+**Location**: Berlin, Germany
+
+**Participants**: None yet.
+
+# 17.07-24.07 - Europython
+
+It is the largest Python conference in Europe. Regular ticket sales have started. Get your ticket as long as they last.
+You can buy tickets @ https://ep2016.europython.eu/en/registration/.
+They have also published the Call for Proposals for EuroPython 2016. This will run until March 6, so please submit your proposals early.
+You can access it at https://ep2016.europython.eu/en/call-for-proposals/. It is being held on **17-24 July** in **Bilbao**.
+
+**Date**: July 17-24 (2016)
+
+**Location**: Bilbao
+
+**Participants**: @sils1297, @tushar-rishav, @Adrianzatreanu, @mr-karan, @arafsheikh, @Redridge, @abhsag24, @manojpandey, @rmariano, @hypothesist
+
+**coala conference organizer**: @sims1253 
+
+**Activities**:
+
+- [x] @tushar-rishav will do a "contribute to OS" workshop for newcomers where people go through the coala newcomer program and learn git, rebase, commit messages and so on. After that they are qualified to contribute to other OS projects as well since we have rather high guidelines on contributions.
+- [x] @mr-karan got us a helpdesk - we still need people to man it as he can't come it seems/
+- [x] We will hopefully do a sprint! All coala hackers present in one room and potentially newcomers! We're listed on https://wiki.python.org/moin/EuroPython2016/Sprints.
+
+**Sponsoring**: Some students are directly sponsored apparently. EuroPython granted us free accommodation for 5 GSoC students. We hope that we can spread the costs of everybody who has a hard time affording this stuff equally amongst all of us.
+
+**Channel**: https://gitter.im/coala-analyzer/conferences
+
 # 22.06-26.06 - openSUSE Conference
 
 The openSUSE Conference is the annual openSUSE community event that brings people from around the world together to meet and collaborate. The organized talks, workshops, and BoF sessions provide a framework around more casual meet ups and hack sessions. A party here and there provides the time to relax and have fun, making connections on a more personal level.
