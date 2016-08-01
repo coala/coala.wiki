@@ -20,7 +20,7 @@ You can access it at https://ep2016.europython.eu/en/call-for-proposals/. It is 
 
 **Location**: Bilbao
 
-**Participants**: @sils1297, @tushar-rishav, @Adrianzatreanu, @mr-karan, @arafsheikh, @Redridge, @abhsag24, @manojpandey, @rmariano, @hypothesist
+**Participants**: @sils1297, @tushar-rishav, @Adrianzatreanu, @Redridge, @hypothesist, @Udayan12167, @sims1253
 
 **coala conference organizer**: @sims1253 
 
