@@ -1,5 +1,21 @@
 # For Maintainers
 
+## Commit Message Needs Work
+
+```
+Hi,
+
+it seems that your commit message doesn't contain enough information. Don't worry, most people don't know about good commit messages when they join us, including very experienced developers :) Standards vary from project to project.
+
+The most important part is the first line of your commit message - maintainers will use it to read through a large number of commits and thus it's important that it's short but most importantly concise. I'd heartily recommend reading http://coala.readthedocs.io/en/latest/Getting_Involved/Writing_Good_Commits.html !
+
+To change your message you just use `git commit --amend` and then `git push --force` the new commit to replace the old one.
+
+If you're just looking to fix an issue very quickly and not interested in contributing to coala, we can fix up the message for you - just tell us :).
+
+Cheers!
+```
+
 ## Please Rebase
 
     Hi,
