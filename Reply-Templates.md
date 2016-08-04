@@ -42,6 +42,8 @@ Cheers!
     git push --force
     ```
 
+    If you're just looking to fix an issue very quickly and not interested in contributing to coala, we can fix up the message for you - just tell us :).
+
     Ping us on [our gitter channel](https://gitter.im/coala-analyzer/coala) if you need help!
 
 ## Do You Need Help
@@ -58,6 +60,28 @@ do you need help figuring this out? We're all happy to help you on [our gitter c
 Hi,
 
 it looks like you're missing a railing newline before the end of the file here. [This article](http://stackoverflow.com/a/5813359/3212182) has more information about this issue.
+```
+
+## First Contribution
+
+```
+Hey, this is your first contribution, right? Congrats and welcome to the coalaians! :)
+
+Rultor will now automatically release your changes as a prerelease so users can experience the goodness of your changes right now.
+
+See also https://github.com/coala-analyzer/coala/wiki/coala-Steam-Offer btw.
+```
+
+## Two Newcomer Issues
+
+```
+Hey,
+
+you have done two newcomer issues and it seems you're well acquainted with the workflow! That's awesome :)
+
+We recommend to not do newcomer issues anymore because they take us more time to file than to fix them - let other newcomers can have a few as well. The next level for you are the [low difficulty issues](http://tinyurl.com/coala-low) - you can now dive into whatever you want. Let us know if you need help or have any special interests - there's a lot of stuff going on and usually interests can be met :)
+
+Cheers!
 ```
 
 # For Admins
