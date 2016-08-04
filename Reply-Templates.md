@@ -11,7 +11,7 @@ The most important part is the first line of your commit message - maintainers w
 
 To change your message you just use `git commit --amend` and then `git push --force` the new commit to replace the old one.
 
-If you're just looking to fix an issue very quickly and not interested in contributing to coala, we can fix up the message for you - just tell us :).
+If you're just looking to fix an issue very quickly and not interested in contributing to coala long term, we can fix up the message for you - just tell us :).
 
 Cheers!
 ```
@@ -42,7 +42,7 @@ Cheers!
     git push --force
     ```
 
-    If you're just looking to fix an issue very quickly and not interested in contributing to coala, we can fix up the message for you - just tell us :).
+    If you're just looking to fix an issue very quickly and not interested in contributing to coala long term, we can fix up the message for you - just tell us :).
 
     Ping us on [our gitter channel](https://gitter.im/coala-analyzer/coala) if you need help!
 
