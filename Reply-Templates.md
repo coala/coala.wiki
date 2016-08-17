@@ -1,5 +1,19 @@
 # For Maintainers
 
+## Closes vs. Fixes
+
+```
+Hey,
+
+we use some bug prediction in coala which relies on the `Fixes` keyword in commit messages. To get good results from that we need to use `Closes` for normal issues instead of `Fixes` which should only be used for real bugs. (See also [the commit message docs](http://coala.readthedocs.io/en/latest/Getting_Involved/Writing_Good_Commits.html).)
+
+To change your message you just use `git commit --amend` and then `git push --force` the new commit to replace the old one.
+
+If you're just looking to fix an issue very quickly and not interested in contributing to coala long term, we can fix up the message for you - just tell us :).
+
+Cheers!
+```
+
 ## Commit Message Needs Work
 
 ```
@@ -44,7 +58,7 @@ Cheers!
     git push --force
     ```
 
-    If you're just looking to fix an issue very quickly and not interested in contributing to coala long term, we can fix up the message for you - just tell us :).
+    If you're just looking to fix an issue very quickly and not interested in contributing to coala long term, we can fix it up for you - just tell us :).
 
     Ping us on [our gitter channel](https://gitter.im/coala-analyzer/coala) if you need help!
 
