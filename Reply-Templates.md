@@ -21,7 +21,7 @@ Hi,
 
 it seems that your commit message doesn't contain enough information. Don't worry, most people don't know about good commit messages when they join us, including very experienced developers :) Standards vary from project to project.
 
-The most important part is the first line of your commit message - maintainers will use it to read through a large number of commits and thus it's important that it's short but most importantly concise. I'd heartily recommend reading http://coala.readthedocs.io/en/latest/Getting_Involved/Writing_Good_Commits.html !
+The most important part is the first line of your commit message - maintainers will use it to read through a large number of commits and thus it's important that it's short but most importantly concise. I'd heartily recommend reading http://coala.readthedocs.io/en/latest/Developers/Writing_Good_Commits.html !
 
 To change your message you just use `git commit --amend` and then `git push --force` the new commit to replace the old one.
 
@@ -34,7 +34,7 @@ Cheers!
 
     Hi,
 
-    it looks like your PR is out of date and needs a rebase. [This page](http://coala.readthedocs.org/en/latest/Users/Tutorials/Git_Help.html) may help you to get started on this. (*Do not press the update branch button. It's evil.*)
+    it looks like your PR is out of date and needs a rebase. [This page](http://coala.readthedocs.io/en/latest/Developers/Git_Basics.html) may help you to get started on this. (*Do not press the update branch button. It's evil.*)
 
     We also have a quick video tutorial on how to rebase: [https://asciinema.org/a/78683](https://asciinema.org/a/78683). That should help you understand the basics of how it works and what you should be doing.
 
