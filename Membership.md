@@ -25,6 +25,8 @@ Members may receive financial help from funds available to coala for conferences
 
 Members are also encouraged to register on https://liberapay.com/coala/ and take a cut when (if) any donations are coming in.
 
+You will get an @coala.io email address. To configure it with your mailbox or e.g. get your mails right into GMail consult [this page](https://yandex.com/support/mail/mail-clients.xml).
+
 # Misc
 
 We'd love it if you look at
