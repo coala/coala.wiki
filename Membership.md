@@ -27,7 +27,7 @@ Members are also encouraged to register on https://liberapay.com/coala/ and take
 
 You will get an @coala.io email address. To configure it with your mailbox or e.g. get your mails right into GMail or any local mail client consult [this page](https://yandex.com/support/mail/mail-clients.xml). Use the full email address as username.
 
-You can login at <https://mail.coala.io/>.
+You can login at <http://mail.coala.io/>.
 
 # Misc
 
