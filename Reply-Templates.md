@@ -5,7 +5,7 @@
 ```
 Hey,
 
-we use some bug prediction in coala which relies on the `Fixes` keyword in commit messages. To get good results from that we need to use `Closes` for normal issues instead of `Fixes` which should only be used for real bugs. (See also [the commit message docs](http://coala.readthedocs.io/en/latest/Getting_Involved/Writing_Good_Commits.html).)
+we use some bug prediction in coala which relies on the `Fixes` keyword in commit messages. To get good results from that we need to use `Closes` for normal issues instead of `Fixes` which should only be used for real bugs. (See also [the commit message docs](http://coala.io/commit).)
 
 To change your message you just use `git commit --amend` and then `git push --force` the new commit to replace the old one.
 
@@ -21,7 +21,7 @@ Hi,
 
 it seems that your commit message doesn't contain enough information. Don't worry, most people don't know about good commit messages when they join us, including very experienced developers :) Standards vary from project to project.
 
-The most important part is the first line of your commit message - maintainers will use it to read through a large number of commits and thus it's important that it's short but most importantly concise. I'd heartily recommend reading http://coala.readthedocs.io/en/latest/Developers/Writing_Good_Commits.html !
+The most important part is the first line of your commit message - maintainers will use it to read through a large number of commits and thus it's important that it's short but most importantly concise. I'd heartily recommend reading http://coala.io/commit !
 
 To change your message you just use `git commit --amend` and then `git push --force` the new commit to replace the old one.
 
@@ -34,7 +34,7 @@ Cheers!
 
     Hi,
 
-    it looks like your PR is out of date and needs a rebase. [This page](http://coala.readthedocs.io/en/latest/Developers/Git_Basics.html) may help you to get started on this. (*Do not press the update branch button. It's evil.*)
+    it looks like your PR is out of date and needs a rebase. [This page](http://coala.io/git) may help you to get started on this. (*Do not press the update branch button. It's evil.*)
 
     We also have a quick video tutorial on how to rebase: [https://asciinema.org/a/78683](https://asciinema.org/a/78683). That should help you understand the basics of how it works and what you should be doing.
 
@@ -43,6 +43,8 @@ Cheers!
     ```
     git remote add upstream https://github.com/coala-analyzer/coala.git
     ```
+
+    (Be sure to use the coala-bears URL if you're on coala bears!)
 
     Then go to your branch and rebase it onto our master:
 
@@ -60,14 +62,14 @@ Cheers!
 
     If you're just looking to fix an issue very quickly and not interested in contributing to coala long term, we can fix it up for you - just tell us :).
 
-    Ping us on [our gitter channel](https://gitter.im/coala-analyzer/coala) if you need help!
+    Ping us on [our gitter channel](https://coala.io/chat) if you need help!
 
 ## Do You Need Help
 
 ```
 Hi,
 
-do you need help figuring this out? We're all happy to help you on [our gitter channel](https://gitter.im/coala-analyzer/coala), just drop by and ask us anything :)
+do you need help figuring this out? We're all happy to help you on [our gitter channel](https://coala.io/chat), just drop by and ask us anything :)
 ```
 
 ## Missing Newline Before EOF
@@ -109,5 +111,5 @@ Hi! Welcome to our community and thank you for your interest!
 
 I have sent you an invitation to join our community. This is needed so we can coordinate tasks with you and make sure no two persons are working on the same thing. If you can't find the mail, you should be able to join us at http://github.com/coala-analyzer/!
 
-We'd love to be able to help you when problems occur. Just join us on [our gitter channel](https://gitter.im/coala-analyzer/coala) and tell us about them :)
+We'd love to be able to help you when problems occur. Just join us on [our gitter channel](https://coala.io/chat) and tell us about them :)
 ```
