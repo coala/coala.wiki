@@ -16,6 +16,10 @@ Channel Name|Purpose
 [coala-analyzer/coala/offtopic](https://gitter.im/coala-analyzer/coala/offtopic) | Anything fun! Our gaming sessions start here.
 [coala-analyzer/freelancers](https://gitter.im/coala-analyzer/freelancers) | Join if you are or looking for becoming a Freelancer!
 
+## IRC Mirrors
+
+If you prefer using IRC, you can use the [Gitter IRC bridge](http://irc.gitter.im/) or use the `#coala`, `#coala-offtopic` and `#coala-gsoc` channels on freenode which are mirrored to their respective Gitter channels.
+
 ## Private Gitter Channels
 
 If you think you should be on one of those lists, please request an invitation for it.
