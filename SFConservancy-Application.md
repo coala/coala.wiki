@@ -86,6 +86,16 @@ https://github.com/coala/coala.git
 *** Does you project have a logo?  If so, who drew it, when did they draw
     it, where is it displayed and what is its license?
 
+```
+
+![coala](https://avatars2.githubusercontent.com/coala-analyzer)
+
+Link: https://avatars2.githubusercontent.com/coala-analyzer
+
+TODO: Not sure who drew this, Fabian maybe? Not sure about the license either.
+
+```
+
 *** Are you aware of anyone in your project, individual or company,
     holding a patent in any jurisdiction that are in any way related to
     your project?
