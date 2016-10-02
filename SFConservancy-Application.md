@@ -12,6 +12,8 @@ Conservancy Application Questions:
 
 *** Please give a detailed description of the project.
 
+```
+
 coala provides a unified command-line interface for linting and fixing all
 your code, regardless of the programming languages you use.
 
@@ -23,6 +25,8 @@ coala has a set of official bears (plugins) for several languages, including
 popular languages such as C/C++, Python, JavaScript, CSS, Java and many
 more, in addition to some generic language independent algorithms.
 
+```
+
 *** What FLOSS License(s) does your project use?  Please include the
     primary license, and list other licenses for code that is included.
     (e.g., "The project as a whole is GPLv3-or-later, but about a dozen
@@ -30,19 +34,31 @@ more, in addition to some generic language independent algorithms.
     license").  Please be sure to include information on documentation
     licensing as well as software licensing.
 
+```
+
 coala is licensed under GNU Affero General Public License v3.0.
+
+```
 
 *** Please give us your roadmap and plans for future development of the
     project, including both code and community plans.
 
 *** Please give us the main link to the projects primary website.
 
+```
+
 http://coala.io
+
+```
 
 *** Please give us a URL to a code repository we can clone and/or
     checkout.
 
+```
+
 https://github.com/coala/coala.git
+
+```
 
 *** Have you ever had funds held by the project, or by any individual on
     behalf of the project?  How and for what did you spend those funds?
@@ -127,6 +143,8 @@ https://github.com/coala/coala.git
     for more than five years, you need only to list such inactive
     contributors if they made substantial contributions.
 
+```
+
 - Lasse Schuirmann
 - Fabian Neuschmidt
 - Udayan Tandon
@@ -146,6 +164,8 @@ https://github.com/coala/coala.git
 - Bence Nagy
 - Ngoulla Asnel Christian
 - Simone Esposito
+
+```
 
 *** Please include any other pertinent information not given above that
     you feel we should review with your application.
