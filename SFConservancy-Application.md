@@ -131,6 +131,14 @@ https://github.com/coala/coala.git
     lead you to believe your userbase is of a particular size (e.g., post
     counts to your user mailing list)?
 
+```
+
+Our main repository has over 600 Github Stars. And according to
+[pypi-ranking.info](http://pypi-ranking.info/module/coala), coala
+has been downloaded 111,387 times.
+
+```
+
 *** Please list the names, email addresses, and affiliations (e.g.,
     employer) of key developers and major contributors.  Include both
     current and past contributors and developers.  Please include date
