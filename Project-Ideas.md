@@ -64,7 +64,7 @@ There are a few things you should be aware of:
 
 ## Improve Diff Handling
 
-**Possible mentor(s)**: @sils1297
+**Possible mentor(s)**: @sils1297, @jayvdb
 
 We want the bears to be able to submit multiple possible patches for one problem and patch generators for one problem. In the end, users should be able to choose between different patches (e.g. for different possible spelling corrections) and perform e.g. variable renamings (coala asks them for the new name and the generated function provided by the bear will generate a patch from that).
 
@@ -82,7 +82,7 @@ That needs some concept (to be worked out for the proposal together with us befo
 
 ## Jenkins Plugin
 
-**Possible mentor(s)**: @fneu, @Udayan12167
+**Possible mentor(s)**: @fneu, @Udayan12167, @jayvdb
 
 Jenkins has some neat way to show code analysis results - let's use that to provide Jenkins users an awesome usability! The result of this project should be a full fledged Jenkins integration, living in an own repository with a full testsuite.
 
@@ -98,7 +98,7 @@ If you find this fun you'll be the one knowing this component best and will get 
 
 ## Extend linter integration
 
-**Possible mentor(s)**: @sils1297, @AbdealiJK, @Makman2, @fneu
+**Possible mentor(s)**: @sils1297, @AbdealiJK, @Makman2, @fneu, @jayvdb
 
 A very easy way to cover a broad spectrum of analysis routines is wrapping linters into coala. Currently we have a `Lint` class which simplifies this integration. Based on this class, a large selection of linters can be implemented rapidly. A tutorial on writing linter bears is available at <http://coala.readthedocs.org/en/latest/Users/Tutorials/Linter_Bears.html>.
 
@@ -202,7 +202,7 @@ but we're flexible about this.)
 
 ## Software Metrics for coala
 
-**Possible mentor(s)**: @fneu
+**Possible mentor(s)**: @fneu, @jayvdb
 
 There is more to software quality than linters passing. A wide variety of design principles influence software quality, and some of them can be measured objectively by so-called [software metrics](https://en.wikipedia.org/wiki/Software_metric). Coala offers a good base for the implementation or wrapping of algorithms that calculate these metrics from a piece of code. 
 
