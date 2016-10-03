@@ -8,24 +8,20 @@ http://coala.io/newcomers will help you getting started with coala.
 
 You can contact all mentors and admins on our Gitter coala GSoC channel <https://gitter.im/coala/coala/gsoc> or on #coala-gsoc on IRC (the channels are mirrored).
 
-The following people were primary mentors in 2016:
+The following people will likely be administering GSoC in 2017:
 
 - [@sils1297](https://github.com/sils1297)
-- [@Makman2](https://github.com/Makman2)
-- [@Udayan12167](https://github.com/Udayan12167)
 - [@fneu](https://github.com/fneu)
-- [@Uran198](https://github.com/Uran198)
-- [@justuswilhelm](https://github.com/justuswilhelm)
-- [@manoranjanp](https://github.com/manoranjanp)
-- [@harshdattani](https://github.com/harshdattani)
-
-The following people were secondary (co) mentors:
-
-- [@AbdealiJK](https://github.com/AbdealiJK)
-- [@rubdos](https://github.com/rubdos)
 - [@sims1253](https://github.com/sims1253)
 
-If you have particular questions or problems with a mentor (or an admin), feel free to approach our GSoC administrators @Makman2, @sils1297 or @fneu privately on [Gitter](https://gitter.im/coala-analyzer/coala/gsoc) so we can help you resolving it. If you have problems contacting your mentors, contact us ASAP.
+The following people will likely be mentoring GSoC in 2017:
+
+- [@sils1297](https://github.com/sils1297)
+- [@fneu](https://github.com/fneu)
+- [@jayvdb](https://github.com/jayvdb)
+- (Add your name here)
+
+If you have particular questions or problems with a mentor (or an admin), feel free to approach our GSoC administrators privately on [Gitter](https://gitter.im/coala-analyzer/coala/gsoc) so we can help you resolving it. If you have problems contacting your mentors, contact us ASAP.
 
 ## Working out a Proposal
 
