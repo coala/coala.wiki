@@ -98,7 +98,7 @@ If you find this fun you'll be the one knowing this component best and will get 
 
 ## Extend linter integration
 
-**Possible mentor(s)**: @sils1297, @AbdealiJK, @Makman2
+**Possible mentor(s)**: @sils1297, @AbdealiJK, @Makman2, @fneu
 
 A very easy way to cover a broad spectrum of analysis routines is wrapping linters into coala. Currently we have a `Lint` class which simplifies this integration. Based on this class, a large selection of linters can be implemented rapidly. A tutorial on writing linter bears is available at <http://coala.readthedocs.org/en/latest/Users/Tutorials/Linter_Bears.html>.
 
@@ -148,7 +148,7 @@ coala has plugins for gedit, sublime and atom. We'd like to extend this selectio
 
 ## coala and Kate/KDevelop/KWrite
 
-**Possible mentor(s)**: @AbdealiJK, @sils1297
+**Possible mentor(s)**: @AbdealiJK, @sils1297, @fneu
 
 coala has plugins for gedit, sublime and atom. We'd like to extend this selection. One important thing is the Kate and KDevelop integration that has to be and can be done properly (with settings via some UI). This project might be done in cooperation with KDE. It's majorly meant for developers who currently use KDevelop and KDE based editors to get the capabilities of coala easily!
 
@@ -197,3 +197,14 @@ but we're flexible about this.)
 **Difficulty**: Medium
 
 **Related issue(s)**: https://github.com/coala-analyzer/website/issues
+
+***
+
+## Software Metrics for coala
+
+**Possible mentor(s)**: @fneu
+
+There is more to software quality than linters passing. A wide variety of design principles influence software quality, and some of them can be measured objectively by so-called [software metrics](https://en.wikipedia.org/wiki/Software_metric). Coala offers a good base for the implementation or wrapping of algorithms calculating these metrics from a piece of code. 
+
+The goal of this project proposal should be to implement a variety of software metrics for the most important languages, or even language agnostic if possible. A concept for handling and displaying of software metrics in coala can be part of the proposal.
+
