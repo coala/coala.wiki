@@ -204,7 +204,7 @@ but we're flexible about this.)
 
 **Possible mentor(s)**: @fneu
 
-There is more to software quality than linters passing. A wide variety of design principles influence software quality, and some of them can be measured objectively by so-called [software metrics](https://en.wikipedia.org/wiki/Software_metric). Coala offers a good base for the implementation or wrapping of algorithms calculating these metrics from a piece of code. 
+There is more to software quality than linters passing. A wide variety of design principles influence software quality, and some of them can be measured objectively by so-called [software metrics](https://en.wikipedia.org/wiki/Software_metric). Coala offers a good base for the implementation or wrapping of algorithms that calculate these metrics from a piece of code. 
 
 The goal of this project proposal should be to implement a variety of software metrics for the most important languages, or even language agnostic if possible. A concept for handling and displaying of software metrics in coala can be part of the proposal.
 
