@@ -20,6 +20,7 @@ The following people will likely be mentoring GSoC in 2017:
 - [@fneu](https://github.com/fneu)
 - [@jayvdb](https://github.com/jayvdb)
 - [@udayan12167](https://github.com/Udayan12167)
+- [@adtac](https://github.com/adtac)
 - (Add your name here)
 
 If you have particular questions or problems with a mentor (or an admin), feel free to approach our GSoC administrators privately on [Gitter](https://gitter.im/coala-analyzer/coala/gsoc) so we can help you resolving it. If you have problems contacting your mentors, contact us ASAP.
