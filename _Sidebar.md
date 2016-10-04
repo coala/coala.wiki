@@ -18,7 +18,6 @@ coala
 
 ### GSoC
 
-- [GSoC 2017](https://github.com/coala/coala/wiki/GSoC-2017)
 - [Project Ideas](https://github.com/coala-analyzer/coala/wiki/Project-Ideas)
 - [GSoC 2016 Application](https://github.com/coala-analyzer/coala/wiki/GSoC-2016-Application)
   - [GSoC 2016 Application Feedback](https://github.com/coala-analyzer/coala/wiki/GSoC-2016-Application-Feedback)
