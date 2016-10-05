@@ -40,6 +40,12 @@ Every year, thousands of developers of free and open source software from all ov
 
 **Location**: Pasadena, California
 
+# 17.03-19.03 2017 FOSSASIA
+
+**Date**: 17-19 March 2017
+
+**Location**: Singapore
+
 # 17.05-25.05 2017 PyCon US
 
 **Location**: Portland, Oregon
