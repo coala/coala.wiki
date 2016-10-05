@@ -1,66 +1,56 @@
 TASKLIST
 --------
 
-- [ ] print flyers (ongoing, @cw1)
-- [ ] buy softdrinks, 24 bottles (@fneu)
-- [ ] print softdrink stickers, 24 pc (@cw1)
-- [ ] buy beer, ~90 bottles (@fneu)
-- [ ] print beer stickers, ~90 pc (@cw1)
-- [ ] get shirts and business cards to @fneu (@sils1297, @fneu)
-- [x] we need a car (@fneu)
-- [x] design shirts (@sils1297 with help)
-- [x] print shirts (@sils1297)
-- [x] design business cards (@sils1297)
-- [x] print business cards (@sils1297)
-- [x] design flyers (@cw1, @sils1297)
-- [x] design beer stickers (@sils1297, Vivi)
-- [x] design softdrink stickers (@sils1297, Vivi)
+- [ ] print flyers (@cw1 ?)
+- [ ] buy softdrinks (@fneu ?)
+- [ ] print softdrink stickers (@cw1 ?)
+- [ ] buy beer (@fneu ?)
+- [ ] print beer stickers (@cw1 ?)
+- [ ] we need a car (@fneu ?)
+- [ ] design shirts
+- [ ] print shirts
+- [ ] print business cards?
+- [ ] design flyers (@cw1, @sils1297)
 
-Stuff
------
+# Stand Application
 
-We have a stand for coala. We need:
+Project: coala
 
- * Information flyers
-    * Design (Ana)
-    * Print (@sils1297, 20Eur for 1000 (16 for 25 so 1000 actually makes a lot of sense if we design them long term, http://www.cewe-print.de/flyer-jetzt-bestellen.aspx)
- * Stickers ?
-    * Design
-    * Print (@sils1297)
- * Shirts
-    * Design (Logo, Website)
-    * Print (About 10Eur per piece, http://www.vistaprint.de)
- * Business cards
-    * Design (Name, Data, Logo, Website)
-    * Print (@sils1297, 10Eur per 500pc, http://www.cewe-print.de/visitenkarten-jetzt-bestellen.aspx)
- * Something to catch attention - a coala logo cut out sign?
-    * Design (Maybe just flyer in big)
-    * Print
- * Time schedule
- * Game
-    * Where people can win something
-    * SuperTuxKart with a coala? (@Makman2)
+Coordinator: Lasse Schuirmann
 
-# Who wants what
+Coordinator email: lasse.schuirmann@gmail.com
 
-If you're not at FOSDEM, not living in/near hamburg and want the shirt shipped directly to you, please add your address to "Needs extra shipping" or add "yes" and send the address to lasse.schuirmann@gmail.com for privacy reasons.
+Secondary contact: Fabian Neuschmidt
 
-What/Who                |Lasse  |Ana    |Christian|Fabian  |Mischa |Max     |
-------------------------|-------|-------|---------|--------|-------|--------|
-Shirt (Size, Long/Short)|M, Long|M, Long|M, Long  |XL, Long|L, Long|S, Short|
-Business Cards          |yes    |no     |no       |no      |no     |no      |
-Needs extra shipping    |no     |no     |no       |no      |no     |no      |
-At FOSDEM               |yes    |yes    |yes      |yes     |no     |no      |
+Secondary email: fabian@neuschmidt.de
 
-Shirts will be sponsored for FOSDEM attendees. Sponsored participants are expected to help out at the coala stand. Shirts will cost 17Eur for all other interested people. The price may be higher if you need extra shipping.
+## Description:
 
-Please add "Long" or "Short" respectively if you want a long or short sleeved shirt.
+TODO
 
-# Timetable
+For more information consult http://coala.io/ or write an E-Mail to lasse.schuirmann@gmail.com.
 
-Time/Person      |Lasse|Ana|Christian|Fabian|
------------------|-----|---|---------|------|
-Sat, before lunch|     |   |         |      |
-Sat, after lunch |     |   |         |      |
-Sun, before lunch|     |   |         |      |
-Sun, after lunch |     |   |         |      |
+## Coordinator's affinity to the project:
+
+Lasse founded the coala project about three years ago (together with Fabian). Through the course of the project he managed to build a community around the project, mentored multiple GSoC students for it and wrote a thesis about it while actively building cooperations with universities around the world.
+
+## Why does it fit FOSDEM
+
+coala is a fast growing and unique project which supports the diversity at FOSDEM. We actively support the free software by donating our freetime day after day. A stand at FOSDEM would provide us with the ability to demo coala, show our work and - most importantly - interact as well as get to know more of the FLOSS community around.
+
+## Relevant URLs:
+
+- http://coala.io/
+- https://github.com/coala/coala/
+
+## Number of tables:
+
+One
+
+## Special requirements:
+
+(Empty)
+
+# Talks
+
+Who wants to talk?
