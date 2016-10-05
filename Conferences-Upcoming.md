@@ -46,6 +46,8 @@ Every year, thousands of developers of free and open source software from all ov
 
 **Location**: Singapore
 
+**Participants**: @jayvdb (and three others from @Wikimedia-ID team)
+
 # 17.05-25.05 2017 PyCon US
 
 **Location**: Portland, Oregon
