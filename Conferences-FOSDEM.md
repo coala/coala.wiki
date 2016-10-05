@@ -31,7 +31,8 @@ Go ahead and apply if you want to participate in Fosdem 2017! Please add your in
 ***
 
 - [x] Stands (deadline: 31. October)
-    - @fneu applies for a stand already
+    - @fneu applied for a stand already
+    - feedback expected on November 14th 
 
 ***
 
@@ -40,48 +41,9 @@ Go ahead and apply if you want to participate in Fosdem 2017! Please add your in
 
 ***
 
-# Stand Application
+## Talk Ideas
 
-Project: coala
-
-Coordinator: Lasse Schuirmann
-
-Coordinator email: lasse.schuirmann@gmail.com
-
-Secondary contact: Fabian Neuschmidt
-
-Secondary email: fabian@neuschmidt.de
-
-## Description:
-
-TODO
-
-For more information consult http://coala.io/ or write an E-Mail to lasse.schuirmann@gmail.com.
-
-## Coordinator's affinity to the project:
-
-Lasse founded the coala project about three years ago (together with Fabian). Through the course of the project he managed to build a community around the project, mentored multiple GSoC students for it and wrote a thesis about it while actively building cooperations with universities around the world.
-
-## Why does it fit FOSDEM
-
-coala is a fast growing and unique project which supports the diversity at FOSDEM. We actively support the free software by donating our freetime day after day. A stand at FOSDEM would provide us with the ability to demo coala, show our work and - most importantly - interact as well as get to know more of the FLOSS community around.
-
-## Relevant URLs:
-
-- http://coala.io/
-- https://github.com/coala/coala/
-
-## Number of tables:
-
-One
-
-## Special requirements:
-
-(Empty)
-
-# Talks
-
-Who wants to talk?
+Who wants to talk? - *everybody can and should!*
 
 Possible talk ideas, more welcome:
 
