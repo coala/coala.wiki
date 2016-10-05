@@ -12,6 +12,32 @@ TASKLIST
 - [ ] print business cards?
 - [ ] design flyers (@cw1, @sils1297)
 
+Participation:
+--------------
+
+Go ahead and apply if you want to [participate](https://fosdem.org/2017/news/2016-07-20-call-for-participation/) in Fosdem 2017! Please add your information below to ease organization and avoid duplicates.
+
+***
+
+- [ ] Main Track Talks (deadline: October 10th for first batch, October 31st for final batch)
+    - *feel free to apply; mention your name and topic below*
+
+***
+
+- [ ] Developer rooms ~~(deadline: September 9th)~~
+
+***
+
+- [x] Stands (deadline: 31. October)
+    - @fneu applies for a stand already
+
+***
+
+- [ ] Lightning talks (deadline: November 25th.)
+    - *feel free to apply; mention your name and topic below*
+
+***
+
 # Stand Application
 
 Project: coala
