@@ -40,6 +40,17 @@ Every year, thousands of developers of free and open source software from all ov
 
 **Location**: Pasadena, California
 
+# 17.05-25.05 2017 PyCon US
+
+**Location**: Portland, Oregon
+
+## CfP
+
+- Tutorial proposals — deadline is **30 November 2016**
+- Talk, Poster, and Education Summit proposals — deadline is **3 January 2017**
+
+See https://us.pycon.org/2017/speaking/
+
 # TODO
 
 - https://developers.google.com/google-test-automation-conference/2016/registration
