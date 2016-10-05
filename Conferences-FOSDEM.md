@@ -14,8 +14,9 @@ TASKLIST
 
 Participation:
 --------------
+**who's coming? Add yourself here:** @sils1297, @fneu
 
-Go ahead and apply if you want to participate in Fosdem 2017! Please add your information below to ease organization and avoid duplicates. Apply for all kind of talks [here](https://penta.fosdem.org/submission/FOSDEM17)
+Go ahead and apply for talks if you want to actively participate in Fosdem 2017! Please add your information below to ease organization and avoid duplicates. Apply for all kind of talks [here](https://penta.fosdem.org/submission/FOSDEM17)
 
 [More Info on the Fosdem call for participation](https://fosdem.org/2017/news/2016-07-20-call-for-participation/)
 
