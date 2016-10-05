@@ -54,3 +54,10 @@ One
 # Talks
 
 Who wants to talk?
+
+Possible talk ideas, more welcome:
+
+- Setting up Code Analysis (Talk/Lightning Talk/Workshop, 5 minutes to 3 hours)
+- What is coala? (Talk/Lightning Talk, 2.5 to 30 minutes)
+- Growing an Open Source Community (Talk/Lightning Talk, 5 to 45 minutes)
+- Contributing to Open Source (Talk/Workshop, 30 minutes to 7 hours)
