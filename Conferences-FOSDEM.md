@@ -61,3 +61,4 @@ Possible talk ideas, more welcome:
 - What is coala? (Talk/Lightning Talk, 2.5 to 30 minutes)
 - Growing an Open Source Community (Talk/Lightning Talk, 5 to 45 minutes)
 - Contributing to Open Source (Talk/Workshop, 30 minutes to 7 hours)
+- Any cool coala project you worked on
