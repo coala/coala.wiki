@@ -19,7 +19,7 @@ T-DOSE is a free and yearly event held in The Netherlands to promote use and dev
 
 Speakers are welcome to submit abstracts, until 30 September.
 
-# 04.02-05.02 2917 FOSDEM
+# 04.02-05.02 2017 FOSDEM
 
 
 FOSDEM is a free event for software developers to meet, share ideas and collaborate.
