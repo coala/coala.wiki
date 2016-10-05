@@ -15,7 +15,9 @@ TASKLIST
 Participation:
 --------------
 
-Go ahead and apply if you want to [participate](https://fosdem.org/2017/news/2016-07-20-call-for-participation/) in Fosdem 2017! Please add your information below to ease organization and avoid duplicates.
+Go ahead and apply if you want to participate in Fosdem 2017! Please add your information below to ease organization and avoid duplicates. Apply for all kind of talks [here](https://penta.fosdem.org/submission/FOSDEM17)
+
+[More Info on the Fosdem call for participation](https://fosdem.org/2017/news/2016-07-20-call-for-participation/)
 
 ***
 
