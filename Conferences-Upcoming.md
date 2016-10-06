@@ -48,6 +48,11 @@ Every year, thousands of developers of free and open source software from all ov
 
 **Participants**: @jayvdb (and three others from @Wikimedia-ID team)
 
+## CfP
+
+- December 20th, 2016: Deadline for submissions
+- January 18th, 2017: Notification of acceptance
+
 # 17.05-25.05 2017 PyCon US
 
 **Location**: Portland, Oregon
