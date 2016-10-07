@@ -85,6 +85,8 @@ it looks like you're missing a railing newline before the end of the file here. 
 ```
 Hey, this is your first contribution, right? Congrats and welcome to the coalaians! :)
 
+You can help us a lot by filling out http://coala.io/newform!
+
 Rultor will now automatically release your changes as a prerelease so users can experience the goodness of your changes right now.
 
 See also https://github.com/coala-analyzer/coala/wiki/coala-Steam-Offer btw.
