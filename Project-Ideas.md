@@ -10,13 +10,13 @@ You can contact all mentors and admins on our Gitter coala GSoC channel <https:/
 
 The following people will likely be administering GSoC in 2017:
 
-- [@sils1297](https://github.com/sils1297)
+- [@sils](https://github.com/sils)
 - [@fneu](https://github.com/fneu)
 - [@sims1253](https://github.com/sims1253)
 
 The following people will likely be mentoring GSoC in 2017:
 
-- [@sils1297](https://github.com/sils1297)
+- [@sils](https://github.com/sils)
 - [@fneu](https://github.com/fneu)
 - [@jayvdb](https://github.com/jayvdb)
 - [@udayan12167](https://github.com/Udayan12167)
@@ -66,7 +66,7 @@ There are a few things you should be aware of:
 
 ## Improve Diff Handling
 
-**Possible mentor(s)**: @sils1297, @jayvdb
+**Possible mentor(s)**: @sils, @jayvdb
 
 We want the bears to be able to submit multiple possible patches for one problem and patch generators for one problem. In the end, users should be able to choose between different patches (e.g. for different possible spelling corrections) and perform e.g. variable renamings (coala asks them for the new name and the generated function provided by the bear will generate a patch from that).
 
@@ -100,7 +100,7 @@ If you find this fun you'll be the one knowing this component best and will get 
 
 ## Extend linter integration
 
-**Possible mentor(s)**: @sils1297, @AbdealiJK, @Makman2, @fneu, @jayvdb
+**Possible mentor(s)**: @sils, @AbdealiJK, @Makman2, @fneu, @jayvdb
 
 A very easy way to cover a broad spectrum of analysis routines is wrapping linters into coala. Currently we have a `Lint` class which simplifies this integration. Based on this class, a large selection of linters can be implemented rapidly. A tutorial on writing linter bears is available at <http://coala.readthedocs.org/en/latest/Users/Tutorials/Linter_Bears.html>.
 
@@ -116,7 +116,7 @@ Upstream contributions to linters are encouranged, e.g. to add auto fixing abili
 
 ## Debugging and profiling bears
 
-**Possible mentor(s)**: @sils1297, @Makman2, @Udayan12167
+**Possible mentor(s)**: @sils, @Makman2, @Udayan12167
 
 If someone writes a bear he/she needs to test it and comes likely to the step where debugging is needed.
 In this project the participant shall develop a system to easily step into the analysis code (likely
@@ -136,7 +136,7 @@ On this way it would be useful retrieving profiling information while debugging/
 
 ## coala and GNOME Builder
 
-**Possible mentor(s)**: @AbdealiJK, @sils1297 (co mentored by Christian Hergert from GNOME)
+**Possible mentor(s)**: @AbdealiJK, @sils (co mentored by Christian Hergert from GNOME)
 
 coala has plugins for gedit, sublime and atom. We'd like to extend this selection. One important thing is the GNOME builder integration that has to be and can be done properly (with settings via some UI, there's an API for that.) This project might be done in cooperation with GNOME and result in a better plugin API for GNOME Builder in which case it will be co mentored by the creator of Builder.
 
@@ -150,7 +150,7 @@ coala has plugins for gedit, sublime and atom. We'd like to extend this selectio
 
 ## coala and Kate/KDevelop/KWrite
 
-**Possible mentor(s)**: @AbdealiJK, @sils1297, @fneu
+**Possible mentor(s)**: @AbdealiJK, @sils, @fneu
 
 coala has plugins for gedit, sublime and atom. We'd like to extend this selection. One important thing is the Kate and KDevelop integration that has to be and can be done properly (with settings via some UI). This project might be done in cooperation with KDE. It's majorly meant for developers who currently use KDevelop and KDE based editors to get the capabilities of coala easily!
 
@@ -164,7 +164,7 @@ coala has plugins for gedit, sublime and atom. We'd like to extend this selectio
 
 ## Better editor support
 
-**Possible mentor(s)**: @AbdealiJK, @sils1297
+**Possible mentor(s)**: @AbdealiJK, @sils
 
 This project would need to implement several plugins for several editors. Ideally that list should include vim, emacs, IntelliJ/PyCharm, Notepad++, and many more. Part of this project would be coming up with an efficient strategy to make sure all plugins are tested and maintained properly.
 
@@ -188,7 +188,7 @@ Developers are lazy. Hence, we need to be able to provide coala to them right in
 
 ## coala Website
 
-**Possible mentor(s)**: @AbdealiJK, @sils1297
+**Possible mentor(s)**: @AbdealiJK, @sils
 
 This project involved design skills and front-end programming knowledge. It involves creating a website for coala. First phase would involve ideating on a good design. Once the design is set we would decide on
 which frameworks to use and implement the design. We have a brainstormed overview of the website and it's structure available at <https://etherpad.gnome.org/p/coala-website>.
@@ -210,3 +210,4 @@ There is more to software quality than linters passing. A wide variety of design
 
 The goal of this project proposal should be to implement a variety of software metrics for the most important languages, or even language agnostic if possible. A concept for handling and display of software metrics in coala can be part of the proposal.
 
+**Difficulty**: Medium
