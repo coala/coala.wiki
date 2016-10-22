@@ -191,7 +191,7 @@ Developers are lazy. Hence, we need to be able to provide coala to them right in
 **Possible mentor(s)**: @AbdealiJK, @sils
 
 This project involved design skills and front-end programming knowledge. It involves creating a website for coala. First phase would involve ideating on a good design. Once the design is set we would decide on
-which frameworks to use and implement the design. We have a brainstormed overview of the website and it's structure available at <https://etherpad.gnome.org/p/coala-website>.
+which frameworks to use and implement the design. We have a brainstormed overview of the website and it's structure available at <https://app.moqups.com/coala/YLGaMKWoDy/view/>.
 
 Languages: Core frontend languages - HTML, CSS, JS (Maybe coffeescript, Angular and Less also -
 but we're flexible about this.)
