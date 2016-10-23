@@ -253,25 +253,31 @@ But honestly: we have no idea how many users are out there.
     for more than five years, you need only to list such inactive
     contributors if they made substantial contributions.
 
-- Lasse Schuirmann
-- Fabian Neuschmidt
-- Udayan Tandon
-- AbdealiJK
-- Mischa Krüger
-- Max Scholz
-- Sanket Dasgupta
-- Karan Sharma
-- Sudheesh Singanamalla
-- Sheikh Araf
-- Attila
-- Adhityaa Chandrasekar
-- Abhay Raizada
-- Tushar
-- Alexandros Dimos
-- Zatreanu Adrian-Gabriel
-- Bence Nagy
-- Ngoulla Asnel Christian
-- Simone Esposito
+# Lasse Schuirmann
+
+Mail: lasse.schuirmann@gmail.com, lasse@gitmate.io, lasse@coala.io
+Affiliations: gitmate.io (Founder, company not registered yet)
+Affiliations: viperdev.io (Freelancer)
+Range: From the beginning until now.
+
+# Fabian Neuschmidt
+# Udayan Tandon
+# AbdealiJK
+# Mischa Krüger
+# Max Scholz
+# Sanket Dasgupta
+# Karan Sharma
+# Sudheesh Singanamalla
+# Sheikh Araf
+# Attila
+# Adhityaa Chandrasekar
+# Abhay Raizada
+# Tushar
+# Alexandros Dimos
+# Zatreanu Adrian-Gabriel
+# Bence Nagy
+# Ngoulla Asnel Christian
+# Simone Esposito
 
 *** Please include any other pertinent information not given above that
     you feel we should review with your application.
