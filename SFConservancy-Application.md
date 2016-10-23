@@ -178,16 +178,45 @@ policies. This hasn't been implemented yet.
     services of the software for users) to your user base?  If so, how do
     you structure (or seek to structure) this work?
 
+We have a number of freelancers willing to offer such services. There has
+been no concrete demand yet on our challenges but Lasse Schuirmann has
+helped some of his clients setting up coala as part of unrelated contracts.
+
+There has been a minimal discussion at
+https://github.com/coala/engagement/issues/30.
+
 *** Is anyone in the project currently offering a Software as a Service
     system based on project?  If so, how is that offering governed,
     coordinated and is the software that runs the service made fully
     available to your users?
+
+Yes, gitmate.io offers a SaaS solution based on coala. It is currently a
+private service, run by Lasse Schuirmann on personal servers more or less
+just to aid the coala project development. Technically it currently uses
+the https://gitlab.com/gitmate/coala-incremental docker image to run coala
+with no downstream changes.
+
+This version of GitMate is proprietary and not made available to its
+users.
+
+The following version of GitMate is currently developed under MIT at
+https://gitlab.com/gitmate/gitmate-2/.
 
 *** If your project runs on Linux-based systems, please list all the
     distributions that include your project, and what "repository area"
     the package appears in.  If you aren't packaged for any major
     distributions, please tell us why you believe your project hasn't been
     packaged yet.
+
+The core coala framework still undergoes exciting changes. We deploy a new
+"nightly" version upon every merge for our users. We have not attempted to
+get anything packaged yet although users and packagers have asked for it
+because we feel that at the current pace it's vital that our users get the
+newest version fast. They can do that when installing our PyPI package.
+
+We plan on packaging coala after implementing cEPs 2 to 5 (see
+https://github.com/coala/cEPs/) and declaring the API stable. This would
+be the first 1.0 release of the coala package suite.
 
 *** Does your project have any existing for-profit or non-profit
     affiliations, funding relationships, or other agreements between the
@@ -201,9 +230,16 @@ policies. This hasn't been implemented yet.
     lead you to believe your userbase is of a particular size (e.g., post
     counts to your user mailing list)?
 
-Our main repository has over 700 Github Stars. And according to
-[pypi-ranking.info](http://pypi-ranking.info/module/coala), coala
-has been downloaded 111,387 times.
+Our main repository has over 700 Github Stars. There are PyPI download
+statistics but they are useless and not realistic at all. We know that a
+few companies are using it for sure and we start meeting unknown people
+that already know us through the project so we suspect that the number
+of users isn't super low.
+
+We expect our main users to be Pythonists as we are very present at
+Python conferences around the world.
+
+But honestly: we have no idea how many users are out there.
 
 *** Please list the names, email addresses, and affiliations (e.g.,
     employer) of key developers and major contributors.  Include both
