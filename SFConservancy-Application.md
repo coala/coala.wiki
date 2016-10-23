@@ -10,6 +10,8 @@ Conservancy Application Questions:
     pending with any other non-profit homes?  What do you see as the pros
     and cons of the various organizations you've applied to?
 
+So far not. We know of TODO
+
 *** Please give a detailed description of the project.
 
 coala provides a unified command-line interface for linting and fixing all
@@ -47,6 +49,9 @@ Code plans:
 
 - https://github.com/coala/cEPs/blob/master/cEP-0002.md
 - https://github.com/coala/cEPs/blob/master/cEP-0005.md
+
+Concrete projects are usually written down in our issue trackers and at
+https://coala.io/projects.
 
 *** Please give us the main link to the projects primary website.
 
@@ -88,6 +93,9 @@ However we only receive donations of some cents every week.
 We expect that funding via companies is more likely to be efficient. More and
 more companies are starting to use the project and could be willing to support
 us.
+
+Actually Lasse Schuirmann did put out some bounties on bountysource, see
+https://www.bountysource.com/teams/coala.
 
 *** Going forward, once inside Conservancy, how do you expect to spend funds
     that you raise?  What types of activity do you want to ask Conservancy to
