@@ -141,6 +141,28 @@ No.
     to include information on any forks or other disputes that have
     occurred in the community.
 
+The original codechecker started in 2013, when Fabian Neuschmidt didn't want
+to help Lasse Schuirmann to write an operating system kernel - instead the
+first set of code analysis routines was born. The code was rewritten
+completely twice since then. The first big contributor was Mischa Krüger, a
+student from the Hamburg Technical University.
+
+In 2015 we took our very first two Google Summer of Code Students who are
+still developing with us today.
+
+In 2016, we started going on conferences, participated in hackathons and took
+on 8 Google Summer of Code students. As a result of our globally increasing
+presence, especially in the python environment, our community grew quite
+fast and to date we believe that over 200 different people contributed to our
+repositories.
+
+There have been no noticable unsettled disputes or any forks without the
+intention of making Pull Requests on GitHub to our knowledge.
+
+Consider taking a look at our statistics at OpenHub, which include
+contributions from most of our repositories (however it updates quite
+rarely): https://www.openhub.net/p/coala/contributors/summary
+
 *** Please explain how your project is governed.  Who makes the decisions
     in the project?  How do you resolve disputes, particularly about
     non-code issues?
