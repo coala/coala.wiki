@@ -281,4 +281,8 @@ Range: From the beginning until now.
 
 *** Please include any other pertinent information not given above that
     you feel we should review with your application.
+
+We are currently being sponsored by AppVeyor (we get better build machines
+for our CI) and DigitalOcean (500$ credits that we use to power coala.io,
+valid for one year.)
 ```
