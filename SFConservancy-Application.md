@@ -264,7 +264,7 @@ Range: From the beginning until now.
 # Udayan Tandon
 # AbdealiJK
 # Mischa Krüger
-# Max Scholz
+# Maximilian Scholz
 # Sanket Dasgupta
 # Karan Sharma
 # Sudheesh Singanamalla
