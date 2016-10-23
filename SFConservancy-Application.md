@@ -274,7 +274,11 @@ Range: From the beginning until now.
 # Abhay Raizada
 # Tushar
 # Alexandros Dimos
-# Zatreanu Adrian-Gabriel
+# Adrian-Gabriel Zatreanu
+
+Mail: adrianzatreanu1@gmail.com
+Range: From February '16 until now.
+
 # Bence Nagy
 # Ngoulla Asnel Christian
 # Simone Esposito
