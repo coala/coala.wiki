@@ -55,20 +55,39 @@ http://coala.io
 *** Please give us a URL to a code repository we can clone and/or
     checkout.
 
-```
-
 https://github.com/coala/coala.git
 
-```
+Please note that we have a lot more repositories at
+
+- https://github.com/coala/
+- https://gitlab.com/coala
 
 *** Have you ever had funds held by the project, or by any individual on
     behalf of the project?  How and for what did you spend those funds?
     Are there funds remaining?  If so, who is holding them now?
 
+So far the project has received inofficial cash donations at conferences.
+Lasse Schuirmann has usually spent more money on project advertisement, like
+shirts and flyers, than the donations received.
+
+We have received an award for our code quality and Lasse Schuirmann will
+receive 2048$ on behalf of the project.
+
 *** Do you have any ongoing fundraising programs for your project?  How do
     they operate, and how much funding is brought in through these mechanisms
     currently?  Where do you expect most of your donor base to be
     geographically?
+
+We have attempted to register on some donation platforms:
+
+- https://liberapay.com/coala/
+- https://gratipay.com/coala/
+
+However we only receive donations of some cents every week.
+
+We expect that funding via companies is more likely to be efficient. More and
+more companies are starting to use the project and could be willing to support
+us.
 
 *** Going forward, once inside Conservancy, how do you expect to spend funds
     that you raise?  What types of activity do you want to ask Conservancy to
@@ -81,29 +100,33 @@ https://github.com/coala/coala.git
 
 *** Does your project owe funds to anyone?
 
+No.
+
 *** Who currently holds your projects' trademarks, if any?  When was your
     projects' name first used, and who used it?
+
+The name was "invented" initially by Fabian Neuschmidt and was used first
+on our GitHub page.
 
 *** Does you project have a logo?  If so, who drew it, when did they draw
     it, where is it displayed and what is its license?
 
-```
-
-![coala](https://avatars2.githubusercontent.com/coala-analyzer)
-
 Link: https://avatars2.githubusercontent.com/coala-analyzer
 
-TODO: Not sure who drew this, Fabian maybe? Not sure about the license either.
-
-```
+The logo was made by Fabian Neuschmidt and is in the coala/artwork repository
+under CC0.
 
 *** Are you aware of anyone in your project, individual or company,
     holding a patent in any jurisdiction that are in any way related to
     your project?
 
+No.
+
 *** Has your project ever had legal trouble, been involved in legal
     proceedings or received a letter accusing your project of patent,
     copyright, trademark or other types of infringement?
+
+No.
 
 *** Please give a brief history of the project, focusing on how the
     community developed and the general health of the community.  Be sure
@@ -113,6 +136,12 @@ TODO: Not sure who drew this, Fabian maybe? Not sure about the license either.
 *** Please explain how your project is governed.  Who makes the decisions
     in the project?  How do you resolve disputes, particularly about
     non-code issues?
+
+See https://github.com/coala/cEPs/blob/master/cEP-0001.md for general decision
+making.
+
+See also, https://github.com/coala/cEPs/blob/master/cEP-0003.md for team
+policies. This hasn't been implemented yet.
 
 *** Does your project currently offer, or wish to offer any consulting or
     training services (such as deployment, administration or other such
@@ -142,13 +171,9 @@ TODO: Not sure who drew this, Fabian maybe? Not sure about the license either.
     lead you to believe your userbase is of a particular size (e.g., post
     counts to your user mailing list)?
 
-```
-
-Our main repository has over 600 Github Stars. And according to
+Our main repository has over 700 Github Stars. And according to
 [pypi-ranking.info](http://pypi-ranking.info/module/coala), coala
 has been downloaded 111,387 times.
-
-```
 
 *** Please list the names, email addresses, and affiliations (e.g.,
     employer) of key developers and major contributors.  Include both
@@ -161,8 +186,6 @@ has been downloaded 111,387 times.
     contributors.  If you project has contributors who have been inactive
     for more than five years, you need only to list such inactive
     contributors if they made substantial contributions.
-
-```
 
 - Lasse Schuirmann
 - Fabian Neuschmidt
@@ -183,8 +206,6 @@ has been downloaded 111,387 times.
 - Bence Nagy
 - Ngoulla Asnel Christian
 - Simone Esposito
-
-```
 
 *** Please include any other pertinent information not given above that
     you feel we should review with your application.
