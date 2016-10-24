@@ -279,6 +279,10 @@ Range: From the beginning until now.
 
 # Mischa Krüger
 
+makmanx64@gmail.com 
+Affiliation: Mesosphere (Intern)
+Range: From beginning until now.
+
 # Maximilian Scholz
 
 # Sanket Dasgupta
