@@ -254,6 +254,9 @@ But honestly: we have no idea how many users are out there.
     for more than five years, you need only to list such inactive
     contributors if they made substantial contributions.
 
+A summary including non members is available at openhub:
+https://www.openhub.net/p/coala/contributors/summary.
+
 # Lasse Schuirmann
 
 Mail: lasse.schuirmann@gmail.com, lasse@gitmate.io, lasse@coala.io
