@@ -300,6 +300,9 @@ Range: From February '16 until now.
 
 # Ngoulla Asnel Christian
 
+Mail: ngoullasob@gmail.com
+Range: From May '20 until now.
+
 # Simone Esposito
 
 *** Please include any other pertinent information not given above that
