@@ -103,6 +103,13 @@ https://www.bountysource.com/teams/coala.
     take on your behalf?  Where geographically do you want those activities
     to take place?
 
+We need money for:
+
+- hosting our website (when our sponsorship for that is gone)
+- printing shirts, flyers and other conference things
+- funding travel of community members
+- funding development
+
 *** Is your project able and willing to participate in fundraising
     campaigns with Conservancy on an annual or perhaps more frequent
     basis?
