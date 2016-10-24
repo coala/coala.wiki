@@ -299,6 +299,11 @@ Range: From the beginning until now.
 
 # Alexandros Dimos
 
+# Alexandru-Sorin Maxim
+
+Mail: alexandrus.maxim@gmail.com
+Range: From August 2016 until now.
+
 # Adrian-Gabriel Zatreanu
 
 Mail: adrianzatreanu1@gmail.com
