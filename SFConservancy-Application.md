@@ -10,7 +10,8 @@ Conservancy Application Questions:
     pending with any other non-profit homes?  What do you see as the pros
     and cons of the various organizations you've applied to?
 
-So far not. We know of TODO
+So far not. We know of https://publicsoftware.eu/ but don't have any
+contact to them yet.
 
 *** Please give a detailed description of the project.
 
