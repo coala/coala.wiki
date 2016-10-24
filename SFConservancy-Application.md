@@ -297,6 +297,9 @@ Range: From beginning until now.
 
 # Adhityaa Chandrasekar
 
+Mail: c.adhityaa@gmail.com
+Range: From February 2016 until now.
+
 # Abhay Raizada
 
 # Tushar
