@@ -275,6 +275,7 @@ Range: From the beginning until now.
 # Tushar
 # Alexandros Dimos
 # Adrian-Gabriel Zatreanu
+# John Vandenberg
 
 Mail: adrianzatreanu1@gmail.com
 Range: From February '16 until now.
