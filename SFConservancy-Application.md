@@ -261,27 +261,44 @@ Affiliations: viperdev.io (Freelancer)
 Range: From the beginning until now.
 
 # Fabian Neuschmidt
+
 # Udayan Tandon
+
 # AbdealiJK
+
 # Mischa Krüger
+
 # Maximilian Scholz
+
 # Sanket Dasgupta
+
 # Karan Sharma
+
 # Sudheesh Singanamalla
+
 # Sheikh Araf
+
 # Attila
+
 # Adhityaa Chandrasekar
+
 # Abhay Raizada
+
 # Tushar
+
 # Alexandros Dimos
+
 # Adrian-Gabriel Zatreanu
-# John Vandenberg
 
 Mail: adrianzatreanu1@gmail.com
 Range: From February '16 until now.
 
+# John Vandenberg
+
 # Bence Nagy
+
 # Ngoulla Asnel Christian
+
 # Simone Esposito
 
 *** Please include any other pertinent information not given above that
