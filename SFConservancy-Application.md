@@ -304,7 +304,11 @@ Range: From the beginning until now.
 Mail: adrianzatreanu1@gmail.com
 Range: From February 2016 until now.
 
-# John Vandenberg
+# John Vandenbeng
+
+Mail: jayvdb@gmail.com
+Affiliations: Wikimedia Indonesia
+Range: From the September 2016 until now.
 
 # Bence Nagy
 
