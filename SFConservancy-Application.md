@@ -292,7 +292,7 @@ Range: From the beginning until now.
 # Adrian-Gabriel Zatreanu
 
 Mail: adrianzatreanu1@gmail.com
-Range: From February '16 until now.
+Range: From February 2016 until now.
 
 # John Vandenberg
 
@@ -301,7 +301,7 @@ Range: From February '16 until now.
 # Ngoulla Asnel Christian
 
 Mail: ngoullasob@gmail.com
-Range: From May '20 until now.
+Range: From May 2016 until now.
 
 # Simone Esposito
 
