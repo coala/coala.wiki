@@ -273,6 +273,10 @@ Range: From the beginning until now.
 
 # Fabian Neuschmidt
 
+Mail: fabian@neuschmidt.de
+Affiliations: gitmate.io (founder, company not registered yet)
+Range: From the start (2013) until now.
+
 # Udayan Tandon
 
 # AbdealiJK
