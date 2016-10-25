@@ -293,6 +293,8 @@ Mail: m.scholz@coala.io, max.scholz@mailbox.org
 Range: From April 2015 until now.
 
 # Sanket Dasgupta
+Mail: sanketdg@coala.io, sanketdasgupta@gmail.com
+Range: From February 2016 until now
 
 # Karan Sharma
 
