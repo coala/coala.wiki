@@ -285,6 +285,9 @@ Range: From beginning until now.
 
 # Maximilian Scholz
 
+Mail: m.scholz@coala.io, max.scholz@mailbox.org
+Range: From April 2015 until now.
+
 # Sanket Dasgupta
 
 # Karan Sharma
