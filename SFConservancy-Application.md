@@ -338,13 +338,13 @@ Range: From February 2016 until now.
 
 Mail: jayvdb@gmail.com
 Affiliations: Wikimedia Indonesia
-Range: From the September 2016 until now.
+Range: From September 2016 until now.
 
 # Bence Nagy
 
 Mail: bence@underyx.me
 Affiliations: Kiwi.com
-Range: From the September 2016 until now.
+Range: From September 2016 until now.
 
 # Ngoulla Asnel Christian
 
