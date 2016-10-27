@@ -5,13 +5,18 @@ Conservancy Application Questions:
     benefits do you expect to take advantage of immediately and within a
     few years?
 
+We anticipate that legal issues may grow in the future. We're slowly
+getting contact with potential sponsors and here and there money joins
+the game. We hope that we can do some fundraising for some important
+technical projects on our roadmap.
+
 *** Conservancy does encourage projects to apply to multiple non-profit
     homes to find the best fit.  Does your project have an application
     pending with any other non-profit homes?  What do you see as the pros
     and cons of the various organizations you've applied to?
 
 So far not. We know of https://publicsoftware.eu/ but don't have any
-contact to them yet.
+contact to them yet. The website looks rather WIP.
 
 *** Please give a detailed description of the project.
 
@@ -51,8 +56,8 @@ Code plans:
 - https://github.com/coala/cEPs/blob/master/cEP-0002.md
 - https://github.com/coala/cEPs/blob/master/cEP-0005.md
 
-Concrete projects are usually written down in our issue trackers and at
-https://coala.io/projects.
+Smaller projects are usually written down in our issue trackers and at
+https://coala.io/projects. The cEPs are the next big thing.
 
 *** Please give us the main link to the projects primary website.
 
@@ -77,7 +82,10 @@ Lasse Schuirmann has usually spent more money on project advertisement, like
 shirts and flyers, than the donations received.
 
 We have received an award for our code quality and Lasse Schuirmann will
-receive 2048$ on behalf of the project.
+receive 2048$ for that. Legally, we believe it is his money but intended
+to the project. The individual giving the sponsorship wasn't very keen on
+controlling where it goes and we have not decided to which bank account
+this should go yet.
 
 *** Do you have any ongoing fundraising programs for your project?  How do
     they operate, and how much funding is brought in through these mechanisms
@@ -95,7 +103,7 @@ We expect that funding via companies is more likely to be efficient. More and
 more companies are starting to use the project and could be willing to support
 us.
 
-Actually Lasse Schuirmann did put out some bounties on bountysource, see
+Also, Lasse Schuirmann did put out some bounties on bountysource, see
 https://www.bountysource.com/teams/coala.
 
 *** Going forward, once inside Conservancy, how do you expect to spend funds
@@ -113,6 +121,8 @@ We need money for:
 *** Is your project able and willing to participate in fundraising
     campaigns with Conservancy on an annual or perhaps more frequent
     basis?
+
+Yes.
 
 *** Does your project owe funds to anyone?
 
