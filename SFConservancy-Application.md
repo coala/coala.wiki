@@ -342,6 +342,10 @@ Range: From the September 2016 until now.
 
 # Bence Nagy
 
+Mail: bence@underyx.me
+Affiliations: Kiwi.com
+Range: From the September 2016 until now.
+
 # Ngoulla Asnel Christian
 
 Mail: ngoullasob@gmail.com
