@@ -20,8 +20,8 @@ contact to them yet. The website looks rather WIP.
 
 *** Please give a detailed description of the project.
 
-coala provides a unified command-line interface for linting and fixing all
-your code, regardless of the programming languages you use.
+coala provides a unified command-line and editor plugin interface for linting
+and fixing all your code, regardless of the programming languages you use.
 
 With coala, users can create rules and standards to be followed in the
 source code. coala has an user-friendly interface that is completely
