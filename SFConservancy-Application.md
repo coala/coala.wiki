@@ -319,6 +319,9 @@ Range: From February 2016 until now.
 
 # Tushar
 
+Mail: tushar.rishav@gmail.com
+Range: February 2016 - August 2016
+
 # Alexandros Dimos
 
 # Alexandru-Sorin Maxim
