@@ -350,6 +350,9 @@ Range: From February 2016 until now.
 
 # Abhay Raizada
 
+Mail: toabhayraizada@gmail.com
+Range: From January 2016 until now
+
 # Tushar
 
 Mail: tushar.rishav@gmail.com
