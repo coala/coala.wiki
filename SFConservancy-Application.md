@@ -311,6 +311,10 @@ Range: From the February 2015 until now.
 
 # AbdealiJK
 
+Mail: abdealikothari@gmail.com
+Range: from Feb 2015 till no (But a little on and off)
+Affiliation: American Express
+
 # Mischa Krüger
 
 makmanx64@gmail.com 
