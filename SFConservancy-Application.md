@@ -351,6 +351,9 @@ Range: February 2016 - August 2016
 
 # Alexandros Dimos
 
+Mail: alexandros.dimos.95@gmail.com
+Range: February 2016 - September 2016
+
 # Alexandru-Sorin Maxim
 
 Mail: alexandrus.maxim@gmail.com
