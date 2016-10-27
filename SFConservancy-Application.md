@@ -244,6 +244,23 @@ be the first 1.0 release of the coala package suite.
     affiliations and relationships, or potential affiliations that you
     plan to create should be included.
 
+coala has done a GSoC under the umbrella of GNOME in 2015 and under the
+PSF in 2016.
+
+We have received some financial assistance from EuroPython so we could
+attend the EuroPython in 2016.
+
+We are currently being sponsored by AppVeyor (we get better build machines
+for our CI) and DigitalOcean (500$ credits that we use to power coala.io,
+valid for one year.)
+
+We have participated in Hackathons like the Hacktoberfest and the
+hackerearth open source hackathon [0].
+
+We have no contracts with any sponsors.
+
+[0] https://www.hackerearth.com/sprints/open-source-india-hacks-2016/
+
 *** Approximately how many users does your project have, and what items
     lead you to believe your userbase is of a particular size (e.g., post
     counts to your user mailing list)?
@@ -369,8 +386,4 @@ Range: From September 2016 until now.
 
 *** Please include any other pertinent information not given above that
     you feel we should review with your application.
-
-We are currently being sponsored by AppVeyor (we get better build machines
-for our CI) and DigitalOcean (500$ credits that we use to power coala.io,
-valid for one year.)
 ```
