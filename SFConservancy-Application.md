@@ -355,7 +355,7 @@ Range: From May 2016 until now.
 
 Mail: chaufnet@gmail.com
 Affiliations: Kiwi.com
-Range: From the September 2016 until now.
+Range: From September 2016 until now.
 
 *** Please include any other pertinent information not given above that
     you feel we should review with your application.
