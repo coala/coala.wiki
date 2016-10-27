@@ -137,7 +137,7 @@ on our GitHub page.
 *** Does you project have a logo?  If so, who drew it, when did they draw
     it, where is it displayed and what is its license?
 
-Link: https://avatars2.githubusercontent.com/coala-analyzer
+Link: https://avatars2.githubusercontent.com/coala
 
 The logo was made by Fabian Neuschmidt and is in the coala/artwork repository
 under CC0.
