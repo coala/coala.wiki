@@ -6,7 +6,7 @@ Conservancy Application Questions:
     few years?
 
 We anticipate that legal issues may grow in the future. We're slowly
-getting contact with potential sponsors and here and there money joins
+getting in contact with potential sponsors and here and there money joins
 the game. We hope that we can do some fundraising for some important
 technical projects on our roadmap.
 
@@ -77,7 +77,7 @@ Please note that we have a lot more repositories at
     behalf of the project?  How and for what did you spend those funds?
     Are there funds remaining?  If so, who is holding them now?
 
-So far the project has received inofficial cash donations at conferences.
+So far the project has received unofficial cash donations at conferences.
 Lasse Schuirmann has usually spent more money on project advertisement, like
 shirts and flyers, than the donations received.
 
