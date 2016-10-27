@@ -8,7 +8,9 @@ Conservancy Application Questions:
 We anticipate that legal issues may grow in the future. We're slowly
 getting in contact with potential sponsors and here and there money joins
 the game. We hope that we can do some fundraising for some important
-technical projects on our roadmap.
+technical projects on our roadmap. Also we might be an own Google Summer
+of Code organization this year and we guess it'll be simpler to manage
+the money transfer in this concrete case with you.
 
 *** Conservancy does encourage projects to apply to multiple non-profit
     homes to find the best fit.  Does your project have an application
