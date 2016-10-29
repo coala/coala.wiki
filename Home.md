@@ -29,4 +29,4 @@ A list of all
 available bears can be found [here] (https://github.com/coala-analyzer/coala-bears/wiki/Available-bears)
 and all supported languages [here] (https://github.com/coala-analyzer/coala-bears/wiki/Supported-languages).
 
-Newcomers can get started [here] (http://coala.readthedocs.io/en/latest/Getting_Involved/Newcomers.html).
+Newcomers can get started [here] (http://coala.readthedocs.io/en/latest/Developers/Newcomers_Guide.html).
