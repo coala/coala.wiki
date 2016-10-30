@@ -5,7 +5,7 @@
 ```
 Hey,
 
-we use some bug prediction in coala which relies on the `Fixes` keyword in commit messages. To get good results from that we need to use `Closes` for normal issues instead of `Fixes` which should only be used for real bugs. (See also [the commit message docs](http://coala.io/commit).)
+We use some bug prediction in coala which relies on the `Fixes` keyword in commit messages. To get good results from that we need to use `Closes` for normal issues instead of `Fixes` which should only be used for real bugs. (See also [the commit message docs](http://coala.io/commit).)
 
 To change your message you just use `git commit --amend` and then `git push --force` the new commit to replace the old one.
 
@@ -19,7 +19,7 @@ Cheers!
 ```
 Hi,
 
-it seems that your commit message doesn't contain enough information. Don't worry, most people don't know about good commit messages when they join us, including very experienced developers :) Standards vary from project to project.
+It seems that your commit message doesn't contain enough information. Don't worry, most people don't know about good commit messages when they join us, including very experienced developers :) Standards vary from project to project.
 
 The most important part is the first line of your commit message - maintainers will use it to read through a large number of commits and thus it's important that it's short but most importantly concise. I'd heartily recommend reading http://coala.io/commit !
 
@@ -34,7 +34,7 @@ Cheers!
 
     Hi,
 
-    it looks like your PR is out of date and needs a rebase. [This page](http://coala.io/git) may help you to get started on this. (*Do not press the update branch button. It's evil.*)
+    It looks like your PR is out of date and needs a rebase. [This page](http://coala.io/git) may help you to get started on this. (*Do not press the update branch button. It's evil.*)
 
     We also have a quick video tutorial on how to rebase: [https://asciinema.org/a/78683](https://asciinema.org/a/78683). That should help you understand the basics of how it works and what you should be doing.
 
@@ -69,7 +69,7 @@ Cheers!
 ```
 Hi,
 
-do you need help figuring this out? We're all happy to help you on [our gitter channel](https://coala.io/chat), just drop by and ask us anything :)
+Do you need help figuring this out? We're all happy to help you on [our gitter channel](https://coala.io/chat), just drop by and ask us anything :)
 ```
 
 ## Missing Newline Before EOF
@@ -77,7 +77,7 @@ do you need help figuring this out? We're all happy to help you on [our gitter c
 ```
 Hi,
 
-it looks like you're missing a railing newline before the end of the file here. [This article](http://stackoverflow.com/a/5813359/3212182) has more information about this issue.
+It looks like you're missing a railing newline before the end of the file here. [This article](http://stackoverflow.com/a/5813359/3212182) has more information about this issue.
 ```
 
 ## First Contribution
@@ -97,7 +97,7 @@ See also https://github.com/coala-analyzer/coala/wiki/coala-Steam-Offer btw.
 ```
 Hey,
 
-you have done two newcomer issues and it seems you're well acquainted with the workflow! That's awesome :)
+You have done two newcomer issues and it seems you're well acquainted with the workflow! That's awesome :)
 
 We recommend to not do newcomer issues anymore because they take us more time to file than to fix them - let other newcomers can have a few as well. The next level for you are the [low difficulty issues](http://tinyurl.com/coala-low) - you can now dive into whatever you want. Let us know if you need help or have any special interests - there's a lot of stuff going on and usually interests can be met :)
 
