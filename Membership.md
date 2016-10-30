@@ -32,7 +32,7 @@ You can login at <http://mail.coala.io/>.
 # Misc
 
 We'd love it if you look at
-[Pending Pull Requests on GitHub](https://github.com/pulls?utf8=%E2%9C%93&q=is%3Aopen+is%3Apr+user%3Acoala-analyzer+label%3A%22process%2Fpending+review%22) and [Pending Pull Requests on GitLab](https://gitlab.com/groups/coala/merge_requests) from time to time :).
+[Pending Pull Requests on GitHub](https://github.com/pulls?utf8=%E2%9C%93&q=is%3Aopen+is%3Apr+user%3Acoala+label%3A%22process%2Fpending+review%22) and [Pending Pull Requests on GitLab](https://gitlab.com/groups/coala/merge_requests) from time to time :).
 
 # Userscript to unsubscribe from repos on access grant
 
