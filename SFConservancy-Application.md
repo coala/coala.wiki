@@ -314,7 +314,7 @@ Range: From the February 2015 until now.
 # AbdealiJK
 
 Mail: abdealikothari@gmail.com
-Range: from Feb 2015 till no (But a little on and off)
+Range: from Feb 2015 till now (But a little on and off)
 Affiliation: American Express
 
 # Mischa Krüger
@@ -335,6 +335,9 @@ Range: From February 2016 until now
 # Karan Sharma
 
 # Sudheesh Singanamalla
+Mail: sudheesh1995@outlook.com, sudheesh95@gmail.com
+Range: From February 2016 until now (A little on and off)
+Affiliations: Microsoft, FOSSASIA
 
 # Sheikh Araf
 
