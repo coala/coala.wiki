@@ -11,6 +11,7 @@ TASKLIST
 - [ ] print shirts
 - [ ] print business cards?
 - [ ] design flyers (@cw1, @sils1297)
+- [ ] Print stickers!
 
 Participation:
 --------------
