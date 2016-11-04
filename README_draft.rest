@@ -1,33 +1,17 @@
 - `Metadata <docs/Metadata>`_ ``Metadata``
 
-  This describes any aspect that is related to metadata that is not inside your source code.
+    - `CommitMessage <docs/Metadata/CommitMessage>`_ ``Metadata.CommitMessage``
 
-  - `CommitMessage <docs/Metadata/CommitMessage>`_ ``Metadata.CommitMessage``
+        - `Shortlog <docs/Metadata/CommitMessage/Shortlog>`_ ``Metadata.CommitMessage.Shortlog``
 
-    Your commit message is important documentation associated with your source code. It can help you to identify bugs (e.g. through `git bisect`) or find missing information about unknown source code (through `git blame`).  Commit messages are also sometimes used to generate - or write manually - release notes.
+            - `FirstCharacter <docs/Metadata/CommitMessage/Shortlog/FirstCharacter>`_ ``Metadata.CommitMessage.Shortlog.FirstCharacter``
 
-    - `Shortlog <docs/Metadata/CommitMessage/Shortlog>`_ ``Metadata.CommitMessage.Shortlog``
+              - `ColonExistence <docs/Metadata/CommitMessage/Shortlog/ColonExistence>`_ ``Metadata.CommitMessage.Shortlog.ColonExistence``
 
-      Your commit shortlog is the first line of your commit message. It is the most crucial part and summarizes the change in the shortest possible manner.
+              - `TrailingPeriod <docs/Metadata/CommitMessage/Shortlog/TrailingPeriod>`_ ``Metadata.CommitMessage.Shortlog.TrailingPeriod``
 
-      - `Tense <docs/Metadata/CommitMessage/Shortlog/Tense>`_ ``Metadata.CommitMessage.Shortlog.Tense``
+              - `Tense <docs/Metadata/CommitMessage/Shortlog/Tense>`_ ``Metadata.CommitMessage.Shortlog.Tense``
 
-        Most projects have a convention on which tense to use in the commit shortlog (the first line of the commit message).
+              - `Length <docs/Metadata/CommitMessage/Shortlog/Length>`_ ``Metadata.CommitMessage.Shortlog.Length``
 
-      - `Length <docs/Metadata/CommitMessage/Shortlog/Length>`_ ``Metadata.CommitMessage.Shortlog.Length``
-
-        The length of your commit message shortlog (first line).
-
-      - `FirstCharacter <docs/Metadata/CommitMessage/Shortlog/FirstCharacter>`_ ``Metadata.CommitMessage.Shortlog.FirstCharacter``
-
-        The first character of your commit message shortlog (first line) usually should be upper or lower case consistently.  If the commit message contains a colon, only the first character after the colon will be checked.
-
-      - `TrailingPeriod <docs/Metadata/CommitMessage/Shortlog/TrailingPeriod>`_ ``Metadata.CommitMessage.Shortlog.TrailingPeriod``
-
-        Some projects force not to use trailing periods in the commit message shortlog (first line).
-
-      - `ColonExistence <docs/Metadata/CommitMessage/Shortlog/ColonExistence>`_ ``Metadata.CommitMessage.Shortlog.ColonExistence``
-
-        Some projects force to use colons in the commit message shortlog (first line).
-
-
+        
