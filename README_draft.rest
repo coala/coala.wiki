@@ -1,33 +1,17 @@
-- `Metadata <docs/Metadata>`_ ``Metadata``
+- `Metadata <docs/Metadata>`_   
 
-  
+  - `CommitMessage <docs/Metadata/CommitMessage>`_     
 
-  - `CommitMessage <docs/Metadata/CommitMessage>`_ ``Metadata.CommitMessage``
+    - `Shortlog <docs/Metadata/CommitMessage/Shortlog>`_       
 
-    
+      - `FirstCharacter <docs/Metadata/CommitMessage/Shortlog/FirstCharacter>`_         
 
-    - `Shortlog <docs/Metadata/CommitMessage/Shortlog>`_ ``Metadata.CommitMessage.Shortlog``
+      - `Tense <docs/Metadata/CommitMessage/Shortlog/Tense>`_         
 
-      
+      - `Length <docs/Metadata/CommitMessage/Shortlog/Length>`_         
 
-      - `ColonExistence <docs/Metadata/CommitMessage/Shortlog/ColonExistence>`_ ``Metadata.CommitMessage.Shortlog.ColonExistence``
+      - `TrailingPeriod <docs/Metadata/CommitMessage/Shortlog/TrailingPeriod>`_         
 
-        
-
-      - `FirstCharacter <docs/Metadata/CommitMessage/Shortlog/FirstCharacter>`_ ``Metadata.CommitMessage.Shortlog.FirstCharacter``
-
-        
-
-      - `Tense <docs/Metadata/CommitMessage/Shortlog/Tense>`_ ``Metadata.CommitMessage.Shortlog.Tense``
-
-        
-
-      - `Length <docs/Metadata/CommitMessage/Shortlog/Length>`_ ``Metadata.CommitMessage.Shortlog.Length``
-
-        
-
-      - `TrailingPeriod <docs/Metadata/CommitMessage/Shortlog/TrailingPeriod>`_ ``Metadata.CommitMessage.Shortlog.TrailingPeriod``
-
-        
+      - `ColonExistence <docs/Metadata/CommitMessage/Shortlog/ColonExistence>`_         
 
 
