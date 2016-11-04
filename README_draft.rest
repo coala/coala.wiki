@@ -1,17 +1,33 @@
 - `Metadata <docs/Metadata>`_ ``Metadata``
 
-    - `CommitMessage <docs/Metadata/CommitMessage>`_ ``Metadata.CommitMessage``
+  
 
-        - `Shortlog <docs/Metadata/CommitMessage/Shortlog>`_ ``Metadata.CommitMessage.Shortlog``
+  - `CommitMessage <docs/Metadata/CommitMessage>`_ ``Metadata.CommitMessage``
 
-            - `FirstCharacter <docs/Metadata/CommitMessage/Shortlog/FirstCharacter>`_ ``Metadata.CommitMessage.Shortlog.FirstCharacter``
+    
 
-              - `ColonExistence <docs/Metadata/CommitMessage/Shortlog/ColonExistence>`_ ``Metadata.CommitMessage.Shortlog.ColonExistence``
+    - `Shortlog <docs/Metadata/CommitMessage/Shortlog>`_ ``Metadata.CommitMessage.Shortlog``
 
-              - `TrailingPeriod <docs/Metadata/CommitMessage/Shortlog/TrailingPeriod>`_ ``Metadata.CommitMessage.Shortlog.TrailingPeriod``
+      
 
-              - `Tense <docs/Metadata/CommitMessage/Shortlog/Tense>`_ ``Metadata.CommitMessage.Shortlog.Tense``
-
-              - `Length <docs/Metadata/CommitMessage/Shortlog/Length>`_ ``Metadata.CommitMessage.Shortlog.Length``
+      - `ColonExistence <docs/Metadata/CommitMessage/Shortlog/ColonExistence>`_ ``Metadata.CommitMessage.Shortlog.ColonExistence``
 
         
+
+      - `FirstCharacter <docs/Metadata/CommitMessage/Shortlog/FirstCharacter>`_ ``Metadata.CommitMessage.Shortlog.FirstCharacter``
+
+        
+
+      - `Tense <docs/Metadata/CommitMessage/Shortlog/Tense>`_ ``Metadata.CommitMessage.Shortlog.Tense``
+
+        
+
+      - `Length <docs/Metadata/CommitMessage/Shortlog/Length>`_ ``Metadata.CommitMessage.Shortlog.Length``
+
+        
+
+      - `TrailingPeriod <docs/Metadata/CommitMessage/Shortlog/TrailingPeriod>`_ ``Metadata.CommitMessage.Shortlog.TrailingPeriod``
+
+        
+
+
