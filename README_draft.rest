@@ -1,123 +1,33 @@
-.. image:: https://cloud.githubusercontent.com/assets/7521600/15992701/ef245fd4-30ef-11e6-992d-275c5ca7c3a0.jpg
+- `Metadata <docs/Metadata>`_ ``Root.Metadata``
 
-coala: Language Independent Code Analysis
--------------
-coala is a **language agnostic code analysis toolkit**. With coala, users can create rules and standards to which the code should conform to. coala has an **user-friendly interface** that is completely customizable. It can be used in any environment and is completely modularized.
+  This describes any aspect that is related to metadata that is not inside your source code.
 
-coala has a set of official bears (plugins) for 37 languages including **C/C++**, **Python**, **JavaScript**, **CSS** and many more in addition to some generic language independent algorithms.
+  - `CommitMessage <docs/Metadata/CommitMessage>`_ ``Root.Metadata.CommitMessage``
 
-|Linux Build Status| |Windows Build status| |Scrutinizer Code Quality| |codecov.io| |Documentation Status| |Gitmate|
+    Your commit message is important documentation associated with your source code. It can help you to identify bugs (e.g. through `git bisect`) or find missing information about unknown source code (through `git blame`).  Commit messages are also sometimes used to generate - or write manually - release notes.
 
-================================================= ================================================ =========================================================
-`Official Website <http://coala-analyzer.org/>`__ `Twitter <https://twitter.com/coala_analyzer>`__ `Video Demo <https://asciinema.org/a/42968?autoplay=1>`__
-================================================= ================================================ =========================================================
+    - `Shortlog <docs/Metadata/CommitMessage/Shortlog>`_ ``Root.Metadata.CommitMessage.Shortlog``
 
------
+      Your commit shortlog is the first line of your commit message. It is the most crucial part and summarizes the change in the shortest possible manner.
 
-.. contents::
-    :local:
-    :depth: 1
-    :backlinks: none
+      - `Length <docs/Metadata/CommitMessage/Shortlog/Length>`_ ``Root.Metadata.CommitMessage.Shortlog.Length``
 
------
+        The length of your commit message shortlog (first line).
 
-========
-Features
-========
+      - `TrailingPeriod <docs/Metadata/CommitMessage/Shortlog/TrailingPeriod>`_ ``Root.Metadata.CommitMessage.Shortlog.TrailingPeriod``
 
-* Out-of-the-box support for **37 languages** with built-in check routines
-* User-friendly interfaces such as JSON, interactive CLI or any custom formatting
-* Plugins for gedit, Sublime Text, Atom, Vim and Emacs
-* Multi-threading support for optimal performance by parallelizing the routines
-* File caching support - run only on changed files (experimental)
+        Some projects force not to use trailing periods in the commit message shortlog (first line).
 
------
+      - `FirstCharacter <docs/Metadata/CommitMessage/Shortlog/FirstCharacter>`_ ``Root.Metadata.CommitMessage.Shortlog.FirstCharacter``
 
-============
-Installation
-============
+        The first character of your commit message shortlog (first line) usually should be upper or lower case consistently.  If the commit message contains a colon, only the first character after the colon will be checked.
 
-To install the **latest stable version** run:
+      - `ColonExistence <docs/Metadata/CommitMessage/Shortlog/ColonExistence>`_ ``Root.Metadata.CommitMessage.Shortlog.ColonExistence``
 
-.. code-block:: bash
+        Some projects force to use colons in the commit message shortlog (first line).
 
-    $ pip3 install coala-bears
+      - `Tense <docs/Metadata/CommitMessage/Shortlog/Tense>`_ ``Root.Metadata.CommitMessage.Shortlog.Tense``
 
-To install the latest development version run:
+        Most projects have a convention on which tense to use in the commit shortlog (the first line of the commit message).
 
-.. code-block:: bash
 
-    $ pip3 install coala-bears --pre
-
-|PyPI| |Windows| |Linux|
-
------
-
-=====
-Usage
-=====
-
-To get the list of arguments and their meaning, run:
-
-.. code-block:: bash
-
-    $ coala --help
-
------
-
-=======
-Support
-=======
-
-Feel free to contact us at our `Gitter page <https://gitter.im/coala-analyzer/coala>`__, we'd be happy to help!
-
-|gitter|
-
------
-
-================
-Getting Involved
-================
-
-If you would like to contribute, please take a look at our `Getting Involved <http://coala.readthedocs.io/en/latest/Getting_Involved/README.html>`__ page or ask us at our gitter channel. We appreciate any help!
-
-|gitter|
-
------
-
-=======
-Authors
-=======
-
-coala is maintained by a growing community. Please take a look at the
-meta information in `setup.py <setup.py>`__ for current maintainers.
-
------
-
-=======
-License
-=======
-
-|AGPL|
-
-.. |Windows| image:: https://img.shields.io/badge/platform-Windows-brightgreen.svg
-.. |Linux| image:: https://img.shields.io/badge/platform-Linux-brightgreen.svg
-.. |PyPI| image:: https://img.shields.io/pypi/pyversions/coala.svg
-   :target: https://pypi.python.org/pypi/coala
-.. |Linux Build Status| image:: https://img.shields.io/circleci/project/coala-analyzer/coala/master.svg?label=linux%20build
-   :target: https://circleci.com/gh/coala-analyzer/coala
-.. |Windows Build status| image:: https://img.shields.io/appveyor/ci/coala/coala/master.svg?label=windows%20build
-   :target: https://ci.appveyor.com/project/coala/coala/branch/master
-.. |Scrutinizer Code Quality| image:: https://img.shields.io/scrutinizer/g/coala-analyzer/coala.svg?label=scrutinizer%20quality
-   :target: https://scrutinizer-ci.com/g/coala-analyzer/coala/?branch=master
-.. |codecov.io| image:: https://img.shields.io/codecov/c/github/coala-analyzer/coala/master.svg?label=branch%20coverage
-   :target: https://codecov.io/github/coala-analyzer/coala?branch=master
-.. |Documentation Status| image:: https://readthedocs.org/projects/coala/badge/?version=latest
-   :target: http://coala.rtfd.org/
-.. |AGPL| image:: https://img.shields.io/github/license/coala-analyzer/coala.svg
-   :target: https://www.gnu.org/licenses/agpl-3.0.html
-.. |Gitmate| image:: https://img.shields.io/badge/Gitmate-0%20issues-brightgreen.svg
-   :target: http://gitmate.com/
-.. |gitter| image:: https://badges.gitter.im/coala-analyzer/coala.svg
-    :target: https://gitter.im/coala-analyzer/coala
-    :alt: Chat on Gitter
