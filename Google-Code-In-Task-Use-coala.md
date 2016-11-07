@@ -24,7 +24,7 @@ so that coala can check most files.
 ### Select a GitHub repository
 
 Find a GitHub repository with more than [100 stars](https://github.com/search?o=desc&q=stars%3A%3E%3D100&ref=searchresults&s=updated&type=Repositories&utf8=%E2%9C%93)
-that does not use any Continuous Integration, and was updated in the last month.
+that does not use any Continuous Integration, and has a ''merged'' Pull Request in the last month.
 
 Travis CI is not the only Continuous Integration (CI) provider on GitHub.
 
@@ -42,12 +42,27 @@ For example, [coala/coala](https://github.com/coala/coala/commits/master)
 does have these indicators, while the
 [linux kernel](https://github.com/torvalds/linux/commits/master) does not.
 
+To check if a repository has a merged Pull Request in the last month, click
+on "Pull Requests" on the front page of the GitHub repository in Desktop mode
+(it is not visible on the mobile mode), and in the text box change
+`is:pr is:open` to `is:merged` and press the
+[Enter key](https://en.wikipedia.org/wiki/Enter_key).
+
+For example, the linux kernel repository's last
+[merged pull request](https://github.com/torvalds/linux/pulls?q=is%3Amerged)
+was 22 April 2014 so it is not eligible for this task.
+
+This task is limited to only repositories with recently merged pull requests
+as there are many repositories on GitHub that are a mirror, and the real
+development occurs somewhere else, or the owner of the repository is not
+active any more and may ignore your contribution to their project. 
+
 ### Register your GitHub repository
 
-Only one GCI participant may work on a repository.
-This is to avoid duplicated and wasted effort by participants.
+Only one GCI participant do this task on a repository.
+This is to avoid duplicated and wasted effort by GCI participants.
 
-To prevent multiple participants doing the same repository,
+To prevent multiple participants doing this task on the same repository,
 before continuing each participant must create a page on the `coala/xxx`
 repository wiki about the repository that they have selected.
 
