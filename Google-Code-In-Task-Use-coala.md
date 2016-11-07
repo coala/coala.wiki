@@ -135,53 +135,61 @@ using coala CI.
 
 ### Report initial findings
 
-Edit your a wiki page, copy the following template and fill in the answers:
+Create a wiki page called "Report" in your fork of the selected repository,
+and copy the following template into the page and then fill in the answers:
 
 ```
-# <project name>
+# Initial findings
 
-<repo link>
+<link to the latest Travis build>
 
-<link to the Travis build>
+Status: Green or Red
 
-## Which file types are not supported?
+## File types
 
-<your answer here>
+Which file types did you enable linting? .yml, .md, .rst, .js, .css, .json, .csv, .py, .rb, .java
 
-## Which file types could not be linted properly?
+Which file types are not supported? .pas
 
-<your answer here>
+Which file types had errors? ...
+
+## Errors
+
+<paste the section of the build log which shows the linting errors>
+
 ```
 
-## Fix reported errors
+### Auto-fixing errors
 
-### Auto-fixing
+If your Travis CI build is 'green', you can skip this section, and the next section.
 
 Create a new branch called 'coala-ci-auto-fixes', and change the `.travis.yml`
 from `coala-ci` to `coala-ci --apply-patches; git diff`, commit and push the commit
 to GitHub.
 
-Load the Travis build log, and extract the patch file printed in the log by
-`git diff`.
+Load the Travis build log, and extract the patch files printed in the Travis log
+by the `git diff -w` command.
+
+### Auto-fixed results
+
+Paste the extracted patch into your wiki page.
+
+Create a new section of your wiki page called "Auto-fixes", and paste the extracted
+patch under the new section.
+
+Update your wiki page to briefly describe the problems that were automatically
+fixed.
+
+Also try to record the types of problems encountered.
 
 Apply this patch to your repository, restore the previous `.travis.yml`,
-commit and push the commit to GitHub.
+commit and push the commit to GitHub.  You can do the restore wit the
+following command:
 
-### Manual fixing
+```
+$ git ....
+```
 
-If the Travis CI build was still 'red', it means that there were files which
-could not be automatically fixed.
-
-Read through the coala-ci output in the Travis build log, and try to correct
-the errors that it reported by editing the files in the repository.
-
-Commit your changes and push them to your GitHub fork to verify that you
-have eliminated the previously reported problems.
-
-### Update report
-
-Update your report to briefly describe the problems that you could fix,
-and describe that problems that you could not fix.
 
 ## Assessment
 
