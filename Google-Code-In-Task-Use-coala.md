@@ -111,6 +111,8 @@ as the default Travis CI configuration only works for Ruby projects.
 
 ### Create .coafile
 
+***This can be automated with https://github.com/coala/coala-quickstart/issues/39 ***
+
 Manually create a `.coafile` with one section for each file type in the
 repository. (add more info here)
 
