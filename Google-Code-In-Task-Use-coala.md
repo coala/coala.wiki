@@ -2,11 +2,21 @@
 
 ## Task
 
-Use coala CI on a popular GitHub project using a Docker image on Travis CI, and report the results.
+Use coala CI on a popular GitHub project using a Docker image on Travis CI,
+and report the results.
+
+This activity is done entirely in your own repositories, and does not involve
+interacting with other OSS projects.
+
+Do NOT submit any changes to another OSS project.
+There is a separate GCI task for submitted your changes to OSS projects,
+*after* a coala developer has accepted your work for this task.
 
 ## Objective
 
-This task assists participants learn about linting and Continuous Integration.
+This task assists participants learn about
+[linting](https://en.wikipedia.org/wiki/Lint_(software)) and 
+[Continuous Integration](https://en.wikipedia.org/wiki/Continuous_integration).
 
 ## Background
 
