@@ -83,23 +83,23 @@ register the same repository for this task.
 
 ### Fork the repository
 
-On the repository that you have selected, click the fork button.
-(add icon)
+On the repository that you have selected, click the
+[fork](https://help.github.com/articles/fork-a-repo/) button.
+![](https://help.github.com/assets/images/help/repository/fork_button.jpg)
 
-You should be redirected to a page like
-https://github.com/your_username/your_selected_repository
+You should be redirected to your own copy of the same repository on GitHub,
+with a URL like `https://github.com/your_username/your_selected_repository`
 
 ### Activate Travis CI
 
-To enable Travis CI on your repository:
+Log into https://travis-ci.org/ using your GitHub account.
 
-1. Enable the integration at https://github.com/your_username/your_selected_repository/settings/installations
-
-2. Enable builds for the repository at https://travis-ci.org/profile/your_username
+To enable Travis CI on your repository, click Activate builds for the
+repository at `https://travis-ci.org/your_username/your_selected_repository`.
 
 Then create a new branch "citest" and push it to GitHub, which will trigger
 a new build.  This build will fail unless the project is a Ruby project,
-as the default Travis CI configuration only works for Ruby projects. 
+as the default Travis CI configuration only works for Ruby projects.
 
 ## Run coala-ci
 
