@@ -80,7 +80,8 @@ selected in
 [a google spreadsheet](https://docs.google.com/spreadsheets/d/1qMUsupzK30MaM79Jnq8N9ZitZgG2g7ae08Q-f8ExTDQ/edit).
 
 First search in that spreadsheet that nobody has selected your repository.
-If nobody has used it, add a row with your selected repository.
+If nobody has used it, add a row and fill in the first two columns only,
+recording your username and your selected repository.
 
 The Google Spreadsheet will automatically save within a few seconds,
 and you can continue.  And then other participants will know to avoid
