@@ -45,7 +45,7 @@ To check whether a repository is using any Continuous Integration, click
 (it is not visible on the mobile mode).
 
 Beside each commit, there may be an orange, red or green indicator,
-which informs the reader that a CI routine is in progress, succeeded or failed,
+which informs the reader that a CI routine is in progress, failed or succeeded,
 respectively.
 
 If there is no indicator, the repository does not have any CI.
