@@ -1,4 +1,4 @@
-# GCI repeatable task: Use coala CI on an popular GitHub repository
+# GCI repeatable task: Use coala CI on a popular GitHub repository
 
 ## Task
 
