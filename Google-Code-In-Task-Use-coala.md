@@ -129,8 +129,14 @@ into a new file `.travis.yml`.
 
 ### Start your first coala CI build
 
-Create a new branch called 'coala-ci-errors', and add your files
+Create a new branch called 'coala-ci', and add your files
 `.coafile` and `.travis.yml` to this branch.
+
+Then commit the two files with the commit message:
+
+   Adds Travis CI using coala CI Docker
+
+   coala CI provides linting for many file types.
 
 Push the commit to your GitHub fork, which will trigger a new Travis build
 using coala CI.
@@ -149,7 +155,7 @@ Status: Green or Red
 
 ## File types
 
-Which file types did you enable linting? .yml, .md, .rst, .js, .css, .json, .csv, .py, .rb, .java
+Which file types did you enable linting? e.g. .yml, .md, .rst, .js, .css, .json, .csv, .py, .rb, .java
 
 Which file types are not supported? .pas
 
@@ -165,9 +171,16 @@ Which file types had errors? ...
 
 If your Travis CI build is 'green', you can skip this section, and the next section.
 
-Create a new branch called 'coala-ci-auto-fixes', and change the `.travis.yml`
-from `coala-ci` to `coala-ci --apply-patches; git diff`, commit and push the commit
-to GitHub.
+Create a new branch called 'dnm-coala-ci-auto-fixes', and change the `.travis.yml`
+from `coala-ci` to `coala-ci --apply-patches; git diff`, and commit using the
+commit message:
+
+   [DNM] Activates coala CI --apply-patches
+
+   Do not merge.
+   This shows the potential auto-fixes in the Travis CI build log.
+
+Push the commit to GitHub, to trigger another Travis CI build.
 
 Load the Travis build log, and extract the patch files printed in the Travis log
 by the `git diff -w` command.
