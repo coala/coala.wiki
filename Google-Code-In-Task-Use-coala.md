@@ -1,0 +1,176 @@
+# GCI repeatable task: Use coala CI on an popular GitHub repository
+
+## Task
+
+Use coala CI on a popular GitHub project using a Docker image on Travis CI, and report the results.
+
+## Objective
+
+This task assists participants learn about linting and Continuous Integration.
+
+## Background
+
+[Travis CI](https://en.wikipedia.org/wiki/Travis_CI) runs jobs for each commit
+in a GitHub repository according to a `.travis.yml` configuration file,
+typically used to ensure that every commit is acceptable.
+
+Travis CI can run a [Docker](https://en.wikipedia.org/wiki/Docker_(software)),
+which is a pre-built system image containing pre-configured applications.
+coala provides a Docker that includes most of the dependencies already installed
+so that coala can check most files.
+
+## Select a project
+
+### Select a GitHub repository
+
+Find a GitHub repository with more than [100 stars](https://github.com/search?o=desc&q=stars%3A%3E%3D100&ref=searchresults&s=updated&type=Repositories&utf8=%E2%9C%93)
+that does not use any Continuous Integration, and was updated in the last month.
+
+Travis CI is not the only Continuous Integration (CI) provider on GitHub.
+
+To check whether a repository is using any Continuous Integration, click
+"Commits" on the front page of the GitHub repository in Desktop mode
+(it is not visible on the mobile mode).
+
+Beside each commit, there may be an orange, red or green indicator,
+which informs the reader that a CI routine is in progress, succeeded or failed,
+respectively.
+
+If there is no indicator, the repository does not have any CI.
+
+For example, [coala/coala](https://github.com/coala/coala/commits/master)
+does have these indicators, while the
+[linux kernel](https://github.com/torvalds/linux/commits/master) does not.
+
+### Register your GitHub repository
+
+Only one GCI participant may work on a repository.
+This is to avoid duplicated and wasted effort by participants.
+
+To prevent multiple participants doing the same repository,
+before continuing each participant must create a page on the `coala/xxx`
+repository wiki about the repository that they have selected.
+
+First search that nobody has selected your repository.
+*search link here*
+
+If nobody has created a 
+*Create link here*
+
+Please name the wiki page 'GCI Use CI/your username here'.
+
+On the new wiki page, add a link to the repository you have selected.
+
+After you save the page, other participants will find your page if they try to
+register the same repository for this task.
+
+### Fork the repository
+
+On the repository that you have selected, click the fork button.
+(add icon)
+
+You should be redirected to a page like
+https://github.com/your_username/your_selected_repository
+
+### Activate Travis CI
+
+To enable Travis CI on your repository:
+
+1. Enable the integration at https://github.com/your_username/your_selected_repository/settings/installations
+
+2. Enable builds for the repository at https://travis-ci.org/profile/your_username
+
+Then create a new branch "citest" and push it to GitHub, which will trigger
+a new build.  This build will fail unless the project is a Ruby project,
+as the default Travis CI configuration only works for Ruby projects. 
+
+## Run coala-ci
+
+### Create .coafile
+
+Manually create a `.coafile` with one section for each file type in the
+repository. (add more info here)
+
+Test this on your machine using `coala-ci`.
+
+It is very likely that you do not have all the dependencies on your computer,
+so coala-ci will skip those unavailable checks.
+
+### Create .travis.yml
+
+Copy the configuration to use the coala Docker with Travis from the
+[documentation](http://coala.readthedocs.io/en/latest/Users/Docker_Image.html)
+into a new file `.travis.yml`.
+
+### Start your first Coala CI build
+
+Create a new branch called 'coala-ci-errors', and add your files
+`.coafile` and `.travis.yml` to this branch.
+
+Push the commit to your GitHub fork, which will trigger a new Travis build
+using Coala CI.
+
+### Report initial findings
+
+Edit your a wiki page, copy the following template and fill in the answers:
+
+```
+# <project name>
+
+<repo link>
+
+<link to the Travis build>
+
+## Which file types are not supported?
+
+<your answer here>
+
+## Which file types could not be linted properly?
+
+<your answer here>
+```
+
+## Fix reported errors
+
+### Auto-fixing
+
+Create a new branch called 'coala-ci-auto-fixes', and change the `.travis.yml`
+from `coala-ci` to `coala-ci --apply-patches; git diff`, commit and push the commit
+to GitHub.
+
+Load the Travis build log, and extract the patch file printed in the log by
+`git diff`.
+
+Apply this patch to your repository, restore the previous `.travis.yml`,
+commit and push the commit to GitHub.
+
+### Manual fixing
+
+If the Travis CI build was still 'red', it means that there were files which
+could not be automatically fixed.
+
+Read through the coala-ci output in the Travis build log, and try to correct
+the errors that it reported by editing the files in the repository.
+
+Commit your changes and push them to your GitHub fork to verify that you
+have eliminated the previously reported problems.
+
+### Update report
+
+Update your report to briefly describe the problems that you could fix,
+and describe that problems that you could not fix.
+
+## Assessment
+
+The mentors will read your report, and check your branches on GitHub, and
+the Travis build logs to verify that you followed the steps above.
+
+You may be asked to redo the process if you deviated from the steps above.
+
+## StackExchange
+
+### Related StackOverflow tags
+
+- [docker](http://stackoverflow.com/questions/tagged/docker)
+- [travis-ci](http://stackoverflow.com/questions/tagged/travis-ci)
+- [bash](http://stackoverflow.com/questions/tagged/bash)
