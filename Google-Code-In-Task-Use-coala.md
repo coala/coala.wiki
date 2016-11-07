@@ -24,7 +24,9 @@ so that coala can check most files.
 ### Select a GitHub repository
 
 Find a GitHub repository with more than [100 stars](https://github.com/search?o=desc&q=stars%3A%3E%3D100&ref=searchresults&s=updated&type=Repositories&utf8=%E2%9C%93)
-that does not use any Continuous Integration, and has a ''merged'' Pull Request in the last month.
+that does not use any Continuous Integration, and has a ''merged''
+[Pull Request](https://help.github.com/articles/about-pull-requests/)
+in the last month.
 
 Travis CI is not the only Continuous Integration (CI) provider on GitHub.
 
