@@ -102,13 +102,13 @@ Copy the configuration to use the coala Docker with Travis from the
 [documentation](http://coala.readthedocs.io/en/latest/Users/Docker_Image.html)
 into a new file `.travis.yml`.
 
-### Start your first Coala CI build
+### Start your first coala CI build
 
 Create a new branch called 'coala-ci-errors', and add your files
 `.coafile` and `.travis.yml` to this branch.
 
 Push the commit to your GitHub fork, which will trigger a new Travis build
-using Coala CI.
+using coala CI.
 
 ### Report initial findings
 
