@@ -71,25 +71,20 @@ active any more and may ignore your contribution to their project.
 
 ### Register your GitHub repository
 
-Only one GCI participant do this task on a repository.
+Only one GCI participant may do this task on any repository.
 This is to avoid duplicated and wasted effort by GCI participants.
 
 To prevent multiple participants doing this task on the same repository,
-before continuing each participant must create a page on the `coala/xxx`
-repository wiki about the repository that they have selected.
+before continuing each participant must record the repository they have
+selected in
+[a google spreadsheet](https://docs.google.com/spreadsheets/d/1qMUsupzK30MaM79Jnq8N9ZitZgG2g7ae08Q-f8ExTDQ/edit).
 
-First search that nobody has selected your repository.
-*search link here*
+First search in that spreadsheet that nobody has selected your repository.
+If nobody has used it, add a row with your selected repository.
 
-If nobody has created a 
-*Create link here*
-
-Please name the wiki page 'GCI Use CI/your username here'.
-
-On the new wiki page, add a link to the repository you have selected.
-
-After you save the page, other participants will find your page if they try to
-register the same repository for this task.
+The Google Spreadsheet will automatically save within a few seconds,
+and you can continue.  And then other participants will know to avoid
+the repository that you have selected for this task.
 
 ### Fork the repository
 
