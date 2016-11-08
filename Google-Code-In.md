@@ -19,12 +19,41 @@ You can contact us through our [mailing lists](https://github.com/coala/coala/wi
 
 ##Tasks
 
-**Name**
+### Use coala CI on a popular GitHub repository
 --
-**Mentor**:
+**Mentors**:
+
+- [sils](https://github.com/search?utf8=%E2%9C%93&q=org%3Acoala+author%3Asils)
+- [jayvdb](https://github.com/search?utf8=%E2%9C%93&q=org%3Acoala+author%3Ajayvdb)
+- [username](https://github.com/search?utf8=%E2%9C%93&q=org%3Acoala+author%3Ausername)
 
 **Description**:
 
+Use coala CI on a popular GitHub project using a Docker image on Travis CI, and report the results to the coala developers.
+
+See [complete description](https://github.com/coala/coala/wiki/Google-Code-In-Task-Use-coala)
+
 **Requirements**:
+
+None
+
+**Issue**: Not Applicable.
+
+
+### Task short name
+--
+**Mentors**:
+
+- [username](https://github.com/search?utf8=%E2%9C%93&q=org%3Acoala+author%3Ausername)
+
+**Description**:
+
+Short description here
+
+See [complete description](https://github.com/coala/coala/wiki/Google-Code-In-Task-Use-coala)
+
+**Requirements**:
+
+None
 
 **Issue**:
