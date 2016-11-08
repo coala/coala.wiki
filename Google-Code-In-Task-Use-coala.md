@@ -198,9 +198,9 @@ Create a new branch called 'coala-ci', and add your files
 
 Then commit the two files with the commit message:
 
-   Adds Travis CI using coala CI Docker
-
-   coala CI provides linting for many file types.
+> Adds Travis CI using coala CI Docker
+>
+> coala CI provides linting for many file types.
 
 Push the commit to your GitHub fork, which will trigger a new Travis build
 using coala CI.
@@ -239,10 +239,11 @@ Create a new branch called 'dnm-coala-ci-auto-fixes', and change the `.travis.ym
 from `coala-ci` to `coala-ci --apply-patches; git diff`, and commit using the
 commit message:
 
-   [DNM] Activates coala CI --apply-patches
+> [DNM] Activates coala CI --apply-patches
 
-   Do not merge.
-   This shows the potential auto-fixes in the Travis CI build log.
+> Do not merge.
+>
+> This shows the potential auto-fixes in the Travis CI build log.
 
 Push the commit to GitHub, to trigger another Travis CI build.
 
