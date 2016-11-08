@@ -18,7 +18,8 @@ There is a separate GCI task for submitting your changes to other OSS projects,
 
 This task assists participants learn about
 [linting](https://en.wikipedia.org/wiki/Lint_(software)) and 
-[Continuous Integration](https://en.wikipedia.org/wiki/Continuous_integration).
+[Continuous Integration](https://en.wikipedia.org/wiki/Continuous_integration)
+(CI).
 
 ## Background
 
@@ -29,18 +30,62 @@ typically used to ensure that every commit is acceptable.
 Travis CI can run a [Docker](https://en.wikipedia.org/wiki/Docker_(software)),
 which is a pre-built system image containing pre-configured applications.
 coala provides a Docker that includes most of the dependencies already installed
-so that coala can check most files.
+so that coala can check most file types.
 
 ## Select a project
 
 ### Select a GitHub repository
 
-Find a GitHub repository with more than [100 stars](https://github.com/search?o=desc&q=stars%3A%3E%3D100&ref=searchresults&s=updated&type=Repositories&utf8=%E2%9C%93)
-that does not use any Continuous Integration, and has a ''merged''
-[Pull Request](https://help.github.com/articles/about-pull-requests/)
-in the last month.
+Find a GitHub repository that meets all these criteria:
 
-Travis CI is not the only Continuous Integration (CI) provider on GitHub.
+1. 100 or more [stars](https://help.github.com/articles/about-stars/),
+
+2. a [Pull Request](https://help.github.com/articles/about-pull-requests/)
+   ''merged'' since 1 October 2016, and
+
+3. does not use any Continuous Integration.
+
+[GitHub Advanced Search](https://help.github.com/articles/advanced-search/)
+can be used to help select a repository that meets those criteria.
+
+To filter out repositories that do not met the first two requirements, combine
+
+1. [`stars:>99`](https://github.com/search?o=desc&q=stars%3A%3E%3D99&ref=searchresults&s=updated&type=Repositories&utf8=%E2%9C%93), and
+2. [`pushed:>2016-09-30`](https://github.com/search?utf8=%E2%9C%93&q=pushed%3A%3E2016-09-30&type=Repositories&ref=searchresults)
+
+The [combined query](https://github.com/search?o=asc&q=stars%3A%3E%3D100+pushed%3A>2016-09-30&ref=searchresults&s=updated&type=Repositories&utf8=%E2%9C%93)
+has more than 28,000 repository results, so there are many to choose from.
+
+An optional additional search term is
+[`forks:>100`](https://github.com/search?o=asc&q=stars%3A%3E%3D100+pushed%3A%3E2016-09-30+forks%3A%3E%3D100&ref=searchresults&s=updated&type=Repositories&utf8=%E2%9C%93)
+which returns over 11,000 repository results, and these are more likely
+to be suitable for this task.
+
+On the left hand side of the search results page is a "Languages"
+selector that you might like to use to restrict the programming language
+to one that you like.  Currently the breakdown is:
+
+| Language    | Repositories
+| ----------- | ------------
+| JavaScript  | 2,326
+| Java        | 1,469
+| Python      | 1,207
+| PHP         |  733
+| Ruby        | 685
+| C++         | 648
+| C           | 576
+| Objective-C | 431
+| C#          | 418
+| HTML        | 407
+
+However, you can also find many other languages manually, by adding
+the `language` search term term, such as
+[Pascal](https://github.com/search?q=stars%3A%3E%3D100+pushed%3A%3E2016-09-30+forks%3A%3E%3D100+language%3APascal&ref=searchresults&type=Repositories&utf8=%E2%9C%93).
+
+However many popular projects will already be using Continuous Integration,
+and Travis CI is not the only Continuous Integration provider
+[available](https://github.com/integrations/feature/continuous-integration)
+on GitHub.  We need to check the next criteria manually.
 
 To check whether a repository is using any Continuous Integration, click
 "Commits" on the front page of the GitHub repository in Desktop mode
@@ -50,26 +95,43 @@ Beside each commit, there may be an orange, red or green indicator,
 which informs the reader that a CI routine is in progress, failed or succeeded,
 respectively.
 
-If there is no indicator, the repository does not have any CI.
+If there is indicator, the repository has some CI, and is not appropriate
+for this task.
 
 For example, [coala/coala](https://github.com/coala/coala/commits/master)
 does have these indicators, while the
 [linux kernel](https://github.com/torvalds/linux/commits/master) does not.
 
-To check if a repository has a merged Pull Request in the last month, click
+Also look for "`[username] committed with [software]`", which means that
+the software is controlling the pushes, and typically the software is
+performing Continuous Integration that is not visible on GitHub.
+
+Finally there is one more manual check.  Earlier we used `pushed:>2016-10-01`
+to check if had a recent [`push`](https://git-scm.com/docs/git-push), but that
+is not the same as a recent Pull Request.
+
+To check that a repository has a merged Pull Request in the last month, click
 on "Pull Requests" on the front page of the GitHub repository in Desktop mode
 (it is not visible on the mobile mode), and in the text box change
 `is:pr is:open` to `is:merged` and press the
 [Enter key](https://en.wikipedia.org/wiki/Enter_key).
 
-For example, the linux kernel repository's last
-[merged pull request](https://github.com/torvalds/linux/pulls?q=is%3Amerged)
-was 22 April 2014 so it is not eligible for this task.
-
 This task is limited to only repositories with recently merged pull requests
 as there are many repositories on GitHub that are a mirror, and the real
-development occurs somewhere else, or the owner of the repository is not
-active any more and may ignore your contribution to their project. 
+development occurs somewhere else, and possibly has Continuous Integration
+already occurring in the real development area, with GitHub only seeing
+the approved commits.
+
+For example, the linux kernel repository's last
+[merged pull request](https://github.com/torvalds/linux/pulls?q=is%3Amerged)
+was 22 April 2014, so it is not eligible for this task.
+
+Another reason for this limit is that the owner of the repository may not
+be active any more. 
+
+Unfortunately GitHub does not allow repositories to disable Pull Requests,
+so the only way to be confident the project is interested in new Pull Requests
+is to see whether they have merged Pull Requests recently.
 
 ### Register your GitHub repository
 
