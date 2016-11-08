@@ -1,16 +1,18 @@
-# GCI repeatable task: Use coala CI on a popular GitHub repository
+# Use coala CI on a popular GitHub repository
+
+This is a GCI repeatable task.
 
 ## Task
 
 Use coala CI on a popular GitHub project using a Docker image on Travis CI,
-and report the results.
+and report the results to the coala developers.
 
 This activity is done entirely in your own repositories, and does not involve
 interacting with other OSS projects.
 
 Do NOT submit any changes to another OSS project.
-There is a separate GCI task for submitted your changes to OSS projects,
-*after* a coala developer has accepted your work for this task.
+There is a separate GCI task for submitting your changes to other OSS projects,
+*after* a coala developer has reviewed and accepted your work for this task.
 
 ## Objective
 
