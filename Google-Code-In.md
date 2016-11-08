@@ -19,6 +19,45 @@ You can contact us through our [mailing lists](https://github.com/coala/coala/wi
 
 ##Tasks
 
+### Create a simple asciinema
+--
+**Mentors**:
+
+- [username](https://github.com/search?utf8=%E2%9C%93&q=org%3Acoala+author%3Ausername)
+
+**Description**:
+
+Create an asciinema for a coala bear using the example code in the bear's unit test.
+
+See [complete description](https://github.com/coala/coala/wiki/Google-Code-In-Task-Simple-asciinema) :x:
+
+**Requirements**:
+
+- asciinema, supported on Unix and [experimental](https://github.com/asciinema/asciinema/issues/150) on Windows 
+- coala, coala-bears and the dependencies for one bear
+
+**Issue**: Not Applicable.
+
+### Create an advanced asciinema
+--
+**Mentors**:
+
+- [username](https://github.com/search?utf8=%E2%9C%93&q=org%3Acoala+author%3Ausername)
+
+**Description**:
+
+Create an advanced asciinema for a coala bear using specially crafted input files to demonstrate various error messages.
+
+See [complete description](https://github.com/coala/coala/wiki/Google-Code-In-Task-Advanced-asciinema) :x:
+
+**Requirements**:
+
+- asciinema, supported on Unix and [experimental](https://github.com/asciinema/asciinema/issues/150) on Windows 
+- coala, coala-bears and the dependencies for one bear
+- git
+
+**Issue**: Not Applicable.
+
 ### Use coala CI on a popular GitHub repository
 --
 **Mentors**:
@@ -31,14 +70,55 @@ You can contact us through our [mailing lists](https://github.com/coala/coala/wi
 
 Use coala CI on a popular GitHub project using a Docker image on Travis CI, and report the results to the coala developers.
 
-See [complete description](https://github.com/coala/coala/wiki/Google-Code-In-Task-Use-coala)
+See [complete description](https://github.com/coala/coala/wiki/Google-Code-In-Task-Use-coala) :heavy_check_mark:
 
 **Requirements**:
 
-None
+- git
 
 **Issue**: Not Applicable.
 
+### Fix a popular GitHub repository to use coala CI
+--
+**Mentors**:
+
+- [sils](https://github.com/search?utf8=%E2%9C%93&q=org%3Acoala+author%3Asils)
+- [jayvdb](https://github.com/search?utf8=%E2%9C%93&q=org%3Acoala+author%3Ajayvdb)
+- [username](https://github.com/search?utf8=%E2%9C%93&q=org%3Acoala+author%3Ausername)
+
+**Description**:
+
+Configure coala CI on a popular GitHub project using a Docker image on Travis CI,
+and fix the repository contents to conform to an appropriate set of coala linter rules,
+and report any unfixable code to the coala developers.
+
+See [complete description](https://github.com/coala/coala/wiki/Google-Code-In-Task-Use-coala-Advanced) :heavy_check_mark:
+
+**Requirements**:
+
+- git
+
+**Issue**: Not Applicable.
+
+
+### Create a bear
+--
+**Mentors**:
+
+- [username](https://github.com/search?utf8=%E2%9C%93&q=org%3Acoala+author%3Ausername)
+
+**Description**:
+
+Create a new coala bear.
+
+See [complete description](https://github.com/coala/coala/wiki/Google-Code-In-Task-Create-Bear) :red
+
+**Requirements**:
+
+- coala
+- git
+
+**Issue**:
 
 ### Task short name
 --
@@ -50,7 +130,7 @@ None
 
 Short description here
 
-See [complete description](https://github.com/coala/coala/wiki/Google-Code-In-Task-Use-coala)
+See [complete description](https://github.com/coala/coala/wiki/Google-Code-In-Task-Use-coala) :x:
 
 **Requirements**:
 
