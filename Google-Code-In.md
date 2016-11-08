@@ -111,7 +111,7 @@ See [complete description](https://github.com/coala/coala/wiki/Google-Code-In-Ta
 
 Create a new coala bear.
 
-See [complete description](https://github.com/coala/coala/wiki/Google-Code-In-Task-Create-Bear) :red
+See [complete description](https://github.com/coala/coala/wiki/Google-Code-In-Task-Create-Bear) :heavy_check_mark:
 
 **Requirements**:
 
