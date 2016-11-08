@@ -1,0 +1,155 @@
+# Use coala CI on a popular GitHub repository - Advanced
+
+This is a GCI repeatable task.
+
+## Task
+
+Fix a popular GitHub project so that the repository contents conform to
+linter rules that are verified by coala CI on each commit using Travis CI.
+
+This activity is done entirely in your own repositories, and does not involve
+interacting with other OSS projects.
+
+Do NOT submit any changes to another OSS project.
+There is a separate GCI task for submitting your changes to other OSS projects,
+*after* a coala developer has reviewed and accepted your work for this task.
+
+## Objective
+
+This task is an exercise for participants to practise
+[linting](https://en.wikipedia.org/wiki/Lint_(software)) and 
+[Continuous Integration](https://en.wikipedia.org/wiki/Continuous_integration)
+(CI).
+
+## Background
+
+This task builds on the beginner task called
+[Use coala](https://github.com/coala/coala/wiki/Google-Code-In-Task-Use-coala).
+If you have no done that task, you need to do it as part of this task.
+
+After completing that task, you should have found some of the files
+
+1. are types not supported by coala, and/or
+2. did not confirm to the linter rules.
+
+This task is for the second problem, and this task will be conducted
+in the same repository.
+
+Your Travis build should be red from the previous task.
+
+## Create a new branch for manual fixes
+
+Create a new branch called 'dnm-coala-ci-manual-fixes', and push
+the new branch to GitHub, to trigger another Travis CI build
+for the new branch.  It will have the same errors as your previous
+build, and can be ignored.
+
+## Manual fixing
+
+Read through the coala-ci output in the Travis build log, and try to correct
+the errors that it reported by editing the files in the repository.
+
+Commit your changes with the following commit message template:
+
+> [DNM] manual coala error fixes
+>
+> Do not merge.
+>
+> These changes are to fix the errors from .... 
+
+Replace `...` with as much information as you can, starting a
+new line manually when the line is approximately 70 characters
+wide.
+
+Push the commit to GitHub, to trigger another Travis CI build.
+
+If your build is not green, repeat the process in this section,
+editing the files again and pushing a new commit to GitHub so
+Travis will provide a fresh coala report with less errors.
+
+If you find that you can not remove an error, or your changes
+to fix one error cause a different error to appear, ignore that
+error and fix the other errors.
+
+When you only have errors that you can not fix, continue to the
+next section of this task.
+
+## Investigate remaining errors on your workstation
+
+If you only have a few minor errors that you can not solve,
+it is worthwhile installing coala and the relevant dependencies
+on your own computer.
+
+Often it is easier to find the syntax and style required by the
+linter if you can quickly edit the problematic line and recheck,
+allowing many combinations to be tested quickly.
+
+If the dependencies are too large for you to download, skip this
+step.
+
+## Report results
+
+Update a wiki page called "Report" in your fork of the selected repository,
+appending the following template into the page and then fill in the answers:
+
+```
+# Lint removal results
+
+<link to the latest Travis build>
+
+<diff link for the changes you made>
+
+Status: Green or Red
+
+## File types
+
+Which file types did you succeed to lint (clean)?
+
+Which file types still have errors? ...
+
+Which bears still report errors?
+
+## Analysis
+
+<Describe the problems that you were not able to fix.>
+
+## Error log
+
+<paste the section of the build log which shows the linting errors>
+
+```
+
+## Assessment
+
+The mentors will read your report, and check your branches on GitHub, and
+the Travis build logs to verify that you followed the steps above.
+
+You may be asked to redo the process if you deviated from the steps above.
+
+## Next task
+
+If you have a green build, with all bears enabled,
+you are ready for the "Implement coala" task.
+
+If you still have a red build, with lots of bears failing,
+you should do this task again with a different repository.
+
+If your red build only has a few errors, your mentor will help
+you decide which of the following tasks you should do:
+
+- "Implement coala - Minimal"
+- "Add a new bear"
+- "Improve a bear"
+
+## StackExchange
+
+### Related StackOverflow tags
+
+[continuous-integration](http://stackoverflow.com/questions/tagged/continuous-integration) |
+[lint](http://stackoverflow.com/questions/tagged/lint) |
+[static-analysis](http://stackoverflow.com/questions/tagged/static-analysis) |
+[git](http://stackoverflow.com/questions/tagged/git) |
+[github](http://stackoverflow.com/questions/tagged/github) |
+[travis-ci](http://stackoverflow.com/questions/tagged/travis-ci) |
+[docker](http://stackoverflow.com/questions/tagged/docker) |
+[bash](http://stackoverflow.com/questions/tagged/bash) |
