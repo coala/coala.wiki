@@ -282,6 +282,11 @@ You may be asked to redo the process if you deviated from the steps above.
 
 ### Related StackOverflow tags
 
-- [docker](http://stackoverflow.com/questions/tagged/docker)
+- [continuous-integration](http://stackoverflow.com/questions/tagged/continuous-integration)
+- [lint](http://stackoverflow.com/questions/tagged/lint)
+- [static-analysis](http://stackoverflow.com/questions/tagged/static-analysis)
+- [git](http://stackoverflow.com/questions/tagged/git)
+- [github](http://stackoverflow.com/questions/tagged/github)
 - [travis-ci](http://stackoverflow.com/questions/tagged/travis-ci)
+- [docker](http://stackoverflow.com/questions/tagged/docker)
 - [bash](http://stackoverflow.com/questions/tagged/bash)
