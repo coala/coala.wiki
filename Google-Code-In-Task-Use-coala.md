@@ -219,7 +219,18 @@ Status: Green or Red
 
 ## File types
 
-Which file types did you enable linting? e.g. .yml, .md, .rst, .js, .css, .json, .csv, .py, .rb, .java
+Which file extensions did you enable linting, and which bears were used?
+
+| Ext.  | Bears used
+| ----- | -----------
+| .yml  | YAMLLintBear
+| .md   |
+| .rst  |
+| .js   |
+| .css  |
+| .py   |
+| .java |
+| etc   |
 
 Which file types are not supported? .pas
 
