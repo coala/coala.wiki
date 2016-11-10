@@ -20,7 +20,7 @@ You can contact us through our [mailing lists](https://github.com/coala/coala/wi
 ##Tasks
 
 ### Create a simple asciinema
---
+
 **Mentors**:
 
 - [username](https://github.com/search?utf8=%E2%9C%93&q=org%3Acoala+author%3Ausername)
@@ -39,7 +39,7 @@ See [complete description](https://github.com/coala/coala/wiki/Google-Code-In-Ta
 **Issue**: Not Applicable.
 
 ### Create an advanced asciinema
---
+
 **Mentors**:
 
 - [username](https://github.com/search?utf8=%E2%9C%93&q=org%3Acoala+author%3Ausername)
@@ -59,7 +59,7 @@ See [complete description](https://github.com/coala/coala/wiki/Google-Code-In-Ta
 **Issue**: Not Applicable.
 
 ### Use coala CI on a popular GitHub repository
---
+
 **Mentors**:
 
 - [sils](https://github.com/search?utf8=%E2%9C%93&q=org%3Acoala+author%3Asils)
@@ -79,7 +79,7 @@ See [complete description](https://github.com/coala/coala/wiki/Google-Code-In-Ta
 **Issue**: Not Applicable.
 
 ### Fix a popular GitHub repository to use coala CI
---
+
 **Mentors**:
 
 - [sils](https://github.com/search?utf8=%E2%9C%93&q=org%3Acoala+author%3Asils)
@@ -102,7 +102,7 @@ See [complete description](https://github.com/coala/coala/wiki/Google-Code-In-Ta
 
 
 ### Create a bear
---
+
 **Mentors**:
 
 - [username](https://github.com/search?utf8=%E2%9C%93&q=org%3Acoala+author%3Ausername)
@@ -121,7 +121,7 @@ See [complete description](https://github.com/coala/coala/wiki/Google-Code-In-Ta
 **Issue**:
 
 ### Task short name
---
+
 **Mentors**:
 
 - [username](https://github.com/search?utf8=%E2%9C%93&q=org%3Acoala+author%3Ausername)
