@@ -19,45 +19,6 @@ You can contact us through our [mailing lists](https://github.com/coala/coala/wi
 
 ##Tasks
 
-### Create a simple asciinema
-
-**Mentors**:
-
-- [username](https://github.com/search?utf8=%E2%9C%93&q=org%3Acoala+author%3Ausername)
-
-**Description**:
-
-Create an asciinema for a coala bear using the example code in the bear's unit test.
-
-See [complete description](https://github.com/coala/coala/wiki/Google-Code-In-Task-Simple-asciinema) :x:
-
-**Requirements**:
-
-- asciinema, supported on Unix and [experimental](https://github.com/asciinema/asciinema/issues/150) on Windows 
-- coala, coala-bears and the dependencies for one bear
-
-**Issue**: Not Applicable.
-
-### Create an advanced asciinema
-
-**Mentors**:
-
-- [username](https://github.com/search?utf8=%E2%9C%93&q=org%3Acoala+author%3Ausername)
-
-**Description**:
-
-Create an advanced asciinema for a coala bear using specially crafted input files to demonstrate various error messages.
-
-See [complete description](https://github.com/coala/coala/wiki/Google-Code-In-Task-Advanced-asciinema) :x:
-
-**Requirements**:
-
-- asciinema, supported on Unix and [experimental](https://github.com/asciinema/asciinema/issues/150) on Windows 
-- coala, coala-bears and the dependencies for one bear
-- git
-
-**Issue**: Not Applicable.
-
 ### Use coala CI on a popular GitHub repository
 
 **Mentors**:
