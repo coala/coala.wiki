@@ -23,9 +23,8 @@ You can contact us through our [mailing lists](https://github.com/coala/coala/wi
 
 **Mentors**:
 
-- [sils](https://github.com/search?utf8=%E2%9C%93&q=org%3Acoala+author%3Asils)
-- [jayvdb](https://github.com/search?utf8=%E2%9C%93&q=org%3Acoala+author%3Ajayvdb)
-- [username](https://github.com/search?utf8=%E2%9C%93&q=org%3Acoala+author%3Ausername)
+- [sils](https://github.com/sils)
+- [jayvdb](https://github.com/jayvdb)
 
 **Description**:
 
@@ -43,9 +42,8 @@ See [complete description](https://github.com/coala/coala/wiki/Google-Code-In-Ta
 
 **Mentors**:
 
-- [sils](https://github.com/search?utf8=%E2%9C%93&q=org%3Acoala+author%3Asils)
-- [jayvdb](https://github.com/search?utf8=%E2%9C%93&q=org%3Acoala+author%3Ajayvdb)
-- [username](https://github.com/search?utf8=%E2%9C%93&q=org%3Acoala+author%3Ausername)
+- [sils](https://github.com/sils)
+- [jayvdb](https://github.com/jayvdb)
 
 **Description**:
 
@@ -66,7 +64,7 @@ See [complete description](https://github.com/coala/coala/wiki/Google-Code-In-Ta
 
 **Mentors**:
 
-- [username](https://github.com/search?utf8=%E2%9C%93&q=org%3Acoala+author%3Ausername)
+- [sils](https://github.com/sils)
 
 **Description**:
 
@@ -85,7 +83,7 @@ See [complete description](https://github.com/coala/coala/wiki/Google-Code-In-Ta
 
 **Mentors**:
 
-- [username](https://github.com/search?utf8=%E2%9C%93&q=org%3Acoala+author%3Ausername)
+- [?](https://github.com/?)
 
 **Description**:
 
