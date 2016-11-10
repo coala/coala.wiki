@@ -2,7 +2,7 @@ Google Code-in is a contest to introduce pre-university students (ages 13-17) to
 
 ###Getting started
 
-coala is a language independent code analysis toolkit. To know more about coala, check out the [FAQs](https://github.com/coala/coala/wiki/FAQ). Follow our [installation guide](http://docs.coala.io/en/latest/Users/Install.html) to install coala onto your desired platform and start using coala with [this](http://docs.coala.io/en/latest/Users/Tutorial.html) guide. Check our [newcomers guide](http://docs.coala.io/en/latest/Developers/Newcomers_Guide.html) to start working with us. If you are new to git, check out our [guide](http://docs.coala.io/en/latest/Developers/Git_Basics.html) which introduces you to basic git commands that would be helpful while working with us. Check out our [documentation](http://docs.coala.io) for more info.
+coala is a language independent code analysis toolkit. To know more about coala, check out the [FAQs](http://docs.coala.io/en/latest/Help/FAQ.html). Follow our [installation guide](http://docs.coala.io/en/latest/Users/Install.html) to install coala onto your desired platform and start using coala with [this](http://docs.coala.io/en/latest/Users/Tutorial.html) guide. Check our [newcomers guide](http://docs.coala.io/en/latest/Developers/Newcomers_Guide.html) to start working with us. If you are new to git, check out our [guide](http://docs.coala.io/en/latest/Developers/Git_Basics.html) which introduces you to basic git commands that would be helpful while working with us. Check out our [documentation](http://docs.coala.io) for more info.
 
 ###Claiming a task
 
