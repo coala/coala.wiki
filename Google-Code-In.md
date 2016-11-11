@@ -29,7 +29,7 @@ You can contact us through our [mailing lists](https://github.com/coala/coala/wi
 
 Create an asciinema for a coala bear using the example code in the bear's unit test.
 
-See [complete description](https://github.com/coala/coala/wiki/Google-Code-In-Task-Simple-asciinema) :x:
+See [complete description](https://github.com/coala/coala/wiki/Google-Code-In-Task-Simple-asciinema) :heavy_check_mark:
 
 **Requirements**:
 
@@ -109,7 +109,7 @@ See [complete description](https://github.com/coala/coala/wiki/Google-Code-In-Ta
 
 Create a new coala bear.
 
-See [complete description](https://github.com/coala/coala/wiki/Google-Code-In-Task-Create-Bear) :heavy_check_mark:
+See [complete description](https://github.com/coala/coala/wiki/Google-Code-In-Task-Create-Bear) :x:
 
 **Requirements**:
 
