@@ -211,3 +211,11 @@ There is more to software quality than linters passing. A wide variety of design
 The goal of this project proposal should be to implement a variety of software metrics for the most important languages, or even language agnostic if possible. A concept for handling and display of software metrics in coala can be part of the proposal.
 
 **Difficulty**: Medium
+
+## Python dead code fixer
+
+Integrate the pyflakes-enhanced AST into coala, and
+
+1. create a bear that wraps a flake8 AST plugins from coala using that AST,
+
+2. create a native bear that uses the pyflakes AST for reporting and auto fixing dead code.  The Python AST can not be directly used for generating a new source file with items removed, however the dead code can be identified and removed from the original source file using the AST.
