@@ -214,8 +214,12 @@ The goal of this project proposal should be to implement a variety of software m
 
 ## Python dead code fixer
 
-Integrate the pyflakes-enhanced AST into coala, and
+**Possible mentor(s)**: @jayvdb
 
-1. create a bear that wraps a flake8 AST plugins from coala using that AST,
+Integrate the [`pyflakes`](https://pypi.python.org/pypi/pyflakes)-enhanced [AST](https://en.wikipedia.org/wiki/Abstract_syntax_tree) into coala so that bears can access it, and
 
-2. create a native bear that uses the pyflakes AST for reporting and auto fixing dead code.  The Python AST can not be directly used for generating a new source file with items removed, however the dead code can be identified and removed from the original source file using the AST.
+1. create two bear that wrap the flake8 AST plugins [`flake8-future-import`](https://github.com/xZise/flake8-future-import) and [`flake8-string-format`](https://github.com/xZise/flake8-string-format) using the pyflakes-enhanced AST.
+
+2. create a native coala bear that uses the pyflakes-enhanced AST for reporting and auto fixing dead code.  The Python AST is an AST, however it contains a [parse tree](https://en.wikipedia.org/wiki/Parse_tree), and in most cases can be used to ["go backwards"](https://greentreesnakes.readthedocs.io/en/latest/tofrom.html#going-backwards) to generate revised source code using the [`meta`](https://pypi.python.org/pypi/meta) package.  Where the AST does not have sufficient information to be used for generating a new source file, the portions of dead code can be identified using the AST and then removed from the original source file.
+
+**Difficulty**: Medium
