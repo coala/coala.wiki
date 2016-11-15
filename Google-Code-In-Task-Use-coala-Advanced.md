@@ -47,6 +47,11 @@ the new branch to GitHub, to trigger another Travis CI build
 for the new branch.  It will have the same errors as your previous
 build, and can be ignored.
 
+```
+git checkout coala-ci-v3
+git checkout -b dnm-coala-ci-manual-fixes
+```
+
 ## Manual fixing
 
 Read through the coala-ci output in the Travis build log, and try to correct
