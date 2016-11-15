@@ -36,6 +36,9 @@ This task is for the second problem, and this task will be conducted
 in the same repository.
 
 Your Travis build should be red from the previous task.
+If you do not have a red build from the previous task,
+repeat the "Use coala" task with another eligible repository
+until you have a red build at the completion of that task.
 
 ## Create a new branch for manual fixes
 
