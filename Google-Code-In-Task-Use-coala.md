@@ -1,6 +1,6 @@
 # Use coala CI on a popular GitHub repository
 
-This is a GCI repeatable "easy" task.
+This is a [coala GCI](https://github.com/coala/coala/wiki/Google-Code-In) repeatable "easy" task.
 
 ## Task
 
