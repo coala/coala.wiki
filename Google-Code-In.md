@@ -123,7 +123,7 @@ See [complete description](https://github.com/coala/coala/wiki/Google-Code-In-Ta
 **Issue**: Not Applicable.
 
 
-### Create a bear
+### Create a linter bear
 
 **Mentors**:
 
@@ -131,13 +131,14 @@ See [complete description](https://github.com/coala/coala/wiki/Google-Code-In-Ta
 
 **Description**:
 
-Create a new coala bear.
+Create a new coala linter bear.
 
-See [complete description](https://github.com/coala/coala/wiki/Google-Code-In-Task-Create-Bear) :x: (https://github.com/coala/engagement/issues/49)
+See [complete description](https://github.com/coala/coala/wiki/Google-Code-In-Task-Create-Linter-Bear) :heavy_check_mark:
 
 **Requirements**:
 
 - coala
+- coala-bears
 - git
 
 **Issue**:
