@@ -1,6 +1,6 @@
 # Create a Simple asciinema
 
-This is a GCI repeatable task.
+This is a [coala GCI](https://github.com/coala/coala/wiki/Google-Code-In) repeatable "easy" task.
 
 **If you use windows, this task may get [very complicated](https://github.com/asciinema/asciinema/issues/150). We recommend to start with something else or to get a linux system for this task if possible.**
 
