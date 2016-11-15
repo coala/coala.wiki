@@ -309,11 +309,14 @@ You may be asked to redo the process if you deviated from the steps above.
 
 ## Next task
 
-After satisfactorily completing this task, the next task depends on whether your
-Travis build was green or red.
+After satisfactorily completing this task, the next task in this series is
+[advanced "Use coala"](https://github.com/coala/coala/wiki/Google-Code-In-Task-Use-coala-Advanced).
+If your Travis build was green, you must find another repository to complete
+the advanced "Use coala" task, as it requires a red build.
 
-- Green: ["Implement coala"](https://github.com/coala/coala/wiki/Google-Code-In-Task-Implement-coala)
-- Red: [advanced "Use coala"](https://github.com/coala/coala/wiki/Google-Code-In-Task-Use-coala-Advanced)
+If your Travis build was green, you may use this repository for the
+["Implement coala"](https://github.com/coala/coala/wiki/Google-Code-In-Task-Implement-coala)
+task, however you must complete the *advanced* "Use coala" task first. 
 
 ## StackExchange
 
