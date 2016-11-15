@@ -173,27 +173,37 @@ as the default Travis CI configuration only works for Ruby projects.
 
 ## Run coala-ci
 
-### Create .coafile
-
-***This can be automated with https://github.com/coala/coala-quickstart/issues/39 ***
-
-Manually create a `.coafile` with one section for each file type in the
-repository. (add more info here)
-
-Test this on your machine using `coala-ci`.
-
-It is very likely that you do not have all the dependencies on your computer,
-so coala-ci will skip those unavailable checks.
-
-### Create .travis.yml
+### Create `.travis.yml`
 
 Copy the configuration to use the coala Docker with Travis from the
 [documentation](http://coala.readthedocs.io/en/latest/Users/Docker_Image.html)
 into a new file `.travis.yml`.
 
+```yaml
+language: generic
+services: docker
+script: docker run --volume=$(pwd):/app --workdir=/app coala/base coala-ci
+```
+
+### Create `.coafile`
+
+***This can be automated with https://github.com/coala/coala-quickstart/issues/39 ***
+
+Manually create a `.coafile` with one section for each file type in the
+repository. At least add `FilenameBear`, `InvalidLinkBear`, `LineCountBear`, and `LineLengthBear`.
+
+Also add `SpaceConsistencyBear` if the repository does not use tabs.
+
+And for YAML files, such as `.travis.yml` added in the previous step, use `YAMLLintBear`.
+
+Test this on your machine using `coala-ci`.
+
+It is very likely that you do not have all the dependencies on your computer,
+so coala-ci will skip any unavailable checks.
+
 ### Start your first coala CI build
 
-Create a new branch called 'coala-ci', and add your files
+Create a new branch called '`coala-ci-v1`', and add your files
 `.coafile` and `.travis.yml` to this branch.
 
 Then commit the two files with the commit message:
@@ -207,7 +217,7 @@ using coala CI.
 
 ### Report initial findings
 
-Create a wiki page called "Report" in your fork of the selected repository,
+Create a wiki page called "GCI Report" in your fork of the selected repository,
 and copy the following template into the page and then fill in the answers:
 
 ```
@@ -223,6 +233,7 @@ Which file extensions did you enable linting, and which bears were used?
 
 | Ext.  | Bears used
 | ----- | -----------
+| .*    | FilenameBear, InvalidLinkBear, LineCountBear, LineLengthBear, SpaceConsistencyBear
 | .yml  | YAMLLintBear
 | .md   |
 | .rst  |
@@ -246,11 +257,11 @@ Which file types had errors? ...
 
 If your Travis CI build is 'green', you can skip this section, and the next section.
 
-Create a new branch called 'dnm-coala-ci-auto-fixes', and change the `.travis.yml`
-from `coala-ci` to `coala-ci --apply-patches; git diff`, and commit using the
+Create a new branch called '`dnm-coala-ci-auto-patched`', and change the `.travis.yml`
+from `coala-ci` to `coala-ci --apply-patches; git diff -w; git diff --exit-code`, and commit using the
 commit message:
 
-> [DNM] Activates coala CI --apply-patches
+> [DNM] Uses coala CI --apply-patches
 
 > Do not merge.
 >
@@ -259,7 +270,7 @@ commit message:
 Push the commit to GitHub, to trigger another Travis CI build.
 
 Load the Travis build log, and extract the patch files printed in the Travis log
-by the `git diff -w` command.
+by the `git diff -w` (ignore whitespace) and `git diff --exit-code` commands.
 
 ### Auto-fixed results
 
@@ -273,14 +284,21 @@ fixed.
 
 Also try to record the types of problems encountered.
 
-Apply this patch to your repository, restore the previous `.travis.yml`,
-commit and push the commit to GitHub.  You can do the restore wit the
-following command:
+Apply these two patch to your repository and push the commit to GitHub.
+Here is a recommended workflow for this step:
 
 ```
-$ git ....
+$ git checkout coala-ci-v1
+$ git checkout -b coala-ci-v2
+$ patch -p1 < /tmp/apply-patches-sans-whitespace-changes.diff
+$ git commit -m "Applies coala non-whitespace patches"
+$ git push
+$ git checkout coala-ci-v1
+$ git checkout -b coala-ci-v3
+$ patch -p1 < /tmp/appy-patches-with-whitespace-changes.diff
+$ git commit -m "Applies coala patches"
+$ git push
 ```
-
 
 ## Assessment
 
