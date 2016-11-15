@@ -25,11 +25,11 @@ This task is an exercise for participants to practise
 
 This task builds on the beginner task called
 [Use coala](https://github.com/coala/coala/wiki/Google-Code-In-Task-Use-coala).
-If you have no done that task, you need to do it as part of this task.
+If you have not done that task, you need to do it as part of this task.
 
-After completing that task, you should have found some of the files
+After completing that task, you should have found some of the files:
 
-1. are types not supported by coala, and/or
+1. are file types not supported by coala, and/or
 2. did not confirm to the linter rules.
 
 This task is for the second problem, and this task will be conducted
@@ -55,10 +55,11 @@ Commit your changes with the following commit message template:
 >
 > Do not merge.
 >
-> These changes are to fix the errors from .... 
+> These changes are to fix coala errors.
+> [add more notes here]
 
-Replace `...` with as much information as you can, starting a
-new line manually when the line is approximately 70 characters
+Replace `[add more notes here]` with as much information as you can,
+starting a new line manually when the line is approximately 70 characters
 wide.
 
 Push the commit to GitHub, to trigger another Travis CI build.
@@ -89,11 +90,11 @@ step.
 
 ## Report results
 
-Update a wiki page called "Report" in your fork of the selected repository,
+Update a wiki page called "coala Report" in your fork of the selected repository,
 appending the following template into the page and then fill in the answers:
 
 ```
-# Lint removal results
+# Manual lint removal results
 
 <link to the latest Travis build>
 
