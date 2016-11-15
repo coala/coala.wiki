@@ -98,6 +98,29 @@ See [complete description](https://github.com/coala/coala/wiki/Google-Code-In-Ta
 
 **Issue**: Not Applicable.
 
+### Implement coala CI on a popular GitHub repository
+
+**Mentors**:
+
+- [sils](https://github.com/sils)
+- [jayvdb](https://github.com/jayvdb)
+
+**Description**:
+
+Implement coala CI on a popular GitHub project using a Docker image on Travis CI,
+after fixing the repository contents to conform to an appropriate set of coala linter rules.
+
+See [complete description](https://github.com/coala/coala/wiki/Google-Code-In-Task-Implement-coala) :heavy_check_mark:
+
+**Requirements**:
+
+- git
+- coala
+- coala-bears
+- text editor
+
+**Issue**: Not Applicable.
+
 
 ### Create a bear
 
@@ -109,7 +132,7 @@ See [complete description](https://github.com/coala/coala/wiki/Google-Code-In-Ta
 
 Create a new coala bear.
 
-See [complete description](https://github.com/coala/coala/wiki/Google-Code-In-Task-Create-Bear) :x:
+See [complete description](https://github.com/coala/coala/wiki/Google-Code-In-Task-Create-Bear) :x: (https://github.com/coala/engagement/issues/49)
 
 **Requirements**:
 
