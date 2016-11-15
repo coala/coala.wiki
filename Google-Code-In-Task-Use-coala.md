@@ -158,14 +158,14 @@ On the repository that you have selected, click the
 ![](https://help.github.com/assets/images/help/repository/fork_button.jpg)
 
 You should be redirected to your own copy of the same repository on GitHub,
-with a URL like `https://github.com/your_username/your_selected_repository`
+with a URL like `https://github.com/your_username/your_selected_repository_name`
 
 ### Activate Travis CI
 
 Log into https://travis-ci.org/ using your GitHub account.
 
 To enable Travis CI on your repository, click Activate builds for the
-repository at `https://travis-ci.org/your_username/your_selected_repository`.
+repository at `https://travis-ci.org/your_username/your_selected_repository_name`.
 
 Then create a new branch "citest" and push it to GitHub, which will trigger
 a new build.  This build will fail unless the project is a Ruby project,
