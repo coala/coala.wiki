@@ -307,6 +307,14 @@ the Travis build logs to verify that you followed the steps above.
 
 You may be asked to redo the process if you deviated from the steps above.
 
+## Next task
+
+After satisfactorily completing this task, the next task depends on whether your
+Travis build was green or red.
+
+- Green: ["Implement coala"](https://github.com/coala/coala/wiki/Google-Code-In-Task-Implement-coala)
+- Red: [advanced "Use coala"](https://github.com/coala/coala/wiki/Google-Code-In-Task-Use-coala-Advanced)
+
 ## StackExchange
 
 ### Related StackOverflow tags
