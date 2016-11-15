@@ -146,8 +146,8 @@ you should do this task again with a different repository.
 If your red build only has a few errors, your mentor will help
 you decide which of the following tasks you should do:
 
-- "Implement coala - Minimal"
-- "Add a new bear"
+- [Implement coala](https://github.com/coala/coala/wiki/Google-Code-In-Task-Implement-coala)
+- [Create bear](https://github.com/coala/coala/wiki/Google-Code-In-Task-Create-Bear)
 - "Improve a bear"
 
 ## StackExchange
