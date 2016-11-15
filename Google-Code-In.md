@@ -14,8 +14,9 @@ You can contact us through our [mailing lists](https://github.com/coala/coala/wi
 
 ###Mentors
 
-- MentorA
-- MentorB
+- [sils](https://github.com/sils)
+- [jayvdb](https://github.com/jayvdb)
+- [srisankethu](https://github.com/srisankethu)
 
 ##Tasks
 
@@ -23,7 +24,7 @@ You can contact us through our [mailing lists](https://github.com/coala/coala/wi
 
 **Mentors**:
 
-- [username](https://github.com/search?utf8=%E2%9C%93&q=org%3Acoala+author%3Ausername)
+- [srisankethu](https://github.com/srisankethu)
 
 **Description**:
 
@@ -42,7 +43,7 @@ See [complete description](https://github.com/coala/coala/wiki/Google-Code-In-Ta
 
 **Mentors**:
 
-- [username](https://github.com/search?utf8=%E2%9C%93&q=org%3Acoala+author%3Ausername)
+- [srisankethu](https://github.com/srisankethu)
 
 **Description**:
 
