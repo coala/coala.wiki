@@ -217,7 +217,7 @@ using coala CI.
 
 ### Report initial findings
 
-Create a wiki page called "GCI Report" in your fork of the selected repository,
+Create a wiki page called "coala Report" in your fork of the selected repository,
 and copy the following template into the page and then fill in the answers:
 
 ```
@@ -302,7 +302,7 @@ $ git push
 
 ## Assessment
 
-The mentors will read your report, and check your branches on GitHub, and
+The mentors will read your "coala Report", and check your branches on GitHub, and
 the Travis build logs to verify that you followed the steps above.
 
 You may be asked to redo the process if you deviated from the steps above.
