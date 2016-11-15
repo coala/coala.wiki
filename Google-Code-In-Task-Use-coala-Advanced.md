@@ -147,7 +147,7 @@ If your red build only has a few errors, your mentor will help
 you decide which of the following tasks you should do:
 
 - [Implement coala](https://github.com/coala/coala/wiki/Google-Code-In-Task-Implement-coala)
-- [Create bear](https://github.com/coala/coala/wiki/Google-Code-In-Task-Create-Linter-Bear)
+- [Create linter bear](https://github.com/coala/coala/wiki/Google-Code-In-Task-Create-Linter-Bear)
 - "Improve a bear"
 
 ## StackExchange
