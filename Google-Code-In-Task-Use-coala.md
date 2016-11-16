@@ -182,7 +182,7 @@ into a new file `.travis.yml`.
 ```yaml
 language: generic
 services: docker
-script: docker run --volume=$(pwd):/app --workdir=/app coala/base coala-ci
+script: docker run --volume=$(pwd):/app --workdir=/app coala/base /bin/bash -c "coala --apply-patches
 ```
 
 ### Create `.coafile`
@@ -258,8 +258,14 @@ Which file types had errors? ...
 If your Travis CI build is 'green', you can skip this section, and the next section.
 
 Create a new branch called '`dnm-coala-ci-auto-patched`', and change the `.travis.yml`
-from `coala-ci` to `coala-ci --apply-patches; git diff -w; git diff --exit-code`, and commit using the
-commit message:
+script from `coala-ci` to:
+
+```
+  - docker run --volume=$(pwd):/app --workdir=/app coala/base:pre /bin/bash -c "pip3 install 'git+https://github.com/jayvdb/coala-quickstart@gh_39'; coala-quickstart --ci; yes 0 | coala --apply-patches --no-orig; coala-ci || true"; git diff -u; git diff --exit-code.
+``
+
+
+Commit using the commit message:
 
 > [DNM] Uses coala CI --apply-patches
 
