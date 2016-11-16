@@ -341,6 +341,9 @@ Affiliations: Microsoft, FOSSASIA
 
 # Sheikh Araf
 
+Mail: arafsheikh@gmail.com
+Range: From February 2016 until now
+
 # Attila
 
 Mail: uran198@gmail.com
