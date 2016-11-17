@@ -175,36 +175,33 @@ as the default Travis CI configuration only works for Ruby projects.
 
 ### Create `.travis.yml`
 
-Copy the configuration to use the coala Docker with Travis from the
+The `.travis.yml` will be based on the sample provided in the
 [documentation](http://coala.readthedocs.io/en/latest/Users/Docker_Image.html)
-into a new file `.travis.yml`.
+with experimental automatic `.coafile` generation.
+
+You can run this procedure on your machine using the commands
+
+```bash
+$ pip3 install 'git+https://github.com/jayvdb/coala-quickstart@gh_39'
+$ coala-quickstart --ci
+$ coala-ci
+```
+
+It is very likely that you do not have all the dependencies on your computer,
+so `coala-quickstart` and `coala-ci` will skip any unavailable checks.
+
+Create `.travis.yml` with the following YAML contents:
 
 ```yaml
 language: generic
 services: docker
-script: docker run --volume=$(pwd):/app --workdir=/app coala/base /bin/bash -c "coala --apply-patches
+script:
+  - docker run --volume=$(pwd):/app --workdir=/app coala/base:pre /bin/bash -c "pip3 install 'git+https://github.com/jayvdb/coala-quickstart@gh_39'; coala-quickstart --ci; coala-ci"
 ```
-
-### Create `.coafile`
-
-***This can be automated with https://github.com/coala/coala-quickstart/issues/39 ***
-
-Manually create a `.coafile` with one section for each file type in the
-repository. At least add `FilenameBear`, `InvalidLinkBear`, `LineCountBear`, and `LineLengthBear`.
-
-Also add `SpaceConsistencyBear` if the repository does not use tabs.
-
-And for YAML files, such as `.travis.yml` added in the previous step, use `YAMLLintBear`.
-
-Test this on your machine using `coala-ci`.
-
-It is very likely that you do not have all the dependencies on your computer,
-so coala-ci will skip any unavailable checks.
 
 ### Start your first coala CI build
 
-Create a new branch called '`coala-ci-v1`', and add your files
-`.coafile` and `.travis.yml` to this branch.
+Create a new branch called '`coala-ci-v1`', and add your `.travis.yml` to this branch.
 
 Then commit the two files with the commit message:
 
@@ -260,10 +257,14 @@ If your Travis CI build is 'green', you can skip this section, and the next sect
 Create a new branch called '`dnm-coala-ci-auto-patched`', and change the `.travis.yml`
 script from `coala-ci` to:
 
+```yaml
+language: generic
+services: docker
+script:
+  - docker run --volume=$(pwd):/app --workdir=/app coala/base:pre /bin/bash -c "pip3 install 'git+https://github.com/jayvdb/coala-quickstart@gh_39'; coala-quickstart --ci; yes 0 | coala --apply-patches --no-orig; coala-ci || true"
+  - git --no-pager diff -w
+  - git --no-pager diff --exit-code
 ```
-  - docker run --volume=$(pwd):/app --workdir=/app coala/base:pre /bin/bash -c "pip3 install 'git+https://github.com/jayvdb/coala-quickstart@gh_39'; coala-quickstart --ci; yes 0 | coala --apply-patches --no-orig; coala-ci || true"; git diff -u; git diff --exit-code.
-``
-
 
 Commit using the commit message:
 
