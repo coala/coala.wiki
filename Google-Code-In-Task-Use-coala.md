@@ -267,7 +267,7 @@ language: generic
 services: docker
 script:
   - docker run --volume=$(pwd):/app --workdir=/app coala/base:pre /bin/bash -c "pip3 install 'git+https://github.com/jayvdb/coala-quickstart@gh_39'; coala-quickstart --ci; yes 0 | coala --apply-patches --no-orig; coala-ci || true"
-  - git --no-pager diff -w
+  - git --no-pager diff --ignore-all-space --ignore-blank-lines
   - git --no-pager diff --exit-code
 ```
 
@@ -307,7 +307,7 @@ dos2unix: converting file log.txt to Unix format...
 
 Manually extract the two patch files from your file to create two files:
 
-- `apply-patches-sans-whitespace-changes.diff` : `git --no-pager diff -w` (ignore whitespace)
+- `apply-patches-sans-whitespace-changes.diff` : `git --no-pager diff --ignore-all-space --ignore-blank-lines`
 - `apply-patches-with-whitespace-changes` : `git --no-pager diff --exit-code`
 
 ### Auto-fixed results
