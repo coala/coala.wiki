@@ -259,8 +259,7 @@ your task.
 If your Travis CI build is 'red', we can try to use `coala --apply-patches`
 to see if the problems can be fixed automatically by `coala`.
 
-Create a new branch called '`dnm-coala-ci-auto-patched`', and change the `.travis.yml`
-script from `coala-ci` to:
+Create a new branch called '`dnm-coala-ci-auto-patched`', and change the `.travis.yml` to:
 
 ```yaml
 language: generic
@@ -271,7 +270,8 @@ script:
   - git --no-pager diff --exit-code
 ```
 
-Commit using the commit message:
+Commit using a commit message that advises people it is not intended
+to be merged:
 
 > [DNM] Uses coala CI --apply-patches
 
@@ -279,14 +279,14 @@ Commit using the commit message:
 >
 > This shows the potential auto-fixes in the Travis CI build log.
 
-Push the commit to GitHub, to trigger another Travis CI build.
+Push the commit to GitHub, which will trigger another Travis CI build.
 
 ### Extract the patches
 
-Load the Travis job.  When it is complete, download the "Raw log".
+Load the Travis build.  When it is complete, download the "Raw log".
 
-It may be very large, so it is better to copy the URL and
-use a program like `wget` to fetch the URL directly to disk
+The log may be very large, so it is better to copy the log URL and
+use a program like `wget` to fetch the log URL directly to disk
 rather than viewing it in a browser.
 
 For example, to download the log of
