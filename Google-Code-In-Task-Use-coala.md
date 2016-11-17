@@ -302,7 +302,7 @@ which you may need to remove on Unix.
 
 ```bash
 $ dos2unix job.log
-dos2unix: converting file log.txt to Unix format...
+dos2unix: converting file job.log to Unix format...
 ```
 
 Manually extract the two patch files from your file to create two files:
