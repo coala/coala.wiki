@@ -276,15 +276,25 @@ Commit using the commit message:
 
 Push the commit to GitHub, to trigger another Travis CI build.
 
-Load the Travis build log, and extract the patch files printed in the Travis log
-by the `git diff -w` (ignore whitespace) and `git diff --exit-code` commands.
+### Extract the patches
+
+Load the Travis job.  When it is complete, download the "Raw log".
+
+It may be very large, so it is better to copy the URL and
+use a program like `wget` to fetch the URL directly to disk
+rather than viewing it in a browser.
+
+Note: The build log contains DOS new line characters, which you may need to remove.
+
+Extract the two patch files printed in the Travis log.
+
+- `apply-patches-sans-whitespace-changes.diff` : `git --no-pager diff -w` (ignore whitespace)
+- `apply-patches-with-whitespace-changes` : `git --no-pager diff --exit-code`
 
 ### Auto-fixed results
 
-Paste the extracted patch into your wiki page.
-
 Create a new section of your wiki page called "Auto-fixes", and paste the extracted
-patch under the new section.
+patches under the new section.
 
 Update your wiki page to briefly describe the problems that were automatically
 fixed.
@@ -297,12 +307,12 @@ Here is a recommended workflow for this step:
 ```
 $ git checkout coala-ci-v1
 $ git checkout -b coala-ci-v2
-$ patch -p1 < /tmp/apply-patches-sans-whitespace-changes.diff
+$ patch -p1 < apply-patches-sans-whitespace-changes.diff
 $ git commit -m "Applies coala non-whitespace patches"
 $ git push
 $ git checkout coala-ci-v1
 $ git checkout -b coala-ci-v3
-$ patch -p1 < /tmp/appy-patches-with-whitespace-changes.diff
+$ patch -p1 < apply-patches-with-whitespace-changes.diff
 $ git commit -m "Applies coala patches"
 $ git push
 ```
