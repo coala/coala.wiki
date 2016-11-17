@@ -250,9 +250,14 @@ Which file types had errors? ...
 
 ```
 
+If your Travis CI build is 'green', you can not use this repository
+to do auto-fixing, and so you should skip to the Assessment phase of
+your task.
+
 ### Auto-fixing errors
 
-If your Travis CI build is 'green', you can skip this section, and the next section.
+If your Travis CI build is 'red', we can try to use `coala --apply-patches`
+to see if the problems can be fixed automatically by `coala`.
 
 Create a new branch called '`dnm-coala-ci-auto-patched`', and change the `.travis.yml`
 script from `coala-ci` to:
