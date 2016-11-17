@@ -289,9 +289,23 @@ It may be very large, so it is better to copy the URL and
 use a program like `wget` to fetch the URL directly to disk
 rather than viewing it in a browser.
 
-Note: The build log contains DOS new line characters, which you may need to remove.
+For example, to download the log of
+[this build](https://travis-ci.org/jayvdb/GitGutter/builds/176574812):
 
-Extract the two patch files printed in the Travis log.
+```bash
+$ wget -O job.log "https://api.travis-ci.org/jobs/176574813/log.txt?deansi=true"
+```
+
+Note: `deansi=true` in that URL will the remove ANSI sequences that added color
+to the log.  However the log will still contain DOS new line characters,
+which you may need to remove on Unix.
+
+```bash
+$ dos2unix job.log
+dos2unix: converting file log.txt to Unix format...
+```
+
+Manually extract the two patch files from your file to create two files:
 
 - `apply-patches-sans-whitespace-changes.diff` : `git --no-pager diff -w` (ignore whitespace)
 - `apply-patches-with-whitespace-changes` : `git --no-pager diff --exit-code`
