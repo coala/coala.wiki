@@ -102,6 +102,11 @@ For example, [coala/coala](https://github.com/coala/coala/commits/master)
 does have these indicators, while the
 [linux kernel](https://github.com/torvalds/linux/commits/master) does not.
 
+One exception is that sometimes the status indicator is only showing
+that a publish process was successful, such as the "GitHub Pages" job at
+[github/open-source-survey](https://github.com/github/open-source-survey/commits/master).
+This is not Continuous Integration, and may can be ignored.
+
 Also look for "`[username] committed with [software]`", which means that
 the software is controlling the pushes, and typically the software is
 performing Continuous Integration that is not visible on GitHub.
