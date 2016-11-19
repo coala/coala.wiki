@@ -54,6 +54,9 @@ git checkout -b dnm-coala-ci-manual-fixes
 
 ## Manual fixing
 
+Edit `.coafile` to remove the section `coalaBear`.
+(see https://github.com/coala/coala-quickstart/issues/44)
+
 Read through the coala-ci output in the Travis build log, and try to correct
 the errors that it reported by editing the files in the repository.
 
