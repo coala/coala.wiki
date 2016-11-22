@@ -126,6 +126,7 @@ After satisfactorily completing this task, the next task in this series is
 
 ### Related StackOverflow tags
 
+[coala](http://stackoverflow.com/questions/tagged/coala) |
 [bash](http://stackoverflow.com/questions/tagged/bash) |
 [lint](http://stackoverflow.com/questions/tagged/lint) |
 [static-analysis](http://stackoverflow.com/questions/tagged/static-analysis) |
