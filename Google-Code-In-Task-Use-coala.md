@@ -4,15 +4,16 @@ This is a [coala GCI](https://github.com/coala/coala/wiki/Google-Code-In) repeat
 
 ## Task
 
-Use coala CI on a popular GitHub project using a Docker image on Travis CI,
-and report the results to the coala developers.
+Use coala CI on a popular GitHub project, of your choice, using a Docker image
+on Travis CI, and report the results to the coala developers.
 
 This activity is done entirely in your own repositories, and does not involve
 interacting with other OSS projects.
 
-Do NOT submit any changes to another OSS project.
+Please do NOT submit any changes to another OSS project in this beginner task.
 There is a separate GCI task for submitting your changes to other OSS projects,
-*after* a coala developer has reviewed and accepted your work for this task.
+which you can commence *after* a coala developer has reviewed and accepted
+your work for this task.
 
 ## Objective
 
