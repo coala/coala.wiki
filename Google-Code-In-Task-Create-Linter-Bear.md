@@ -123,6 +123,7 @@ You may be asked to redo the process if you deviated from the steps above.
 
 ### Related StackOverflow tags
 
+[coala](http://stackoverflow.com/questions/tagged/coala) |
 [continuous-integration](http://stackoverflow.com/questions/tagged/continuous-integration) |
 [lint](http://stackoverflow.com/questions/tagged/lint) |
 [static-analysis](http://stackoverflow.com/questions/tagged/static-analysis) |
