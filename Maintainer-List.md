@@ -71,9 +71,6 @@ Ngoulla Asnel Christian
 Simone Esposito
 @chauffer
 
-coala-bot
-@coala-bot
-
 Rishav Kumar
 @aptrishu
 
