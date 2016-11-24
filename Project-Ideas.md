@@ -1,6 +1,6 @@
 # Things to Know Before Applying
 
-Please see also https://github.com/coala-analyzer/coala/wiki/Writing-a-Thesis-with-coala if you're interested in scientific work. Students are expected to work out a full project proposal in cooperation with us, especially the mentor. Any application without prior contribution to coala cannot be evaluated and will be rejected. We will help you aiming your proposal to reasonable goals but we won't proofread it. (You can ask fellow students to do that!)
+Please see also https://github.com/coala/coala/wiki/Writing-a-Thesis-with-coala if you're interested in scientific work. Students are expected to work out a full project proposal in cooperation with us, especially the mentor. Any application without prior contribution to coala cannot be evaluated and will be rejected. We will help you aiming your proposal to reasonable goals but we won't proofread it. (You can ask fellow students to do that!)
 
 http://coala.io/newcomers will help you getting started with coala.
 
@@ -23,7 +23,7 @@ The following people will likely be mentoring GSoC in 2017:
 - [@adtac](https://github.com/adtac)
 - (Add your name here)
 
-If you have particular questions or problems with a mentor (or an admin), feel free to approach our GSoC administrators privately on [Gitter](https://gitter.im/coala-analyzer/coala/gsoc) so we can help you resolving it. If you have problems contacting your mentors, contact us ASAP.
+If you have particular questions or problems with a mentor (or an admin), feel free to approach our GSoC administrators privately on [Gitter](https://gitter.im/coala/coala/gsoc) so we can help you resolving it. If you have problems contacting your mentors, contact us ASAP.
 
 ## Working out a Proposal
 
@@ -41,13 +41,13 @@ Please follow the **proposal template** at [PSF-ApplicationTemplate2016](https:/
 
 **In the `code sample` section:** Please list links to your contributions to coala **or any other OpenSource project**. Your contributions may or may not be available on github or related to coala!
 For example, to list your contributions to coala you can mention:
- - https://github.com/coala-analyzer/coala/commits/master?author=YOUR_USER_NAME for coala repo
- - https://github.com/coala-analyzer/coala-bears/commits/master?author=YOUR_USER_NAME for coala-bears repo
+ - https://github.com/coala/coala/commits/master?author=YOUR_USER_NAME for coala repo
+ - https://github.com/coala/coala-bears/commits/master?author=YOUR_USER_NAME for coala-bears repo
 You may also mention specific issues/commits using the commit id if you want us to take a look at that.
 
 **In the `extra information` section:** We'd like the following sub-org specific info for coala:
 
-- Will you be able to join us for a conference such as EuroPython or GUADEC and present your work if at least partial sponsorship will be provided? (See https://github.com/coala-analyzer/coala/wiki/Conferences-Upcoming)
+- Will you be able to join us for a conference such as EuroPython or GUADEC and present your work if at least partial sponsorship will be provided? (See https://github.com/coala/coala/wiki/Conferences-Upcoming)
 - We love having twitter handles so we can tell people publicly about your great project and successes at <https://twitter.com/coala_analyzer>! (Not required but recommended.)
 
 If needed, you can get further information about GSoC at <http://write.flossmanuals.net/gsocstudentguide/what-is-google-summer-of-code/>.
@@ -76,7 +76,7 @@ That needs some concept (to be worked out for the proposal together with us befo
 
 **Requirements**: Talk to us about your proposal! The concept needs to be solid.
 
-**Related issue(s)**: https://github.com/coala-analyzer/coala/issues/1021
+**Related issue(s)**: https://github.com/coala/coala/issues/1021
 
 
 ***
@@ -128,7 +128,7 @@ On this way it would be useful retrieving profiling information while debugging/
 
 **Requirements**: Familiarity with `pdb` is a plus.
 
-**Related issue(s)**: https://github.com/coala-analyzer/coala/issues/565, https://github.com/coala-analyzer/coala/issues/1101
+**Related issue(s)**: https://github.com/coala/coala/issues/565, https://github.com/coala/coala/issues/1101
 
 
 ***
@@ -198,7 +198,7 @@ but we're flexible about this.)
 
 **Difficulty**: Medium
 
-**Related issue(s)**: https://github.com/coala-analyzer/website/issues
+**Related issue(s)**: https://github.com/coala/website/issues
 
 ***
 
