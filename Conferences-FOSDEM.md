@@ -35,8 +35,9 @@ Go ahead and apply for talks if you want to actively participate in Fosdem 2017!
 ***
 
 - [x] Stands ~~(deadline: 31. October)~~
-    - @fneu applied for a stand already
-    - feedback expected on November 14th 
+    - [We have a stand!](https://fosdem.org/2017/stands/)  
+       Building K, level 2, same as last year.
+
 
 ***
 
