@@ -13,6 +13,12 @@ TASKLIST
 - [ ] design flyers (@cw1, @sils1297)
 - [ ] Print stickers!
 
+
+Hackathon:
+----------
+In advance of the conference, @sils will organize a small hackathon from February 1st through 3rd. Hackathons are great opportunities to intensively collaborate and get ~~shit~~ stuff done. The hackathon will be held at a location in close proximity to the FOSDEM campus. Everybody is welcome to join.
+
+
 Participation:
 --------------
 **who's coming? Add yourself here:** @sils1297, @fneu, @seblat
