@@ -219,6 +219,12 @@ Then commit the two files with the commit message:
 Push the commit to your GitHub fork, which will trigger a new Travis build
 using coala CI.
 
+Load the Travis build log in your web browser.
+
+It should look like:
+
+- https://travis-ci.org/jayvdb/HC/builds/178769602
+
 ### Report initial findings
 
 Create a wiki page called "coala Report" in your fork of the selected repository,
