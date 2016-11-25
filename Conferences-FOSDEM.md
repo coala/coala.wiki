@@ -23,7 +23,7 @@ Go ahead and apply for talks if you want to actively participate in Fosdem 2017!
 
 ***
 
-- [ ] Main Track Talks (deadline: October 10th for first batch, October 31st for final batch)
+- [x] Main Track Talks ~~(deadline: October 10th for first batch, October 31st for final batch)~~
     - *feel free to apply; mention your name and topic below*
     - Growing an OS Community (applied, @sils)
     - Built a project your users love: How to use Lean Startup and Business Development Methods to tweak your user benefits (applied, @seblat)
@@ -40,7 +40,7 @@ Go ahead and apply for talks if you want to actively participate in Fosdem 2017!
 
 ***
 
-- [ ] Lightning talks (deadline: November 25th.)
+- [x] Lightning talks ~~(deadline: November 25th.)~~
     - *feel free to apply; mention your name and topic below*
     - Setting up Code Analysis for your Project (applied, @sils)
     - IGitt - A git interface for all platforms (applied, @sils)
