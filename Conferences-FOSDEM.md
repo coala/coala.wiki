@@ -44,6 +44,7 @@ Go ahead and apply for talks if you want to actively participate in Fosdem 2017!
     - *feel free to apply; mention your name and topic below*
     - Setting up Code Analysis for your Project (applied, @sils)
     - IGitt - A git interface for all platforms (applied, @sils)
+    - coala - static analysis for all languages (applied, @fneu)
 
 ***
 
@@ -54,7 +55,6 @@ Who wants to talk? - *everybody can and should!*
 Possible talk ideas, more welcome:
 
 - Setting up Code Analysis (Talk/Lightning Talk/Workshop, 5 minutes to 3 hours)
-- What is coala? (Talk/Lightning Talk, 2.5 to 30 minutes)
 - Growing an Open Source Community (Talk/Lightning Talk, 5 to 45 minutes)
 - Contributing to Open Source (Talk/Workshop, 30 minutes to 7 hours)
 - Any cool coala project you worked on
