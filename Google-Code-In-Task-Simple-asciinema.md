@@ -58,7 +58,7 @@ The coala bear [BearName] does not have an asciinema.
 
 ### GitHub issue assignment
 
-Follow [Step 3 of the newcomers guide](http://docs.coala.io/en/latest/Developers/Newcomers_Guide.html#step-3-picking-up-an-issue)
+Follow [the newcomers guide to Step 3](http://docs.coala.io/en/latest/Developers/Newcomers_Guide.html#step-3-picking-up-an-issue)
 to be assigned the issue you have created.
 
 ## Installation
