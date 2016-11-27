@@ -49,7 +49,7 @@ See [complete description](https://github.com/coala/coala/wiki/Google-Code-In-Ta
 
 Create an advanced asciinema for a coala bear using specially crafted input files to demonstrate various error messages.
 
-See [complete description](https://github.com/coala/coala/wiki/Google-Code-In-Task-Advanced-asciinema) :x:
+See [complete description](https://github.com/coala/coala/wiki/Google-Code-In-Task-Advanced-asciinema) :heavy_check_mark:
 
 **Requirements**:
 
