@@ -41,10 +41,10 @@ You can select any bear which has an asciinema but you don't think it is satisfa
 `https://github.com/coala/coala-bears/search?q=asciinema+[lintername]`
 
 If you can find an asciinema issue or pull request for the bear that
-you have found that is missing an asciinema, check if someone is already
-working on that asciiname.
+you have found, check if someone is already
+working on that asciinema.
 
-If someone is working on it, go back to the previous section.
+If someone is working on it, check his thoughts about improving the bear, consider adding them to the issue. Go back to the previous section.
 
 If nobody is working on it, skip the next section.
 
