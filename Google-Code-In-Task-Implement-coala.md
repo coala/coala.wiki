@@ -22,7 +22,7 @@ This task builds on the
 [Use coala "Advanced"](https://github.com/coala/coala/wiki/Google-Code-In-Task-Use-coala-Advanced)
 task.
 
-If you have not done that task, you need to do it first task.
+If you have not done that task, you need to do it first.
 
 Your latest build should be green.
 If your build is not green, repeat the "Use coala" and "Use coala Advanced" tasks
