@@ -334,14 +334,25 @@ fixed.
 Also try to record the types of problems encountered.
 
 Apply these two patch to your repository and push the commit to GitHub.
+
+The first patch, without(sans) whitespace, may fail to apply.  That is OK.
+Ignore the errors and continue with the second patch.
+
 Here is a recommended workflow for this step:
+
+Apply without whitespace
 
 ```
 $ git checkout coala-ci-v1
 $ git checkout -b coala-ci-v2
-$ patch -p1 < apply-patches-sans-whitespace-changes.diff
+$ patch -p1 < apply-patches-sans-whitespace-changes.diff  # ignore any errors
 $ git commit -m "Applies coala non-whitespace patches"
 $ git push
+```
+
+Apply with whitespace
+
+```
 $ git checkout coala-ci-v1
 $ git checkout -b coala-ci-v3
 $ patch -p1 < apply-patches-with-whitespace-changes.diff
