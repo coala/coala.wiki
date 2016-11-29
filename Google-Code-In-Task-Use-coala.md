@@ -205,11 +205,11 @@ You can now go to your repository in Travis CI, and see a "green" build.
 Click on "Show all checks", and then the "Details" links that appears.
 
 You will be taken to a page like
-[this build of gci16.fossasia.org](https://travis-ci.org/jayvdb/gci16.fossasia.org/builds/179704896).
+[this build of jayvdb/gci16.fossasia.org](https://travis-ci.org/jayvdb/gci16.fossasia.org/builds/179704896).
 
 This was just a test build.  Click Back in your browser, and close that Pull Request.
 
-Do NOT merge that Pull Request.  Click "Close Pull Request". 
+Do **NOT** merge that Pull Request.  Click "Close Pull Request". 
 
 ## Run coala-ci
 
