@@ -8,8 +8,9 @@ repeatable [2016 task](https://codein.withgoogle.com/dashboard/tasks/56653859279
 Use coala CI on a popular GitHub project, of your choice, using a Docker image
 on Travis CI, and report the results to the coala developers.
 
-This activity is done entirely in your own repositories, and does not involve
-interacting with other OSS projects.
+This activity is done entirely using a web browser in your own repositories on GitHub,
+and does not involve interacting with other OSS projects, or installing or using
+any software on your own computer.
 
 Please do NOT submit any changes to another OSS project in this beginner task.
 There is a separate GCI task for submitting your changes to other OSS projects,
