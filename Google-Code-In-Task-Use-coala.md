@@ -185,8 +185,8 @@ using the configuration in a special file called [`.travis.yml`](https://docs.tr
 On your GitHub repository page, such as `https://github.com/your_username/your_selected_repository_name`,
 click "Create new file".
 
-In the file name input box, enter `.travis.yml`, and in the file contents textarea:
-add the following and click "Commit new file" at the bottom of the page.
+In the file name input box, enter `.travis.yml`, and in the file contents textarea
+add the following:
 
 ```yaml
 language: generic
@@ -211,52 +211,91 @@ This was just a test build.  Click Back in your browser, and close that Pull Req
 
 Do **NOT** merge that Pull Request.  Click "Close Pull Request". 
 
-## Run coala-ci
+## Run coala in continuous integration mode
 
-### Create `.travis.yml`
+### Using coala CI on your own computer
 
-The `.travis.yml` will be based on the sample provided in the
-[documentation](http://coala.readthedocs.io/en/latest/Users/Docker_Image.html)
-with experimental automatic `.coafile` generation.
+**NOTE**: this section can be skipped
 
-You can run this procedure on your machine using the commands
+If you know how to set up Python, pip, git, etc. on your computer,
+you can run this procedure on your machine using the following commands,
+replacing `your_username` and `your_selected_repository_name`
+appropriately, to see coala operating in CI mode.
+
+First try to install `coala`, `coala-bears` and `coala-quickstart`:
 
 ```bash
-$ pip3 install 'git+https://github.com/jayvdb/coala-quickstart@gh_39'
+$ pip3 install coala~=0.8 coala-bears~=0.8 'git+https://github.com/jayvdb/coala-quickstart@gh_39'
+```
+
+coala and coala-bears have many Python dependencies which are 'pinned' at
+specific version ranges that the development team uses in testing, and these
+versions may conflict with other software that you have installed.  If you see
+an error message after the above command, you should skip to the next section.
+
+If the installation was successful, you can now clone your fork of the repository,
+and run coala in continuous integration mode:
+
+```
+$ git clone https://github.com/your_username/your_selected_repository_name
+$ cd your_selected_repository_name
 $ coala-quickstart --ci
 $ coala-ci
 ```
 
 It is very likely that you do not have all the dependencies on your computer,
-so `coala-quickstart` and `coala-ci` will skip any unavailable checks.
+so `coala-quickstart` and `coala` will skip any unavailable checks.
 
-Create `.travis.yml` with the following YAML contents:
+So this section is only useful to see it working on your own computer.
 
-```yaml
-language: generic
-services: docker
-script:
-  - docker run --volume=$(pwd):/app --workdir=/app coala/base:pre /bin/bash -c "pip3 install 'git+https://github.com/jayvdb/coala-quickstart@gh_39'; coala-quickstart --ci; coala-ci"
-```
+### Create `.travis.yml`
 
-### Start your first coala CI build
+As installing `coala`, `coala-bears` and all of the dependencies is a complex
+process, the coala team provides a Docker image which has everything installed
+and ready to be used.
 
-Create a new branch called '`coala-ci-v1`', and add your `.travis.yml` to this branch.
+Your `.travis.yml` will be based on the sample provided in the
+[documentation](http://coala.readthedocs.io/en/latest/Users/Docker_Image.html)
+with experimental automatic `.coafile` generation.
 
-Then commit the two files with the commit message:
+On your GitHub repository page, such as `https://github.com/your_username/your_selected_repository_name`,
+click "Create new file".
 
-> Adds Travis CI using coala CI Docker
->
-> coala CI provides linting for many file types.
+Fill in the form:
 
-Push the commit to your GitHub fork, which will trigger a new Travis build
-using coala CI.
+1. In the file name input box, enter `.travis.yml`.
 
-Load the Travis build log in your web browser.
+2. In the file contents textarea, add the following
 
-It should look like:
+   ```yaml
+   language: generic
+   services: docker
+   script:
+     - touch .gitignore
+     - docker run --volume=$(pwd):/app --workdir=/app coala/base:0.8 /bin/bash -c "pip3 install 'git+https://github.com/jayvdb/coala-quickstart@gh_39'; coala-quickstart --ci; coala-ci"
+   ```
+
+3. In the "Commit new file" section,
+
+   3.1. In the short commit message text field, add "Add Travis CI using coala CI Docker"
+
+   3.2. Select "Create a new branch for this commit and start a pull request".
+
+   3.3. In the text field under that, replace the sample new branch name with `coala-ci-v1`.
+
+4. Click "Propose new file".
+
+You will be taken to a "Open a pull request" page, which you can ignore.
+You have already created the branch `coala-ci-v1`, with a commit,
+which has triggered another Travis CI build.
+
+You can now go to the [Travis CI build](https://travis-ci.org/) list and watch
+your coala CI build occur in real time.
+
+It should look like these:
 
 - https://travis-ci.org/jayvdb/HC/builds/178769602
+- https://travis-ci.org/jayvdb/gci16.fossasia.org/builds/179832299
 
 ### Report initial findings
 
@@ -311,7 +350,8 @@ Create a new branch called '`dnm-coala-ci-auto-patched`', and change the `.travi
 language: generic
 services: docker
 script:
-  - docker run --volume=$(pwd):/app --workdir=/app coala/base:pre /bin/bash -c "pip3 install 'git+https://github.com/jayvdb/coala-quickstart@gh_39'; coala-quickstart --ci; yes 0 | coala --apply-patches --no-orig; coala-ci || true"
+  - touch .gitignore
+  - docker run --volume=$(pwd):/app --workdir=/app coala/base:0.8 /bin/bash -c "pip3 install 'git+https://github.com/jayvdb/coala-quickstart@gh_39'; coala-quickstart --ci; yes 0 | coala --apply-patches --no-orig; coala-ci || true"
   - git --no-pager diff --ignore-all-space --ignore-blank-lines
   - git --no-pager diff --exit-code
 ```
