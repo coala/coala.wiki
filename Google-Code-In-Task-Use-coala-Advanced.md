@@ -40,6 +40,40 @@ If you do not have a red build from the previous task,
 repeat the "Use coala" task with another eligible repository
 until you have a red build at the completion of that task.
 
+### Apply the patches
+
+From the previous task, you should have two patch files.
+
+- `apply-patches-sans-whitespace-changes.diff` : `git --no-pager diff --ignore-all-space --ignore-blank-lines`
+- `apply-patches-with-whitespace-changes.diff` : `git --no-pager diff --exit-code`
+
+Apply these two patch to your repository and push the commit to GitHub.
+
+The first patch, without(sans) whitespace, may fail to apply.  That is OK.
+Ignore the errors and continue with the second patch.
+
+Here is a recommended workflow for this step:
+
+Apply the "without whitespace" patch:
+
+```
+$ git checkout coala-ci-v1
+$ git checkout -b coala-ci-v2
+$ patch -p1 < apply-patches-sans-whitespace-changes.diff  # ignore any errors
+$ git commit -m "Applies coala non-whitespace patches"
+$ git push
+```
+
+Apply the "with whitespace" patch:
+
+```
+$ git checkout coala-ci-v1
+$ git checkout -b coala-ci-v3
+$ patch -p1 < apply-patches-with-whitespace-changes.diff
+$ git commit -m "Applies coala patches"
+$ git push
+```
+
 ## Create a new branch for manual fixes
 
 Create a new branch called 'dnm-coala-ci-manual-fixes', and push
@@ -50,6 +84,7 @@ build, and can be ignored.
 ```
 git checkout coala-ci-v3
 git checkout -b dnm-coala-ci-manual-fixes
+git push
 ```
 
 ## Manual fixing
