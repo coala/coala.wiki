@@ -171,12 +171,45 @@ with a URL like `https://github.com/your_username/your_selected_repository_name`
 
 Log into https://travis-ci.org/ using your GitHub account.
 
-To enable Travis CI on your repository, click Activate builds for the
-repository at `https://travis-ci.org/your_username/your_selected_repository_name`.
+To enable Travis CI on your fork of the repository, go to
+[your profile](https://travis-ci.org/profile).  Then
 
-Then create a new branch "citest" and push it to GitHub, which will trigger
-a new build.  This build will fail unless the project is a Ruby project,
-as the default Travis CI configuration only works for Ruby projects.
+1. click "Sync account"
+2. scroll down to find your fork and click beside the grey "X" to make it a blue tick.
+
+### Trigger a Travis CI test build
+
+Every time there is a commit to your fork, Travis CI will attempt to build the project,
+using the configuration in a special file called [`.travis.yml`](https://docs.travis-ci.com/user/customizing-the-build).
+
+On your GitHub repository page, such as `https://github.com/your_username/your_selected_repository_name`,
+click "Create new file".
+
+In the file name input box, enter `.travis.yml`, and in the file contents textarea:
+add the following and click "Commit new file" at the bottom of the page.
+
+```yaml
+language: generic
+```
+
+At the bottom of the page, select "Create a new branch for this commit and start a pull request"
+and click "Propose new file".
+
+You will be taken to a "Open a pull request" page.
+This is submitting a Pull Request to your own repository.
+Click "Create Pull Request".
+
+You will be taken to a "Create .travis.yml" Pull Request,
+and very soon after a green "All checks have passed" should appear. 
+You can now go to your repository in Travis CI, and see a "green" build.
+Click on "Show all checks", and then the "Details" links that appears.
+
+You will be taken to a page like
+[this build of gci16.fossasia.org](https://travis-ci.org/jayvdb/gci16.fossasia.org/builds/179704896).
+
+This was just a test build.  Click Back in your browser, and close that Pull Request.
+
+Do NOT merge that Pull Request.  Click "Close Pull Request". 
 
 ## Run coala-ci
 
