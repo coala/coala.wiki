@@ -215,7 +215,7 @@ Do **NOT** merge that Pull Request.  Click "Close Pull Request".
 
 ### Using coala CI on your own computer
 
-**NOTE**: this section can be skipped
+**NOTE**: This section is optional and can be skipped
 
 If you know how to set up Python, pip, git, etc. on your computer,
 you can run this procedure on your machine using the following commands,
@@ -344,7 +344,14 @@ your task.
 If your Travis CI build is 'red', we can try to use `coala --apply-patches`
 to see if the problems can be fixed automatically by `coala`.
 
-Create a new branch called '`dnm-coala-ci-auto-patched`', and change the `.travis.yml` to:
+On your GitHub repository page, such as `https://github.com/your_username/your_selected_repository_name`:
+
+1. click "branches",
+2. click on the `coala-ci-v1` branch you have created,
+3. click on the file `.travis.yml` that you created,
+4. click on the ["Edit this file"](https://help.github.com/articles/editing-files-in-your-repository/) button. 
+
+Replace the contents of the file with the following:
 
 ```yaml
 language: generic
@@ -356,16 +363,16 @@ script:
   - git --no-pager diff --exit-code
 ```
 
-Commit using a commit message that advises people it is not intended
-to be merged:
+In the "Commit changes" box under the file contents
 
-> [DNM] Uses coala CI --apply-patches
+1. Set the commit message to "[DNM] Uses coala CI --apply-patches"
+2. Select "Create a new branch for this commit and start a pull request."
+3. In the text field under that, replace the sample new branch name with `dnm-coala-ci-auto-patched`.
+4. Click "Propose file change".
 
-> Do not merge.
->
-> This shows the potential auto-fixes in the Travis CI build log.
+This will create a commit and trigger another Travis CI build.
 
-Push the commit to GitHub, which will trigger another Travis CI build.
+It will also load a page called "Open a pull request", which you should ignore.
 
 ### Extract the patches
 
@@ -391,10 +398,11 @@ $ dos2unix job.log
 dos2unix: converting file job.log to Unix format...
 ```
 
-Manually extract the two patch files from your file to create two files:
+Manually extract the two patch files from your log file
+to create two files:
 
 - `apply-patches-sans-whitespace-changes.diff` : `git --no-pager diff --ignore-all-space --ignore-blank-lines`
-- `apply-patches-with-whitespace-changes` : `git --no-pager diff --exit-code`
+- `apply-patches-with-whitespace-changes.diff` : `git --no-pager diff --exit-code`
 
 ### Auto-fixed results
 
@@ -405,33 +413,6 @@ Update your wiki page to briefly describe the problems that were automatically
 fixed.
 
 Also try to record the types of problems encountered.
-
-Apply these two patch to your repository and push the commit to GitHub.
-
-The first patch, without(sans) whitespace, may fail to apply.  That is OK.
-Ignore the errors and continue with the second patch.
-
-Here is a recommended workflow for this step:
-
-Apply without whitespace
-
-```
-$ git checkout coala-ci-v1
-$ git checkout -b coala-ci-v2
-$ patch -p1 < apply-patches-sans-whitespace-changes.diff  # ignore any errors
-$ git commit -m "Applies coala non-whitespace patches"
-$ git push
-```
-
-Apply with whitespace
-
-```
-$ git checkout coala-ci-v1
-$ git checkout -b coala-ci-v3
-$ patch -p1 < apply-patches-with-whitespace-changes.diff
-$ git commit -m "Applies coala patches"
-$ git push
-```
 
 ## Assessment
 
