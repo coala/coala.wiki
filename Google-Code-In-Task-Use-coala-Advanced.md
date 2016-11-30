@@ -76,8 +76,11 @@ $ git push
 
 **NOTE**: If `patch -p1 < apply-patches-with-whitespace-changes.diff` fails with
 a message "Reversed (or previously applied) patch detected! Assume -R?  [n]",
-press `n` to quit.  As there is nothing to commit, skip the `git commit ...`, and
-finish this section with `git push`.
+press Control-C to quit, or press Enter, and then after "Apply anyway? [n]",
+press Enter again.
+
+As there is nothing to commit, skip the `git commit ...`, and finish this section
+with `git push`.
 
 ## Create a new branch for manual fixes
 
