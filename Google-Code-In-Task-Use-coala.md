@@ -361,8 +361,8 @@ script:
   - touch .gitignore
   - docker run --volume=$(pwd):/app --workdir=/app coala/base:0.8 /bin/bash -c "pip3 install 'git+https://github.com/jayvdb/coala-quickstart@gh_39'; coala-quickstart --ci; yes 0 | coala --apply-patches --no-orig; coala-ci || true"
   - git add --all
-  - git --no-pager diff --find-renames --ignore-all-space --ignore-blank-lines
-  - git --no-pager diff --find-renames --exit-code
+  - git --no-pager diff --cached --find-renames --ignore-all-space --ignore-blank-lines
+  - git --no-pager diff --cached --find-renames --exit-code
 ```
 
 In the "Commit changes" box under the file contents
@@ -392,19 +392,20 @@ $ wget -O job.log "https://api.travis-ci.org/jobs/176574813/log.txt?deansi=true"
 ```
 
 Note: `deansi=true` in that URL will the remove ANSI sequences that added color
-to the log.  However the log will still contain DOS new line characters,
-which you may need to remove on Unix.
+to the log.  However the log will still contain DOS new line characters.
+
+If you are on a Unix machine, you should fix the DOS new line characters.
 
 ```bash
 $ dos2unix job.log
 dos2unix: converting file job.log to Unix format...
 ```
 
-Manually extract the two patch files from your log file
-to create two files:
+Now open `job.log` in a text editor and find the two patch files at the bottom of `job.log`,
+and create two new files with the patch files:
 
-- `apply-patches-sans-whitespace-changes.diff` : `git --no-pager diff --ignore-all-space --ignore-blank-lines`
-- `apply-patches-with-whitespace-changes.diff` : `git --no-pager diff --exit-code`
+1. `apply-patches-sans-whitespace-changes.diff` : `git --no-pager diff --cached --find-renames --ignore-all-space --ignore-blank-lines`
+2. `apply-patches-with-whitespace-changes.diff` : `git --no-pager diff --cached --find-renames --exit-code`
 
 ### Auto-fixed results
 
