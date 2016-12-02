@@ -237,11 +237,16 @@ Fill in the form:
 2. In the file contents textarea, add the following
 
    ```yaml
+   ---
    language: generic
    services: docker
    script:
      - touch .gitignore
-     - docker run --volume=$(pwd):/app --workdir=/app coala/base:0.8 /bin/bash -c "pip3 install 'git+https://github.com/jayvdb/coala-quickstart@gh_39'; coala-quickstart --ci; coala-ci"
+     - >
+       docker run --volume=$(pwd):/app --workdir=/app coala/base:0.8 /bin/bash -c
+       "pip3 install 'git+https://github.com/jayvdb/coala-quickstart@gh_39';
+       coala-quickstart --ci;
+       coala-ci"
    ```
 
 3. In the "Commit new file" section,
@@ -320,17 +325,29 @@ On your GitHub repository page, such as `https://github.com/your_username/your_s
 3. click on the file `.travis.yml` that you created,
 4. click on the ["Edit this file"](https://help.github.com/articles/editing-files-in-your-repository/) button. 
 
+We are going to add `coala --apply-patches`, and then use `git diff` to
+show us what changes were automatically made.
+
 Replace the contents of the file with the following:
 
 ```yaml
+---
+env:
+  global:
+    - PAGER=cat
 language: generic
 services: docker
 script:
   - touch .gitignore
-  - docker run --volume=$(pwd):/app --workdir=/app coala/base:0.8 /bin/bash -c "pip3 install 'git+https://github.com/jayvdb/coala-quickstart@gh_39'; coala-quickstart --ci; yes 0 | coala --apply-patches --no-orig; coala-ci || true"
+  - >
+    docker run --volume=$(pwd):/app --workdir=/app coala/base:0.8 /bin/bash -c
+    "pip3 install 'git+https://github.com/jayvdb/coala-quickstart@gh_39';
+    coala-quickstart --ci;
+    yes 0 | coala --apply-patches --no-orig;
+    coala-ci || true"
   - git add --all
-  - git --no-pager diff --cached --find-renames --ignore-all-space --ignore-blank-lines
-  - git --no-pager diff --cached --find-renames --exit-code
+  - git diff --cached --find-renames --ignore-all-space --ignore-blank-lines
+  - git diff --cached --find-renames --exit-code
 ```
 
 In the "Commit changes" box under the file contents
