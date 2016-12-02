@@ -326,15 +326,12 @@ On your GitHub repository page, such as `https://github.com/your_username/your_s
 4. click on the ["Edit this file"](https://help.github.com/articles/editing-files-in-your-repository/) button. 
 
 We are going to add `coala --apply-patches`, and then use `git diff` to
-show us what changes were automatically made.
+create patch files, and upload them to https://clbin.com/.
 
 Replace the contents of the file with the following:
 
 ```yaml
 ---
-env:
-  global:
-    - PAGER=cat
 language: generic
 services: docker
 script:
@@ -346,8 +343,18 @@ script:
     yes 0 | coala --apply-patches --no-orig;
     coala-ci || true"
   - git add --all
-  - git diff --cached --find-renames --ignore-all-space --ignore-blank-lines
-  - git diff --cached --find-renames --exit-code
+  # Create two diff files, and upload to https://clbin.com
+  - >
+    git diff --cached --find-renames
+    --ignore-all-space --ignore-blank-lines
+    > sans-whitespace.diff
+  - cat sans-whitespace.diff | curl -F 'clbin=<-' https://clbin.com
+  - >
+    git diff --cached --find-renames
+    > with-whitespace.diff
+  - cat with-whitespace.diff | curl -F 'clbin=<-' https://clbin.com
+  # Repeat to get the correct exit code for Travis build status
+  - git diff --cached --find-renames --no-patch --exit-code
 ```
 
 In the "Commit changes" box under the file contents
@@ -361,41 +368,35 @@ This will create a commit and trigger another Travis CI build.
 
 It will also load a page called "Open a pull request", which you should ignore.
 
-### Extract the patches
+### Extract the patch pastes
 
-Load the Travis build.  When it is complete, download the "Raw log".
+Load the Travis build log.
 
-The log may be very large, so it is better to copy the log URL and
-use a program like `wget` to fetch the log URL directly to disk
-rather than viewing it in a browser.
+At the end of the Travis build log will be two links to https://clbin.com/ ,
+which contain the 'sans-whitespace.diff' and 'with-whitespace.diff'
+that were created by the Travis CI build and upload the https://clbin.com/ .
+Download those two files from https://clbin.com/.
 
-For example, to download the log of
-[this build](https://travis-ci.org/jayvdb/GitGutter/builds/176574812):
+Use a programmers text editor to open these patch files.
+These patches will be using Unix EOL, which some basic Windows
+text editors, such as Notepad, do not understand.
 
-```bash
-$ wget -O job.log "https://api.travis-ci.org/jobs/176574813/log.txt?deansi=true"
-```
+### Upload patches to your repository
 
-Note: `deansi=true` in that URL will the remove ANSI sequences that added color
-to the log.  However the log will still contain DOS new line characters.
+On your GitHub repository page, such as `https://github.com/your_username/your_selected_repository_name`:
 
-If you are on a Unix machine, you should fix the DOS new line characters.
-
-```bash
-$ dos2unix job.log
-dos2unix: converting file job.log to Unix format...
-```
-
-Now open `job.log` in a text editor and find the two patch files at the bottom of `job.log`,
-and create two new files with the patch files:
-
-1. `apply-patches-sans-whitespace-changes.diff` : `git --no-pager diff --cached --find-renames --ignore-all-space --ignore-blank-lines`
-2. `apply-patches-with-whitespace-changes.diff` : `git --no-pager diff --cached --find-renames --exit-code`
+1. click "Upload files",
+2. Drag-and-drop your patch files to the area provided,
+3. Select "Create a new branch for this commit and start a pull request.", and
+4. Name the new branch 'coala-ci-patches'.
+5. Click "commit".
 
 ### Auto-fixed results
 
-Create a new section of your wiki page called "Auto-fixes", and paste the extracted
-patches under the new section.
+Create a new section of your wiki page called "Auto-fixes".
+
+Add the two https://clbin.com/ links to this section, and also link
+to the same files in the `coala-ci-patches` branch of your repository.
 
 Update your wiki page to briefly describe the problems that were automatically
 fixed.
