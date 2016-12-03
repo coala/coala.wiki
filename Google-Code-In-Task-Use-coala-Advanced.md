@@ -14,6 +14,22 @@ Do NOT submit any changes to another OSS project.
 There is a separate GCI task for submitting your changes to other OSS projects,
 *after* a coala developer has reviewed and accepted your work for this task.
 
+## Requirements
+
+The steps in this task provide `patch` and `git` commands that can be run in a `bash` terminal,
+which is commonly available on Linux and Mac OS.  On these operating systems,
+you can install those tools using your package manager.
+
+For Mac OS, <http://brew.sh/> is the recommended package manager.
+
+Windows users can install [Git-for-Windows](https://git-for-windows.github.io/)
+or [msys2](https://msys2.github.io/) for an equivalent environment.
+
+Good Windows GUI tools may also be used for this task, such as
+[SourceTree](https://www.sourcetreeapp.com/) and [Meld](http://meldmerge.org/).
+If you complete this task without a terminal,
+please let us know which tools you used on the gitter chat. 
+
 ## Objective
 
 This task is an exercise for participants to practise
