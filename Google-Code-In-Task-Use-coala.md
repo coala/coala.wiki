@@ -246,7 +246,6 @@ Fill in the form:
        docker run --volume=$(pwd):/app --workdir=/app coala/base:0.8 /bin/bash -c
        "pip3 install 'git+https://github.com/jayvdb/coala-quickstart@gh_39';
        coala-quickstart --ci;
-       cat .coafile;
        coala-ci"
    ```
 
@@ -341,7 +340,6 @@ script:
     docker run --volume=$(pwd):/app --workdir=/app coala/base:0.8 /bin/bash -c
     "pip3 install 'git+https://github.com/jayvdb/coala-quickstart@gh_39';
     coala-quickstart --ci;
-    cat .coafile;
     yes 0 | coala --apply-patches --no-orig;
     coala-ci || true"
   - git add --all
@@ -355,6 +353,8 @@ script:
     git diff --cached --find-renames
     > with-whitespace.diff
   - cat with-whitespace.diff | curl -F 'clbin=<-' https://clbin.com
+  # Show the generated .coafile
+  - cat .coafile
   # Repeat to get the correct exit code for Travis build status
   - git diff --cached --find-renames --no-patch --exit-code
 ```
