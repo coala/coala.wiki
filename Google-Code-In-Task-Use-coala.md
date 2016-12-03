@@ -108,7 +108,9 @@ does have these indicators, while the
 One exception is that sometimes the status indicator is only showing
 that a publish process was successful, such as the "GitHub Pages" job at
 [github/open-source-survey](https://github.com/github/open-source-survey/commits/master).
-This is not Continuous Integration, and may can be ignored.
+This is not Continuous Integration.  However note that a GitHub Pages
+repository that has `gh-pages` as its default branch is not suitable for
+this task, as Travis-CI ignores `gh-pages` branches by default.
 
 Also look for "`[username] committed with [software]`", which means that
 the software is controlling the pushes, and typically the software is
