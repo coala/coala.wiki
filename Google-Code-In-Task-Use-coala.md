@@ -373,8 +373,8 @@ It will also load a page called "Open a pull request", which you should ignore.
 Load the Travis build log.
 
 At the end of the Travis build log will be two links to https://clbin.com/ ,
-which contain the 'sans-whitespace.diff' and 'with-whitespace.diff'
-that were created by the Travis CI build and upload the https://clbin.com/ .
+which contain the `sans-whitespace.diff` and `with-whitespace.diff`
+that were created by the Travis CI build and uploaded to https://clbin.com/ .
 Download those two files from https://clbin.com/.
 
 Use a programmers text editor to open these patch files.
