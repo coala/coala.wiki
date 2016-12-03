@@ -42,10 +42,10 @@ until you have a red build at the completion of that task.
 
 ### Apply the patches
 
-From the previous task, you should have two patch files.
+From the previous task, you should have downloaded two patch files.
 
-- `apply-patches-sans-whitespace-changes.diff` : `git --no-pager diff --ignore-all-space --ignore-blank-lines`
-- `apply-patches-with-whitespace-changes.diff` : `git --no-pager diff --exit-code`
+1. `sans-whitespace.diff`
+2. `with-whitespace.diff`
 
 Apply these two patch to your repository and push the commit to GitHub.
 
@@ -59,8 +59,8 @@ Apply the "without whitespace" patch:
 ```
 $ git checkout coala-ci-v1
 $ git checkout -b coala-ci-v2
-$ patch -p1 < apply-patches-sans-whitespace-changes.diff  # ignore any errors
-$ git commit -m "Applies coala non-whitespace patches"
+$ patch -p1 < sans-whitespace.diff  # ignore any errors
+$ git commit -m "Applies non-whitespace coala patches"
 $ git push
 ```
 
@@ -69,18 +69,19 @@ Apply the "with whitespace" patch:
 ```
 $ git checkout coala-ci-v1
 $ git checkout -b coala-ci-v3
-$ patch -p1 < apply-patches-with-whitespace-changes.diff
-$ git commit -m "Applies coala patches"
+$ patch -p1 < with-whitespace.diff
+$ git commit -m "Applies complete coala patches"
 $ git push
 ```
 
-**NOTE**: If `patch -p1 < apply-patches-with-whitespace-changes.diff` fails with
+**NOTE**: If `patch -p1 < with-whitespace.diff` fails with
 a message "Reversed (or previously applied) patch detected! Assume -R?  [n]",
-press Control-C to quit, or press Enter, and then after "Apply anyway? [n]",
-press Enter again.
+it means the second patch is very similar to `sans-whitespace.diff`, and
+it is not necessary to use the second patch.  When this occurs:
 
-As there is nothing to commit, skip the `git commit ...`, and finish this section
-with `git push`.
+1. press Control-C to quit (or press Enter, and then after "Apply anyway? [n]", press Enter again.)
+2. As there is nothing to commit, skip the `git commit ...`,
+   and finish this section with `git push`.
 
 ## Create a new branch for manual fixes
 
