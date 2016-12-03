@@ -148,6 +148,9 @@ next section of this task.
 
 ## Investigate remaining errors on your workstation
 
+**Note**: See [Local usage](https://github.com/coala/coala/wiki/Google-Code-In-Help-Local-usage)
+for running coala on your own computer.
+
 If you only have a few minor errors that you can not solve,
 it is worthwhile installing coala and the relevant dependencies
 on your own computer.
@@ -169,7 +172,7 @@ appending the following template into the page and then fill in the answers:
 
 <link to the latest Travis build>
 
-<diff link for the changes you made>
+<diff link for the manual changes you made>
 
 Status: Green or Red
 
@@ -187,7 +190,8 @@ Which bears still report errors?
 
 ## Error log
 
-<paste the section of the build log which shows the linting errors>
+<paste the section of the build log which shows the linting errors
+that you could not fix>
 
 ```
 
