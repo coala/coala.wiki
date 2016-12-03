@@ -56,66 +56,98 @@ If you do not have a red build from the previous task,
 repeat the "Use coala" task with another eligible repository
 until you have a red build at the completion of that task.
 
-### Apply the patches
+## Create `.coafile`
+
+In the previous task, we used `coala-quickstart` to automatically
+generate a `.coafile`.
+
+In this task you will need to modify the `.coafile`, so the first
+step is to copy the automatically generated `.coafile` as your
+starting point.
+
+First clone your repository.
+
+```
+$ git clone https://github.com/your_username/your_selected_repository_name
+$ cd your_selected_repository_name
+```
+
+Now create a new branch based on the default branch.
+
+```
+$ git checkout -b coala-ci-v2
+```
+
+Create a `.coafile` with the automatically generated `.coafile` that
+appears at the end of your Travis-CI build log of the branch
+`dnm-coala-ci-auto-patched` from the previous task.
+
+Edit `.coafile` to remove `coalaBear`.
+(see https://github.com/coala/coala-quickstart/issues/44)
+
+Create a `.travis.yml` which uses the new `.coafile` instead of
+generating the `.coafile`, using the sample provided in the
+[documentation](http://coala.readthedocs.io/en/latest/Users/Docker_Image.html#coala-on-travis-ci)
+without modification.
+
+Commit and push your `.coafile` and `.travis.yml`.
+
+```
+$ git add .coafile .travis.yml
+$ git commit -m 
+$ git push
+```
+
+This will trigger another Travis-CI build, which should have the
+same errors as your previous `coala-ci-v1` build.
+This build and can be ignored.
+
+## Configure the bears
+
+Each coala bear (linter) defaults to a certain style.
+This default style may not be the same style as the style chosen by
+the developers of the repository you that have selected.
+
+For example, the `FilenameBear` assumes the
+["snake case"](https://en.wikipedia.org/wiki/Snake_case).
+For many languages, snake case is not an appropriate default.
+See https://github.com/coala/coala-bears/issues/1083
 
 From the previous task, you should have downloaded two patch files.
 
 1. `sans-whitespace.diff`
 2. `with-whitespace.diff`
 
-Apply these two patch to your repository and push the commit to GitHub.
+Read through those patches to look for problems where the style
+of the files in the repository is **consistently** different from
+the style that the bears are using.
 
-The first patch, without(sans) whitespace, may fail to apply.  That is OK.
-Ignore the errors and continue with the second patch.
+For each style difference, read through the
+[bear documentation](https://github.com/coala/bear-docs/) to
+determine how to modify `.coafile` to alter the behaviour of the bear.
 
-Here is a recommended workflow for this step:
+Often the external linter bear will support an external configuration file
+which can be added to the repository, and mentioned in the `.coafile`,
+to alter the behaviour of the bear.
 
-Apply the "without whitespace" patch:
+Commit your modified `.coafile`, and push it to GitHub, which will
+trigger a new build on Travis CI.
 
-```
-$ git checkout coala-ci-v1
-$ git checkout -b coala-ci-v2
-$ patch -p1 < sans-whitespace.diff  # ignore any errors
-$ git commit -m "Applies non-whitespace coala patches"
-$ git push
-```
-
-Apply the "with whitespace" patch:
-
-```
-$ git checkout coala-ci-v1
-$ git checkout -b coala-ci-v3
-$ patch -p1 < with-whitespace.diff
-$ git commit -m "Applies complete coala patches"
-$ git push
-```
-
-**NOTE**: If `patch -p1 < with-whitespace.diff` fails with
-a message "Reversed (or previously applied) patch detected! Assume -R?  [n]",
-it means the second patch is very similar to `sans-whitespace.diff`, and
-it is not necessary to use the second patch.  When this occurs:
-
-1. press Control-C to quit (or press Enter, and then after "Apply anyway? [n]", press Enter again.)
-2. As there is nothing to commit, skip the `git commit ...`,
-   and finish this section with `git push`.
+Repeat this step until there bears are only reporting style inconsistencies.
 
 ## Create a new branch for manual fixes
 
 Create a new branch called 'dnm-coala-ci-manual-fixes', and push
-the new branch to GitHub, to trigger another Travis CI build
-for the new branch.  It will have the same errors as your previous
-build, and can be ignored.
+the new branch to GitHub, to trigger a Travis CI build
+of the new branch.
 
 ```
-git checkout coala-ci-v3
+git checkout coala-ci-v2
 git checkout -b dnm-coala-ci-manual-fixes
 git push
 ```
 
 ## Manual fixing
-
-Edit `.coafile` to remove the section `coalaBear`.
-(see https://github.com/coala/coala-quickstart/issues/44)
 
 Read through the coala-ci output in the Travis build log, and try to correct
 the errors that it reported by editing the files in the repository.
