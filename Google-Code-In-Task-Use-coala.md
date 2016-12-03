@@ -246,6 +246,7 @@ Fill in the form:
        docker run --volume=$(pwd):/app --workdir=/app coala/base:0.8 /bin/bash -c
        "pip3 install 'git+https://github.com/jayvdb/coala-quickstart@gh_39';
        coala-quickstart --ci;
+       cat .coafile;
        coala-ci"
    ```
 
@@ -305,7 +306,7 @@ Which file types had errors? ...
 
 ## Errors
 
-<paste the section of the build log which shows the linting errors>
+<paste the sections of the build log which shows the types of linting errors>
 
 ```
 
@@ -340,6 +341,7 @@ script:
     docker run --volume=$(pwd):/app --workdir=/app coala/base:0.8 /bin/bash -c
     "pip3 install 'git+https://github.com/jayvdb/coala-quickstart@gh_39';
     coala-quickstart --ci;
+    cat .coafile;
     yes 0 | coala --apply-patches --no-orig;
     coala-ci || true"
   - git add --all
