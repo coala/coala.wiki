@@ -1,6 +1,8 @@
 # Implement coala CI on a popular GitHub repository
 
-This is a [coala GCI](https://github.com/coala/coala/wiki/Google-Code-In) repeatable task.
+This is a [coala GCI](https://github.com/coala/coala/wiki/Google-Code-In) repeatable
+[2016 task](https://codein.withgoogle.com/dashboard/tasks/5746263785996288/)
+coded as "CI3" in GCI.
 
 ## Task
 
