@@ -151,7 +151,7 @@ This is to avoid duplicated and wasted effort by GCI participants.
 To prevent multiple participants doing this task on the same repository,
 before continuing each participant must record the repository they have
 selected in
-[a google spreadsheet](https://docs.google.com/spreadsheets/d/1qMUsupzK30MaM79Jnq8N9ZitZgG2g7ae08Q-f8ExTDQ/edit).
+[a Google spreadsheet](https://docs.google.com/spreadsheets/d/1qMUsupzK30MaM79Jnq8N9ZitZgG2g7ae08Q-f8ExTDQ/edit).
 
 First search in that spreadsheet that nobody has selected your repository.
 If nobody has used it, add a row and fill in the first two columns only,
