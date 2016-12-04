@@ -94,7 +94,7 @@ Commit and push your `.coafile` and `.travis.yml`.
 
 ```
 $ git add .coafile .travis.yml
-$ git commit -m 
+$ git commit -m "Adds .coafile and .travis.yml"
 $ git push
 ```
 
