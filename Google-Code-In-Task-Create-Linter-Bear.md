@@ -53,7 +53,7 @@ for the files in the repository you are working on.
 There are many lists of linters, such as:
 
 - https://github.com/caramelomartins/awesome-lint
-- ...
+- https://github.com/coala/engagement/issues/59
 
 ### Search for an existing issue in the coala-bears repository
 
