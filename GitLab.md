@@ -20,3 +20,4 @@ This is easier for newcomers (vs. `git rebase ...`)
 
 - GitLab seems to have a bit of a slower web interface
 - GitHub is more popular and has a bigger user base.
+- Gitter support is not as good ([auth](https://github.com/gitterHQ/gitter/issues/1429) & [links](https://github.com/gitterHQ/gitter/issues/1445)).
