@@ -1,7 +1,8 @@
 # Use coala CI on a popular GitHub repository
 
 This is a "beginner" [coala GCI](https://github.com/coala/coala/wiki/Google-Code-In)
-repeatable [2016 task](https://codein.withgoogle.com/dashboard/tasks/5665385927933952/).
+repeatable [2016 task](https://codein.withgoogle.com/dashboard/tasks/5665385927933952/)
+coded as "CI1" in GCI.
 
 ## Task
 
