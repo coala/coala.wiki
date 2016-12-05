@@ -197,7 +197,7 @@ language: generic
 ```
 
 At the bottom of the page, select "Create a new branch for this commit and start a pull request".
-It will suggest a new branch name like "<your username>-patch-1"
+It will suggest a new branch name like "<your username]-patch-1".
 That is OK.
 Click "Propose new file".
 
