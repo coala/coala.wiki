@@ -8,7 +8,7 @@ This is a sequel to the [simple asciinema task](https://github.com/coala/coala/w
 
 ## Task
 
-Create an [asciinema](https://asciinema.org/) for a coala bear showing it's behaviour and greatest features properly.
+Create an [asciinema](https://asciinema.org/) for a coala bear showing its behaviour and greatest features properly.
 
 You will have to setup and install coala so that you can run code analysis with coala.
 You will pick a coala bear (a "bear" is a code analysis routine in coala),
