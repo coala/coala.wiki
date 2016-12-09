@@ -6,10 +6,6 @@ I wonder how well done the mattermost integration is and if GitLab plans somethi
 
 ## Why we want GitLab
 
-### GitLab is more in the spirit of free software
-
-`coala` is (mostly) free software, so why would we depend on a proprietary code hosting system?
-
 ### GitLab has an awesome integration continuous integration system
 
 Based of Docker, you can basically create your own - very flexible - ci system.
