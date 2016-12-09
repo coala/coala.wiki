@@ -22,3 +22,4 @@ This is easier for newcomers (vs. `git rebase ...`)
 - GitHub is more popular and has a bigger user base.
 - Gitter support is not as good ([auth](https://github.com/gitterHQ/gitter/issues/1429) & [links](https://github.com/gitterHQ/gitter/issues/1445)).
 - GitLab seems slower and regularly suffers from performance issues and downtimes
+- It looses commit based reviews (https://gitlab.com/gitlab-org/gitlab-ee/issues/1166)
