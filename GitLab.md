@@ -1,5 +1,9 @@
 GitLab is a code hosting program. https://gitlab.com has the enterprise version, free for all to use. It's basically a self-hostable, full fledged github.
 
+## Questions
+
+I wonder how well done the mattermost integration is and if GitLab plans something like a public mattermost for open source communities - maybe it's worth switching from gitter?
+
 ## Why we want GitLab
 
 ### GitLab is more in the spirit of free software
