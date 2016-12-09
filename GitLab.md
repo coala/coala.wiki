@@ -12,6 +12,8 @@ Based of Docker, you can basically create your own - very flexible - ci system.
 
 There's also no need to wait for builds, gitlab spawns new workers as needed
 
+**Update:** Seems they plan to limit build minutes. That'll be impractical for us unless they grant us extra which we can't know.
+
 ### GitLab has a rebase button
 
 This is easier for newcomers (vs. `git rebase ...`)
