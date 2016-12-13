@@ -5,3 +5,4 @@ Problems with CircleCI
   - used a different Ubuntu version
   - etc. Probably any Circle CI web app config difference is not noticed.
 - circle.yml doesnt specify the number of VMs and the Ubuntu version for the VM
+- **CircleCI doesn't run builds for PRs from forks right now at all. All merges are super complicated right now.**
