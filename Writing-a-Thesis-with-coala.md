@@ -7,7 +7,7 @@ Some proposals contain a preparation task which is a nontrivial task that
 can help to get you started with a related component of the coala source
 code that will help you accomplishing your goal. If you want to get to
 know coala or its community before working with it/us, feel free to join
-our public channel at <https://gitter.im/coala-analyzer/coala> and discuss
+our public channel at <https://coala.io/chat> and discuss
 any questions you have.
 
 # Benefits
