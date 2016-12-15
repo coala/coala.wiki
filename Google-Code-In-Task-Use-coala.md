@@ -197,7 +197,7 @@ language: generic
 ```
 
 At the bottom of the page, select "Create a new branch for this commit and start a pull request".
-It will suggest a new branch name like "<your username]-patch-1".
+It will suggest a new branch name like "[your username]-patch-1".
 That is OK.
 Click "Propose new file".
 
@@ -242,16 +242,13 @@ Fill in the form:
 2. In the file contents textarea, add the following
 
    ```yaml
-   ---
    language: generic
    services: docker
    script:
      - touch .gitignore
      - >
-       docker run --volume=$(pwd):/app --workdir=/app coala/base:0.8 /bin/bash -c
-       "pip3 install 'git+https://github.com/jayvdb/coala-quickstart@gh_39';
-       coala-quickstart --ci;
-       coala-ci"
+       docker run --volume=$(pwd):/app --workdir=/app coala/base:pre /bin/bash -c
+       "coala-quickstart --ci; coala --ci"
    ```
 
 3. In the "Commit new file" section,
@@ -342,7 +339,7 @@ services: docker
 script:
   - touch .gitignore
   - >
-    docker run --volume=$(pwd):/app --workdir=/app coala/base:pre /bin/bash -c
+    docker run --volume=$(pwd):/app --workdir=/app coala/base:0.8 /bin/bash -c
     "pip3 install 'git+https://github.com/jayvdb/coala-quickstart@gh_39';
     coala-quickstart --ci;
     yes 0 | coala --apply-patches --no-orig;
