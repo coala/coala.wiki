@@ -174,7 +174,7 @@ We consider any bit of code "supported" only if we have regular Continuous Integ
 
 **Documentation**
 
-We need better documentation on how to write a plugin and setup the CI for it. We could take 23 plugins and write details instructions on how they were made.
+We need better documentation on how to write a plugin and setup the CI for it. We could take 2-3 plugins and write details instructions on how they were made.
 
 **Making plugins**
 
