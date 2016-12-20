@@ -20,6 +20,7 @@ In advance of the conference, we will have a small hackathon from February 1st t
 Expected particpants:
 
 - @sils
+- @sims1253 
 - @justuswilhelm
 - @userzimmermann
 - @seblat
@@ -30,6 +31,7 @@ Participation:
 **who's coming? Add yourself here:**
 
 - @sils
+- @sims1253 
 - @fneu
 - @justuswilhelm
 - @userzimmermann
