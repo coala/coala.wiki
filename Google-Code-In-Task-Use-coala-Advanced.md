@@ -102,7 +102,7 @@ $ git push
 
 This will trigger another Travis-CI build, which should have the
 same errors as your previous `coala-ci-v1` build.
-This build and can be ignored.
+This build can be ignored.
 
 ## Configure the bears
 
@@ -135,7 +135,7 @@ to alter the behaviour of the bear.
 Commit your modified `.coafile`, and push it to GitHub, which will
 trigger a new build on Travis CI.
 
-Repeat this step until there bears are only reporting style inconsistencies.
+Repeat this step until these bears are only reporting style inconsistencies.
 
 ## Create a new branch for manual fixes
 
