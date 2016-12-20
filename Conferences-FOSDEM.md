@@ -1,27 +1,39 @@
 TASKLIST
 --------
 
+- [x] get stand
+- [ ] design flyers (@cw1, @sils1297)
 - [ ] print flyers (@cw1 ?)
 - [ ] buy softdrinks (@fneu ?)
 - [ ] print softdrink stickers (@cw1 ?)
 - [ ] buy beer (@fneu ?)
 - [ ] print beer stickers (@cw1 ?)
-- [ ] we need a car (@fneu ?)
-- [ ] design shirts
+- [x] design shirts
 - [ ] print shirts
 - [ ] print business cards?
-- [ ] design flyers (@cw1, @sils1297)
-- [ ] Print stickers!
-
+- [x] Print stickers!
 
 Hackathon:
 ----------
-In advance of the conference, @sils will organize a small hackathon from February 1st through 3rd. Hackathons are great opportunities to intensively collaborate and get ~~shit~~ stuff done. The hackathon will be held at a location in close proximity to the FOSDEM campus. Everybody is welcome to join.
+In advance of the conference, we will have a small hackathon from February 1st through 3rd. Hackathons are great opportunities to intensively collaborate and get ~~shit~~ stuff done. The hackathon will be held at a location in close proximity to the FOSDEM campus so you can reach it by foot from there. Everybody is welcome to join.
 
+Expected particpants:
+
+- @sils
+- @justuswilhelm
+- @userzimmermann
+- @seblat
 
 Participation:
 --------------
-**who's coming? Add yourself here:** @sils1297, @fneu, @seblat
+
+**who's coming? Add yourself here:**
+
+- @sils
+- @fneu
+- @justuswilhelm
+- @userzimmermann
+- @seblat
 
 Go ahead and apply for talks if you want to actively participate in Fosdem 2017! Please add your information below to ease organization and avoid duplicates. Apply for all kind of talks [here](https://penta.fosdem.org/submission/FOSDEM17)
 
