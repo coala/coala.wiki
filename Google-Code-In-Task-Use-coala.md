@@ -342,7 +342,7 @@ script:
     "
     coala-quickstart --ci;
     yes 0 | coala --apply-patches --no-orig >/dev/null 2>/dev/null;
-    coala --ci >coala-ci.log 2>coala-ci-err.log
+    coala --ci >coala-ci.log 2>/dev/null
     "
   # Show the generated .coafile
   - cat .coafile
@@ -357,7 +357,6 @@ script:
   - cat with-whitespace.diff | curl -F 'clbin=<-' https://clbin.com
   # Upload logs to https://clbin.com
   - cat coala-ci.log | curl -F 'clbin=<-' https://clbin.com
-  - cat coala-ci-err.log | curl -F 'clbin=<-' https://clbin.com
 ```
 
 In the "Commit changes" box under the file contents
