@@ -248,7 +248,7 @@ Fill in the form:
      - touch .gitignore
      - >
        docker run --volume=$(pwd):/app --workdir=/app coala/base:pre /bin/bash -c
-       "coala-quickstart --ci; coala --ci"
+       "coala-quickstart --ci; cat .coafile; coala --ci"
    ```
 
 3. In the "Commit new file" section,
