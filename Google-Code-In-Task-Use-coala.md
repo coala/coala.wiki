@@ -333,32 +333,30 @@ create patch files, and upload them to https://clbin.com/.
 Replace the contents of the file with the following:
 
 ```yaml
----
 language: generic
 services: docker
 script:
   - touch .gitignore
   - >
     docker run --volume=$(pwd):/app --workdir=/app coala/base:pre /bin/bash -c
-    "pip3 install 'git+https://github.com/jayvdb/coala-quickstart@gh_39';
-    coala-quickstart --ci;
-    yes 0 | coala --apply-patches --no-orig;
-    coala-ci || true"
+    "
+    yes 0 | coala --apply-patches --no-orig >/dev/null 2>/dev/null;
+    coala --ci >coala-ci.log 2>coala-ci-err.log
+    "
+  # Show the generated .coafile
+  - cat .coafile
   - git add --all
   # Create two diff files, and upload to https://clbin.com
   - >
-    git diff --cached --find-renames
-    --ignore-all-space --ignore-blank-lines
-    > sans-whitespace.diff
+    git diff --cached --find-renames \
+      --ignore-all-space --ignore-blank-lines \
+      > sans-whitespace.diff
   - cat sans-whitespace.diff | curl -F 'clbin=<-' https://clbin.com
-  - >
-    git diff --cached --find-renames
-    > with-whitespace.diff
+  - git diff --cached --find-renames > with-whitespace.diff
   - cat with-whitespace.diff | curl -F 'clbin=<-' https://clbin.com
-  # Show the generated .coafile
-  - cat .coafile
-  # Repeat to get the correct exit code for Travis build status
-  - git diff --cached --find-renames --no-patch --exit-code
+  # Upload logs to https://clbin.com
+  - cat coala-ci.log | curl -F 'clbin=<-' https://clbin.com
+  - cat coala-ci-err.log | curl -F 'clbin=<-' https://clbin.com
 ```
 
 In the "Commit changes" box under the file contents
