@@ -247,7 +247,7 @@ Fill in the form:
    script:
      - touch .gitignore
      - >
-       docker run --volume=$(pwd):/app --workdir=/app coala/base:pre /bin/bash -c
+       travis_wait docker run --volume=$(pwd):/app --workdir=/app coala/base:pre /bin/bash -c
        "coala-quickstart --ci; coala --ci"
    ```
 
@@ -338,7 +338,7 @@ services: docker
 script:
   - touch .gitignore
   - >
-    docker run --volume=$(pwd):/app --workdir=/app coala/base:pre /bin/bash -c
+    travis_wait docker run --volume=$(pwd):/app --workdir=/app coala/base:pre /bin/bash -c
     "
     coala-quickstart --ci;
     yes 0 | coala --apply-patches --no-orig >/dev/null 2>/dev/null;
