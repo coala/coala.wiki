@@ -194,7 +194,10 @@ add the following:
 
 ```yaml
 language: generic
+script: find . -type f | grep -o '\.[^./]*$' | sort -u
 ```
+
+This will list all of the extensions used in the repository.
 
 At the bottom of the page, select "Create a new branch for this commit and start a pull request".
 It will suggest a new branch name like "[your username]-patch-1".
@@ -211,9 +214,12 @@ You can now go to your repository in Travis CI, and see a "green" build.
 Click on "Show all checks", and then the "Details" links that appears.
 
 You will be taken to a page like
-[this build of jayvdb/gci16.fossasia.org](https://travis-ci.org/jayvdb/gci16.fossasia.org/builds/179704896).
+[this build of gci16.fossasia.org](https://travis-ci.org/jayvdb/gci16.fossasia.org/builds/186530532).
 
-This was just a test build.  Click Back in your browser, and close that Pull Request.
+This was just a test build, but you will need that list of extensions
+later, when you write your report.
+
+Click Back in your browser, and close that Pull Request.
 
 Do **NOT** merge that Pull Request.  Click "Close Pull Request". 
 
@@ -301,7 +307,9 @@ Which file extensions did you enable linting, and which bears were used?
 | .java |
 | etc   |
 
-Which file types are not supported? .pas
+Which file types are not supported?
+
+<file extensions from your first build which coala-quickstart ignored>
 
 Which file types had errors? ...
 
