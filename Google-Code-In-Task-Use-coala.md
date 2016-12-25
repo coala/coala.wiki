@@ -353,14 +353,11 @@ services: docker
 script:
   - touch .gitignore
   - >
-    travis_wait docker run --volume=$(pwd):/app --workdir=/app coala/base:pre /bin/bash -c
+    docker run --volume=$(pwd):/app --workdir=/app coala/base:pre /bin/bash -c
     "
     coala-quickstart --ci;
-    yes 0 | coala --apply-patches --no-orig >/dev/null 2>/dev/null;
-    coala --ci >coala-ci.log 2>/dev/null
+    coala --ci --apply-patches --no-orig >coala-ci.log
     "
-  # Show the generated .coafile
-  - cat .coafile
   - git add --all
   # Create two diff files, and upload to https://clbin.com
   - >
