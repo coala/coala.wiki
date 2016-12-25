@@ -255,8 +255,8 @@ Fill in the form:
      - >
        docker run --volume=$(pwd):/app --workdir=/app coala/base:pre /bin/bash -c
        "coala-quickstart --ci;
-       echo -n 'Generated .coafile:';
-       cat .coafile | curl -F 'clbin=<-' https://clbin.com;
+       printf '# Quickstart generated .coafile: ';
+       cat .coafile | curl -F 'clbin=<-' https://clbin.com 2>/dev/null;
        cat .coafile;
        echo '# End of .coafile';
        coala --ci"
