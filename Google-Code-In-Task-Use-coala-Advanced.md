@@ -79,8 +79,8 @@ $ git checkout -b coala-ci-v2
 ```
 
 Create a `.coafile` with the automatically generated `.coafile` that
-appears at the end of your Travis-CI build log of the branch
-`dnm-coala-ci-auto-patched` from the previous task.
+appears near the top of your Travis-CI build log of the branch
+`coala-ci-v1` from the previous task.
 
 Edit `.coafile` to remove `coalaBear`.
 (see https://github.com/coala/coala-quickstart/issues/44)
@@ -94,7 +94,7 @@ Commit and push your `.coafile` and `.travis.yml`.
 
 ```
 $ git add .coafile .travis.yml
-$ git commit -m "Adds .coafile and .travis.yml"
+$ git commit -m "Add .coafile and .travis.yml"
 $ git push
 ```
 
