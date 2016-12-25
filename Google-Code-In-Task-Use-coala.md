@@ -253,8 +253,13 @@ Fill in the form:
    script:
      - touch .gitignore
      - >
-       travis_wait docker run --volume=$(pwd):/app --workdir=/app coala/base:pre /bin/bash -c
-       "coala-quickstart --ci; coala --ci"
+       docker run --volume=$(pwd):/app --workdir=/app coala/base:pre /bin/bash -c
+       "coala-quickstart --ci;
+       echo -n 'Generated .coafile:';
+       cat .coafile | curl -F 'clbin=<-' https://clbin.com;
+       cat .coafile;
+       echo '# End of .coafile';
+       coala --ci"
    ```
 
 3. In the "Commit new file" section,
@@ -274,7 +279,7 @@ which has triggered another Travis CI build.
 You can now go to the [Travis CI build](https://travis-ci.org/) list and watch
 your coala CI build occur in real time.
 
-It should look like these:
+It should look like these (outdated):
 
 - https://travis-ci.org/jayvdb/HC/builds/178769602
 - https://travis-ci.org/jayvdb/gci16.fossasia.org/builds/179832299
@@ -287,7 +292,9 @@ and copy the following template into the page and then fill in the answers:
 ```
 # Initial findings
 
-<link to the latest Travis build>
+<link to the latest Travis build of your fork>
+
+<link to the generated .coafile on https://clbin.com>
 
 Status: Green or Red
 
