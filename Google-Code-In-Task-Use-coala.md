@@ -86,6 +86,11 @@ However, you can also find many other languages manually, by adding
 the `language` search term term, such as
 [Pascal](https://github.com/search?q=stars%3A%3E%3D100+pushed%3A%3E2016-09-30+forks%3A%3E%3D100+language%3APascal&ref=searchresults&type=Repositories&utf8=%E2%9C%93).
 
+Another optional additional search term is [`size:5000..10000`](https://github.com/search?o=asc&q=stars%3A%3E%3D100+pushed%3A%3E2016-09-30+forks%3A%3E%3D100+size%3A5000..10000&ref=searchresults&s=forks&type=Repositories&utf8=%E2%9C%93)
+which restricts the list to repositories of size 5-10Mb.
+If you have a small Internet bandwidth, a smaller repository is a better
+choice for when you progress to the second task.
+
 However many popular projects will already be using Continuous Integration,
 and Travis CI is not the only Continuous Integration provider
 [available](https://github.com/integrations/feature/continuous-integration)
