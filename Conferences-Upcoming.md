@@ -33,6 +33,10 @@ Every year, thousands of developers of free and open source software from all ov
 - December 20th, 2016: Deadline for submissions
 - January 18th, 2017: Notification of acceptance
 
+# 06.04.-09.04.2017 PyCon Otto
+
+https://www.pycon.it/en/call-for-proposals/
+
 # 17.05-25.05 2017 PyCon US
 
 **Location**: Portland, Oregon
