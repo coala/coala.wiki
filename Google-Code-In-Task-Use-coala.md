@@ -327,7 +327,7 @@ Which file types had errors? ...
 
 ## Errors
 
-<paste the sections of the build log which shows the types of linting errors>
+<paste the sections of the build log which shows the types of linting issues>
 
 ```
 
