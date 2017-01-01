@@ -199,7 +199,7 @@ add the following:
 
 ```yaml
 language: generic
-script: find . -type f | grep -o '\.[^./]*$' | sort -u
+script: find . -not \( -path ./.git -prune \) -type f | grep -o '\.[^./]*$' | sort -u
 ```
 
 This will list all of the extensions used in the repository.
