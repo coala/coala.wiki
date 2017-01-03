@@ -199,10 +199,13 @@ add the following:
 
 ```yaml
 language: generic
-script: find . -not \( -path ./.git -prune \) -type f | grep -o '\.[^./]*$' | sort -u
+script:
+  - find . -not \( -path ./.git -prune \) -type f -exec file -N {} + > file.list
+  - sed 's/^\.\/\(.*\):/\1:/;s/^.*\/\(.*\):/\1:/;/^[^:]*\..*:/{s/^.*\(\.[^.]*\):/\1:/;}' file.list | sort | uniq -c | sort -nr
 ```
 
-This will list all of the extensions used in the repository.
+This will list all of the extensions used in the repository, with additional information
+detected by [UNIX file](https://en.wikipedia.org/wiki/File_(command)).
 
 At the bottom of the page, select "Create a new branch for this commit and start a pull request".
 It will suggest a new branch name like "[your username]-patch-1".
@@ -219,7 +222,7 @@ You can now go to your repository in Travis CI, and see a "green" build.
 Click on "Show all checks", and then the "Details" links that appears.
 
 You will be taken to a page like
-[this build of gci16.fossasia.org](https://travis-ci.org/jayvdb/gci16.fossasia.org/builds/186530532).
+[this build of sails-docs](https://travis-ci.org/jayvdb/sails-docs/builds/188699889).
 
 This was just a test build, but you will need that list of extensions
 later, when you write your report.
