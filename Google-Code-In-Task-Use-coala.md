@@ -205,7 +205,7 @@ script:
 ```
 
 This will list all of the extensions used in the repository, with additional information
-detected by [UNIX file](https://en.wikipedia.org/wiki/File_(command)).
+detected by [UNIX file](https://en.wikipedia.org/wiki/File_(command)) version 5.29.
 
 At the bottom of the page, select "Create a new branch for this commit and start a pull request".
 It will suggest a new branch name like "[your username]-patch-1".
