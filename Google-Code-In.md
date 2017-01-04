@@ -1,4 +1,4 @@
-Google Code-in is a contest to introduce pre-university students (ages 13-17) to the world of open source. Students must complete tasks, one at a time. It sponsored and run by Google. coala is participating in Google Code-in 2017 as an umbrella of FOSSASIA. Check out the contest rules [here](https://developers.google.com/open-source/gci/resources/contest-rules).
+Google Code-in is a contest to introduce pre-university students (ages 13-17) to the world of open source. Students must complete tasks, one at a time. It is sponsored and run by Google. coala is participating in Google Code-in 2017 as an umbrella of FOSSASIA. Check out the contest rules [here](https://developers.google.com/open-source/gci/resources/contest-rules).
 
 ###Getting started
 
