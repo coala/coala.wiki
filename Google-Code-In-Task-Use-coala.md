@@ -266,7 +266,7 @@ Fill in the form:
    script:
      - touch .gitignore
      - >
-       docker run --volume=$(pwd):/app --workdir=/app coala/base:pre /bin/bash -c
+       docker run --volume=$(pwd):/app --workdir=/app coala/base:0.9 /bin/bash -c
        "coala-quickstart --ci;
        printf '# Quickstart generated .coafile: ';
        cat .coafile | curl -F 'clbin=<-' https://clbin.com 2>/dev/null;
@@ -366,7 +366,7 @@ services: docker
 script:
   - touch .gitignore
   - >
-    docker run --volume=$(pwd):/app --workdir=/app coala/base:pre /bin/bash -c
+    docker run --volume=$(pwd):/app --workdir=/app coala/base:0.9 /bin/bash -c
     "
     coala-quickstart --ci;
     coala --ci --apply-patches --no-orig >coala-ci.log
