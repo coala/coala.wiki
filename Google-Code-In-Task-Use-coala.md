@@ -199,9 +199,14 @@ add the following:
 
 ```yaml
 language: generic
+addons:
+  apt:
+    sources: debian-sid
+    packages: file
 script:
+  - file --version || true
   - find . -not \( -path ./.git -prune \) -type f -exec file -N {} + > file.list
-  - sed 's/^\.\/\(.*\):/\1:/;s/^.*\/\(.*\):/\1:/;/^[^:]*\..*:/{s/^.*\(\.[^.]*\):/\1:/;}' file.list | sort | uniq -c | sort -nr
+- sed 's/^\.\/\(.*\):/\1:/;s/^.*\/\(.*\):/\1:/;/^[^:]*\..*:/{s/^.*\(\.[^.]*\):/\1:/;}' file.list | sort | uniq -c | sort -nr
 ```
 
 This will list all of the extensions used in the repository, with additional information
