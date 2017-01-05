@@ -6,15 +6,16 @@ Please refer to [this document](https://github.com/coala-analyzer/coala/wiki/Mai
 
 Channel Name|Purpose
 --- | ---
-[coala-analyzer/coala](https://gitter.im/coala-analyzer/coala) | Main Channel
-[coala-analyzer/coala-bears](https://gitter.im/coala-analyzer/coala-bears) | Any bear related discussions
-[coala-analyzer/performance](https://gitter.im/coala-analyzer/performance) | Profiling and performance optimizations!
-[coala-analyzer/documentation](https://gitter.im/coala-analyzer/documentation) | Documentation Channel
-[coala-analyzer/conferences](https://gitter.im/coala-analyzer/conferences) | For Conference-Happy People!
-[coala-analyzer/coala/workshops](https://gitter.im/coala-analyzer/coala/workshops) | When performing `Contributing to OS` workshops, participants can be sent here. Lurk here if you want to help review in such situations!
-[coala-analyzer/coala/artwork-corner](https://gitter.im/coala-analyzer/coala/artwork-corner) | Artwork related discussions
-[coala-analyzer/coala/offtopic](https://gitter.im/coala-analyzer/coala/offtopic) | Anything fun! Our gaming sessions start here.
-[coala-analyzer/freelancers](https://gitter.im/coala-analyzer/freelancers) | Join if you are or looking for becoming a Freelancer!
+[coala/coala](https://gitter.im/coala/coala) | Main Channel
+[coala/coala-bears](https://gitter.im/coala/coala-bears) | Any bear related discussions
+[coala/performance](https://gitter.im/coala/performance) | Profiling and performance optimizations!
+[coala/documentation](https://gitter.im/coala/documentation) | Documentation Channel
+[coala/conferences](https://gitter.im/coala/conferences) | For Conference-Happy People!
+[coala/coala/workshops](https://gitter.im/coala/coala/workshops) | When performing `Contributing to OS` workshops, participants can be sent here. Lurk here if you want to help review in such situations!
+[coala/coala/artwork-corner](https://gitter.im/coala/coala/artwork-corner) | Artwork related discussions
+[coala/coala/offtopic](https://gitter.im/coala/coala/offtopic) | Anything fun! Our gaming sessions start here.
+[coala/freelancers](https://gitter.im/coala/freelancers) | Join if you are or looking for becoming a Freelancer!
+[coala/cobot-test](https://gitter.im/coala/cobot-test) | cobot testing channel. Use `cobot help` here to get more information about what you can do with it!
 
 ## IRC Mirrors
 
