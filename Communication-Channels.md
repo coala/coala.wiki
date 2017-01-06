@@ -27,9 +27,9 @@ If you think you should be on one of those lists, please request an invitation f
 
 Channel Name|Purpose
 --- | ---
-[coala-analyzer/coala/maintainers](https://gitter.im/coala-analyzer/coala/maintainers) | For Maintainer Discussions
-[coala-analyzer/coala/gsoc-students](https://gitter.im/coala-analyzer/coala/gsoc-students) | For Private GSoC Student/Mentor Discussions
-[coala-analyzer/coala/gsoc-mentors](https://gitter.im/coala-analyzer/coala/gsoc-mentors) | Private GSoC Mentor Only Communication
+[coala/coala/maintainers](https://gitter.im/coala/coala/maintainers) | For Maintainer Discussions
+[coala/coala/gsoc-students](https://gitter.im/coala/coala/gsoc-students) | For Private GSoC Student/Mentor Discussions
+[coala/coala/gsoc-mentors](https://gitter.im/coala/coala/gsoc-mentors) | Private GSoC Mentor Only Communication
 
 ## Mumble Server
 
