@@ -1,1 +1,0 @@
-Don't be an asshole! Behave! Be nice - and *most importantly have fun*!
