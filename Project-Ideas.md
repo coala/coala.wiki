@@ -72,7 +72,7 @@ We want the bears to be able to submit multiple possible patches for one problem
 
 That needs some concept (to be worked out for the proposal together with us before application submission), implementation in the core infrastructure (the main part) and adaption of editor plugins (if needed) and the CLI.
 
-**Difficulty**: Hard
+**Difficulty**: Easy/Medium
 
 **Requirements**: Talk to us about your proposal! The concept needs to be solid.
 
