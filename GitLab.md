@@ -26,3 +26,7 @@ This is easier for newcomers (vs. `git rebase ...`)
 - GitLab seems slower and regularly suffers from performance issues and downtimes
 - It looses commit based reviews (https://gitlab.com/gitlab-org/gitlab-ee/issues/1166)
 * It lacks rultor support (https://github.com/yegor256/rultor/issues/836)
+
+## Opinions
+
+`@adtac`: I don't really see a significant problem with Github. IMO it's not worth the effort and possible loss of visibility (given that Github is much more popular than Gitlab).
