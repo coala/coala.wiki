@@ -251,4 +251,23 @@ or the number of problems may be too large to be regularly listed in the chat ro
 
 **Difficulty**: Medium
 
+## Integrating Antlr v4 into coala
+
+ANTLR (ANother Tool for Language Recognition) is a powerful parser generator for reading, processing, executing, or translating structured text or binary files. It's widely used to build languages, tools, and frameworks. From a grammar, ANTLR generates a parser that can build parse trees and also generates a listener interface (or visitor) that makes it easy to respond to the recognition of phrases of interest.
+
+Thus ANTLR allows us to create an AST for any programming language we have a grammar for. Having an abstract syntax tree allows us to write advanced algorithms for static analysis. What we are looking for in this project is to have an AST interface within the `Bear` class. Basically, the Bear writer provides a flag which lets them traverse the AST of any language source code they provide.
+
+Hence this project has two targets:
+
+1. Succesful integration of ANTLR into the coala core providing the user with an AST interface when writing a Bear.
+
+2. Writing a basic Bear which tests this functionality using the AST.
+
+[ANTLR](https://github.com/antlr/antlr4)
+[ANTLR Grammars](https://github.com/antlr/grammars-v4)
+
+**Possible mentor(s)**: @udayan12167
+
+**Difficulty**: Hard
+
 # Project Ideas (TRIAGED)
