@@ -78,14 +78,25 @@ Please follow this template for new projects:
 
 Describe what needs to be done.
 
-### Goals
+### Midterm Milestone
+
+The midterm evaluation will pass only if:
+
+- what is defined here is achieved.
+- all code for the above is reviewed and **merged**.
+
+(There are no exceptions. Code has to be merged. Goals can be redefined if they turn out to be unrealistic by the mentor together with the student.)
+
+### Final Milestone
 
 Your project idea will be approved if:
 
 - at least two mentors are given.
 - a difficulty, the requirements and related issues are given.
+- at least the midterm and the final milestone are properly defined. More possible!
 - the description is concise and not too fuzzy.
 - the goals section describes exactly what needs to be achieved for the student to pass.
+    - all code has to be reviewed and merged. No exceptions on that.
 ```
 
 ## Improve Diff Handling
