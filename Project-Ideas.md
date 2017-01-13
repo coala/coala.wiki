@@ -64,6 +64,30 @@ There are a few things you should be aware of:
 
 # Google Summer of Code 2017 - Possible Projects (UNTRIAGED)
 
+Please follow this template for new projects:
+
+```markdown
+## Project Name
+
+**Possible Mentors:** @someone, @else
+**Difficulty:** low/medium/high
+**Requirements:** Affinity with the coala core
+**Related issues:** https://...
+
+### Description
+
+Describe what needs to be done.
+
+### Goals
+
+Your project idea will be approved if:
+
+- at least two mentors are given.
+- a difficulty, the requirements and related issues are given.
+- the description is concise and not too fuzzy.
+- the goals section describes exactly what needs to be achieved for the student to pass.
+```
+
 ## Improve Diff Handling
 
 **Possible mentor(s)**: @sils, @jayvdb
