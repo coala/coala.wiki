@@ -129,7 +129,7 @@ If you find this fun you'll be the one knowing this component best and will get 
 
 **Requirements**: Interaction with the Jenkins community and the submission of a patch to Jenkins would be preferred.
 
-
+**Related issue(s)**: https://github.com/coala/coala/issues/2757
 ***
 
 
