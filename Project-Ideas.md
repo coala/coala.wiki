@@ -307,4 +307,14 @@ Hence this project has two targets:
 
 **Difficulty**: Hard
 
+## Handling languages inside other languages
+
+Right now we handle a single language at once for analysis. If we have a php file, it is inevitable that we'd probably have chunks of html inside a few of them. We probably want some method of finding specific languages inside other languages and handle them accordingly. Like awk inside bash, JSON inside Javascript, etc.
+
+**Difficulty**: Medium
+
+**Related issue(s)**: https://github.com/coala/coala/issues/1690
+
+**Possible mentor(s)**: @udayan12167
+
 # Project Ideas (TRIAGED)
