@@ -65,4 +65,4 @@ No (selected)
 
 # Anything else we should know (optional)?
 
-Although coala is not directly part of GNOME we participated under their umbrella 2015. We successfully mentored two students. Both completed their projects and both are developers of coala and maintainers of sub-projects now. This was a great experience for all of us and although we aware of the time proper mentoring takes we are excited about and committed to it. In 2016 we mentored 8 students under the PSF umbrella and they made clear that we were the
+Although coala is not directly part of GNOME we participated under their umbrella 2015. We successfully mentored two students. Both completed their projects and both are developers of coala and maintainers of sub-projects now. This was a great experience for all of us and although we aware of the time proper mentoring takes we are excited about and committed to it. In 2016 we mentored 8 students under the PSF umbrella...
