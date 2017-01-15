@@ -39,7 +39,7 @@ Use the "draft" feature on the GSoC system, submit your draft early, get a lot o
 
 Please follow the **proposal template** at [PSF-ApplicationTemplate2016](https://wiki.python.org/moin/SummerOfCode/ApplicationTemplate2016). All fields are required if not explicitly indicated otherwise. While following the application template you can consider doing an illustration of your proposed solution as it makes the application much more intuitive.
 
-For writing your proposal we recommend using **Google Docs** - https://www.google.com/docs/about/.
+For writing your proposal we recommend using **Google Docs** https://www.google.com/docs/about/.
 
 **In the `code sample` section:** Please list links to your contributions to coala **or any other OpenSource project**. Your contributions may or may not be available on github or related to coala!
 For example, to list your contributions to coala you can mention:
