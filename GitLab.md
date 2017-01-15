@@ -22,6 +22,7 @@ This is easier for newcomers (vs. `git rebase ...`)
 
 - GitLab seems to have a bit of a slower web interface
 - GitHub is more popular and has a bigger user base.
+- GitLab doesnt have user search by full name, which makes it hard to match GitLab users with GitHub users
 - Gitter support is not as good ([auth](https://github.com/gitterHQ/gitter/issues/1429) & [links](https://github.com/gitterHQ/gitter/issues/1445)).
 - GitLab seems slower and regularly suffers from performance issues and downtimes
 - It looses commit based reviews (https://gitlab.com/gitlab-org/gitlab-ee/issues/1166)
