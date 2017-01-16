@@ -243,10 +243,10 @@ but we're flexible about this.)
 
 ## Software Metrics for coala
 
-**Possible Mentors:** @fneu, @jayvdb
-**Difficulty:** medium
-**Requirements:** Affinity with coala bears and results
-**Related issues:** https://github.com/coala/coala/issues/759
+**Possible Mentors:** @fneu, @jayvdb  
+**Difficulty:** medium  
+**Requirements:** Affinity with coala bears and results  
+**Related issues:** https://github.com/coala/coala/issues/759  
 
 ### Description
 
