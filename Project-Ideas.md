@@ -101,52 +101,6 @@ Your project idea will be approved if:
     - all code has to be reviewed and merged. No exceptions on that.
 ```
 
-## Improve Diff Handling
-
-**Possible mentor(s)**: @sils, @jayvdb
-
-We want the bears to be able to submit multiple possible patches for one problem and patch generators for one problem. In the end, users should be able to choose between different patches (e.g. for different possible spelling corrections) and perform e.g. variable renamings (coala asks them for the new name and the generated function provided by the bear will generate a patch from that).
-
-That needs some concept (to be worked out for the proposal together with us before application submission), implementation in the core infrastructure (the main part) and adaption of editor plugins (if needed) and the CLI.
-
-**Difficulty**: Easy/Medium
-
-**Requirements**: Talk to us about your proposal! The concept needs to be solid.
-
-**Related issue(s)**: https://github.com/coala/coala/issues/1021
-
-
-***
-
-
-## Jenkins Plugin
-
-**Possible mentor(s)**: @fneu, @Udayan12167, @jayvdb
-
-Jenkins has some neat way to show code analysis results - let's use that to provide Jenkins users an awesome usability! The result of this project should be a full fledged Jenkins integration, living in an own repository with a full testsuite.
-
-If you find this fun you'll be the one knowing this component best and will get the chance to maintain it on your own if you want - always with the support of the community guarding your back of course.
-
-**Difficulty**: Medium
-
-**Requirements**: Interaction with the Jenkins community and the submission of a patch to Jenkins would be preferred.
-
-**Related issue(s)**: https://github.com/coala/coala/issues/2757
-***
-
-
-## Extend linter integration
-
-**Possible mentor(s)**: @sils, @AbdealiJK, @Makman2, @fneu, @jayvdb
-
-A very easy way to cover a broad spectrum of analysis routines is wrapping linters into coala. Currently we have a `Lint` class which simplifies this integration. Based on this class, a large selection of linters can be implemented rapidly. A tutorial on writing linter bears is available at [the linter documentation](http://api.coala.io/en/latest/Developers/Writing_Linter_Bears.html).
-
-This project proposal should contain a concrete list of linters that are wrapped together with concrete improvement proposals to the `Lint` class if needed. Because implementing a linter bear is a rather trivial task it is highly recommended to spice up the project with something interesting, like adding automatic dependency installation to the Lint class. Improving integrations by adding more options can also be part of this.
-
-Upstream contributions to linters are encouranged, e.g. to add auto fixing abilities.
-
-**Difficulty**: Easy
-
 
 ***
 
@@ -349,5 +303,3 @@ This project involves improving coala's performance by implementing caching stra
 
 **Related issues:** https://github.com/coala/coala/issues/2541 
                     https://github.com/coala/coala/issues/2699
-
-# Project Ideas (TRIAGED)
