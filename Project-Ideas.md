@@ -193,36 +193,6 @@ but we're flexible about this.)
 
 ***
 
-## Software Metrics for coala
-
-**Possible Mentors:** @fneu, @jayvdb  
-**Difficulty:** medium  
-**Requirements:** Affinity with coala bears and results  
-**Related issues:** https://github.com/coala/coala/issues/759  
-
-### Description
-
-There is more to software quality than linters passing. A wide variety of design principles influence software quality, and some of them can be measured objectively by so-called [software metrics](https://en.wikipedia.org/wiki/Software_metric). coala offers a good base for the implementation or wrapping of algorithms that calculate these metrics from a piece of code. 
-
-The goal of this project proposal should be to implement a variety of software metrics for the most important languages, or even language agnostic if possible. A concept for handling and display of software metrics in coala can be part of the proposal.
-
-### Midterm Milestone
-
-The midterm evaluation will pass only if:
-
-- one kind of software metric/ project statistic can be calculated for one language
-- coala can show software metrics/ project statistics in a useful manner
-- all code for the above is reviewed and **merged**.
-
-(There are no exceptions. Code has to be merged. Goals can be redefined if they turn out to be unrealistic by the mentor together with the student.)
-
-### Final Milestone
-
-The final evaluation will pass if:
-
-- **three** kinds of software metrics/ project statustics can be calculated for at least **three languages** each.
-- two of the languages should be part of the selection: {Python, Java, C-family}.
-
 ## Python dead code fixer
 
 **Possible mentor(s)**: @jayvdb
