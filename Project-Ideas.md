@@ -341,7 +341,7 @@ Right now we handle a single language at once for analysis. If we have a php fil
 
 ## Optimizing Performance
 
-This project involves improving coala's performance by implementing caching strategies. One example is to use git-like approach at file-collection level to not explore directories that haven't been modified. Caching per section can aslo be implemented so sections without issues don't rerun on all files where issues in other sections occurred.
+This project involves improving coala's performance by implementing caching strategies. One example is to use git-like approach at file-collection level to not explore directories that haven't been modified. Caching per section can also be implemented so sections without issues don't rerun on all files where issues in other sections occurred.
 
 **Possible Mentors:** @sils, @udayan12167
 
