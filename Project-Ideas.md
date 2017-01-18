@@ -105,29 +105,6 @@ Your project idea will be approved if:
 ***
 
 
-## Debugging and profiling bears
-
-**Possible mentor(s)**: @sils, @Makman2, @Udayan12167
-
-If someone writes a bear he/she needs to test it and comes likely to the step where debugging is needed.
-In this project the participant shall develop a system to easily step into the analysis code (likely
-using the `Pdb` module already integrated into Python) and step out as soon as the analysis finished.
-
-On this way it would be useful retrieving profiling information while debugging/running.
-
-**Difficulty**: Medium
-
-**Requirements**: Familiarity with `pdb` is a plus.
-
-**Related issue(s)**: https://github.com/coala/coala/issues/565, https://github.com/coala/coala/issues/1101
-
-
-***
-
-
-
-
-
 ## coala and Kate/KDevelop/KWrite
 
 **Possible mentor(s)**: @AbdealiJK, @sils, @fneu
@@ -223,22 +200,7 @@ Hence this project has two targets:
 
 **Difficulty**: Hard
 
-## Handling languages inside other languages
-
-Right now we handle a single language at once for analysis. If we have a php file, it is inevitable that we'd probably have chunks of html inside a few of them. We probably want some method of finding specific languages inside other languages and handle them accordingly. Like awk inside bash, JSON inside Javascript, etc.
-
-**Possible mentor(s)**: @udayan12167
-
-**Difficulty**: Medium
-
-**Related issue(s)**: https://github.com/coala/coala/issues/1690
-
--bonding:
-    - concept and cep
-- midterm
-    - api + example bear (doc&test)
-- final
-    - api merged, bears there, 2 examples for 2 languages
+***
 
 ## Optimizing Performance
 
