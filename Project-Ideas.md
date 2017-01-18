@@ -101,21 +101,6 @@ Your project idea will be approved if:
     - all code has to be reviewed and merged. No exceptions on that.
 ```
 
-
-***
-
-
-## coala and Kate/KDevelop/KWrite
-
-**Possible mentor(s)**: @AbdealiJK, @sils, @fneu
-
-coala has plugins for gedit, sublime and atom. We'd like to extend this selection. One important thing is the Kate and KDevelop integration that has to be and can be done properly (with settings via some UI). This project might be done in cooperation with KDE. It's majorly meant for developers who currently use KDevelop and KDE based editors to get the capabilities of coala easily!
-
-**Difficulty**: Medium
-
-**Requirements**: You should definitely sync up with the KDE people and submit a patch!
-
-
 ***
 
 ## Python dead code fixer
