@@ -5,7 +5,6 @@ This page is the GSoC organization application for coala. If you're looking towa
 coala wants to achieve two goals by participating in the Google Summer of Code:
 
 1. Educating new students about open source and free software.
-
 This has always been a major goal of the coala community. We are continuously improving our newcomer experience: last year we gamified the newcomer experience by providing issue levels with great success. During the year we added a lot of automation to be able to scale our project and maintain quick response times with growing newcomer numbers. Our core developers still spend a major portion of their time educating newcomers.
 
 2. Gaining more long term contributors.
