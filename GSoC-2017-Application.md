@@ -14,7 +14,7 @@ coala wants to achieve two goals by participating in the Google Summer of Code:
 
 10?
 
-In addition, we have @sims1253 who is the org administrator and is paid for his admin work.
+In addition, we have Maximilian Scholz (sims1253 on Github) who is the org administrator and is paid for his admin work.
 
 # How will you keep mentors engaged with their students?
 
