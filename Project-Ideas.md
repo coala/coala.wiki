@@ -118,30 +118,6 @@ coala has plugins for gedit, sublime and atom. We'd like to extend this selectio
 
 ***
 
-
-## Better editor support (quality & infrastructure)
-
-**Possible mentor(s)**: @AbdealiJK, @sils
-
-This project would need to implement several plugins for several editors. Ideally that list should include vim, emacs, IntelliJ/PyCharm, Notepad++, and many more. Part of this project would be coming up with an efficient strategy to make sure all plugins are tested and maintained properly.
-
-**Supporting the plugin** 
-
-We consider any bit of code "supported" only if we have regular Continuous Integration and tests running to ensure it works. What this involves for this project is to setup tests for the current editor plugins. And then to configure the CI to run these tests once in a few days using the newest coala version. For some editors like sublime and gedit, running tests is not easy and there is no api to do it. In such cases we would want to use dogtail (a GUI tester) or similar to do this.
-
-**Documentation**
-
-We need better documentation on how to write a plugin and setup the CI for it. We could take 2-3 plugins and write details instructions on how they were made.
-
-**Making plugins**
-
-Developers are lazy. Hence, we need to be able to provide coala to them right inside editors and IDEs. This could involve any from the huge list of editors at https://en.wikipedia.org/wiki/List_of_text_editors or any that you personally like :)
-
-**Difficulty**: Medium
-
-
-***
-
 ## Python dead code fixer
 
 **Possible mentor(s)**: @jayvdb
