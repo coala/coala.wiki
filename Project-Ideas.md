@@ -163,26 +163,6 @@ Hence this project has two targets:
 
 ***
 
-## Optimizing Performance
-
-This project involves improving coala's performance by implementing caching strategies. One example is to use git-like approach at file-collection level to not explore directories that haven't been modified. Caching per section can also be implemented so sections without issues don't rerun on all files where issues in other sections occurred.
-
-bonding:
-   - profiling -> 2 issues
-midterm
-   - first fixed & merged
-final
-    - second fixed&merged
-
-**Possible Mentors:** @sils, @udayan12167, @adtac
-
-**Difficulty:** medium
-
-**Requirements:** Understanding of the coala core
-
-**Related issues:** https://github.com/coala/coala/issues/2541 
-                    https://github.com/coala/coala/issues/2699
-
 ## aspects for bears
 
  - convert number of bears
