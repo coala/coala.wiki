@@ -31,3 +31,5 @@ This is easier for newcomers (vs. `git rebase ...`)
 ## Opinions
 
 `@adtac`: I don't really see a significant problem with Github. IMO it's not worth the effort and possible loss of visibility (given that Github is much more popular than Gitlab).
+
+`@jiteshpabla` The cons seem to outweigh the pros by a huge margin. And the popularity of Github is much more as compared to Gitlab (agreeing with `@adtac`).
