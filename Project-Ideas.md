@@ -173,4 +173,6 @@ Hence this project has two targets:
 
 ## improve bears
 
-~ profiling (define fixes for bears)
+- find issues
+- fix one, + doc, test, merge
+- fix two more, + doc, test, merge
