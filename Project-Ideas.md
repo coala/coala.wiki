@@ -125,18 +125,7 @@ On this way it would be useful retrieving profiling information while debugging/
 ***
 
 
-## coala and GNOME Builder
 
-**Possible mentor(s)**: @AbdealiJK, @sils (co mentored by Christian Hergert from GNOME)
-
-coala has plugins for gedit, sublime and atom. We'd like to extend this selection. One important thing is the GNOME builder integration that has to be and can be done properly (with settings via some UI, there's an API for that.) This project might be done in cooperation with GNOME and result in a better plugin API for GNOME Builder in which case it will be co mentored by the creator of Builder.
-
-**Difficulty**: Medium
-
-**Requirements**: You should sync up with Christian Hergert from GNOME and submit a patch to GNOME Builder.
-
-
-***
 
 
 ## coala and Kate/KDevelop/KWrite
@@ -153,7 +142,7 @@ coala has plugins for gedit, sublime and atom. We'd like to extend this selectio
 ***
 
 
-## Better editor support
+## Better editor support (quality & infrastructure)
 
 **Possible mentor(s)**: @AbdealiJK, @sils
 
@@ -173,23 +162,6 @@ Developers are lazy. Hence, we need to be able to provide coala to them right in
 
 **Difficulty**: Medium
 
-
-***
-
-
-## coala Website
-
-**Possible mentor(s)**: @AbdealiJK, @sils
-
-This project involved design skills and front-end programming knowledge. It involves creating a website for coala. First phase would involve ideating on a good design. Once the design is set we would decide on
-which frameworks to use and implement the design. We have a brainstormed overview of the website and it's structure available at <https://app.moqups.com/coala/YLGaMKWoDy/view/>.
-
-Languages: Core frontend languages - HTML, CSS, JS (Maybe coffeescript, Angular and Less also -
-but we're flexible about this.)
-
-**Difficulty**: Medium
-
-**Related issue(s)**: https://github.com/coala/website/issues
 
 ***
 
@@ -261,9 +233,23 @@ Right now we handle a single language at once for analysis. If we have a php fil
 
 **Related issue(s)**: https://github.com/coala/coala/issues/1690
 
+-bonding:
+    - concept and cep
+- midterm
+    - api + example bear (doc&test)
+- final
+    - api merged, bears there, 2 examples for 2 languages
+
 ## Optimizing Performance
 
 This project involves improving coala's performance by implementing caching strategies. One example is to use git-like approach at file-collection level to not explore directories that haven't been modified. Caching per section can also be implemented so sections without issues don't rerun on all files where issues in other sections occurred.
+
+bonding:
+   - profiling -> 2 issues
+midterm
+   - first fixed & merged
+final
+    - second fixed&merged
 
 **Possible Mentors:** @sils, @udayan12167, @adtac
 
@@ -273,3 +259,15 @@ This project involves improving coala's performance by implementing caching stra
 
 **Related issues:** https://github.com/coala/coala/issues/2541 
                     https://github.com/coala/coala/issues/2699
+
+## aspects for bears
+
+ - convert number of bears
+     - knows about aspects and which new needed
+     - 1 or 2 converted
+     - rest converted,  doc, test
+ - coala uses aspects to determine bears
+
+## improve bears
+
+~ profiling (define fixes for bears)
