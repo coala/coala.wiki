@@ -117,32 +117,7 @@ Integrate the [`pyflakes`](https://pypi.python.org/pypi/pyflakes)-enhanced [AST]
 
 **Difficulty**: Medium
 
-## Real-time team communication bridge
-
-Sometimes a project integrates data from outside of the repository, so commit-based-CI alone isnt effective.
-New data could cause an error, which isn't noticed until the next code change is proposed, and the build
-breaks.  Often a project will decide the build shouldnt break when the data is incorrect during regular
-development, and these validations are only enabled during betas and release candidates.
-
-To keep notifications about this errors occurring, regular builds with these checks enabled are necessary.
-These problems in imported data need to be distributed to the appropriate team somehow.
-
-A special CI build that fails is one option of notifying the team, but that isnt very informative, especially
-for teams that are not developers - they wont appreciate hunting down errors in CI logs.
-Ideally a steady stream of new problems are periodically posted to a online team room,
-such as IRC, Telegram, slack or gitter.
-
-One example is translations stored in a web service like Pootle.  Translations in Pootle are not committed
-automatically.  Also translations can become broken by development, so constant monitoring is needed.
-Translation teams typically hang out on a team chat service.
-
-The critical functionality is ensuring that the bot does not regularly repeat the same problem,
-unless configured to do so.  It may take a while to find someone who knows how to fix the problem,
-or the number of problems may be too large to be regularly listed in the chat room.
-
-**Possible mentor(s)**: @jayvdb
-
-**Difficulty**: Medium
+***
 
 ## Integrating Antlr v4 into coala
 
@@ -165,36 +140,6 @@ Hence this project has two targets:
 
 ***
 
-## Convert Bears to Aspects
-
-This project is about annotating results of bears with "aspects" which are like categories allowing to group results.
-
-In the future, coala will choose the bears to run for the user based on what aspects of a programming language he wants to analyze.
-
-The aspects concept exists as [cEP-0005](https://coala.io/cep5) and it is already possible to define aspects. Also, bears can already return results which are properly annotated with aspects.
-
-#### Requirements
-
-- The participant should have one patch to any bear accepted.
-- The participant should have understanding of [cEP-0005](https://coala.io/cep5).
-- The proposal should contain bears which are planned to be addressed and a rough draft on which aspects will be needed and how they will be implemented.
-
-#### Milestones
-
-##### GSoC 2017 Coding Starts
-
- * The names and settings of the needed aspects are drafted completely.
-
-##### GSoC 2017 Midterm
-
-- Half of the defined aspects are properly defined, documented and merged.
-- Half of the defined bears return results with aspects.
-
-##### GSoC 2017 Final
-
-- All of the defined aspects are properly defined, documented and merged.
-- All of the defined bears return results with aspects.
-
 ## Use Aspects for Bear
 
  - convert number of bears
@@ -202,34 +147,3 @@ The aspects concept exists as [cEP-0005](https://coala.io/cep5) and it is alread
      - 1 or 2 converted
      - rest converted,  doc, test
  - coala uses aspects to determine bears
-
-***
-
-## Improve Bear Quality
-
-This project is about improving the general quality of coala's bears.
-
-Especially the linter bears in coala are oftentimes not receiving enough love. They work but not necessarily on all platforms. They are documented, but not necessarily understandable. They are tested but lack corner cases or exploratory tests.
-
-Task of this project is to solve those issues for as many bears as possible and derive strategies to avoid those issues in the future.
-
-#### Requirements
-
-- The participant should have one bugfix patch to any bear accepted.
-- The participant should have understanding of the linter and test framework for bears.
-- The proposal should contain issues which are planned to be addressed, chosen (and potentially [filed](https://github.com/coala/coala-bears/issues/new)) by the student.
-
-#### Milestones
-
-##### GSoC 2017 Coding Starts
-
- * For all issues, discusions about how to solve them properly and sustainably have to be resolved.
- * Core changes and guidelines for enforcing higher bear quality are documented in [the coala repository](https://api.coala.io)
-
-##### GSoC 2017 Midterm
-
- * A given set of issues defined in the proposal are resolved.
-
-##### GSoC 2017 Final
-
- * A given set of issues defined in the proposal are resolved.
