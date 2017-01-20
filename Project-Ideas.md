@@ -1,6 +1,7 @@
 # Things to Know Before Applying
 
-Please also see https://github.com/coala/coala/wiki/Writing-a-Thesis-with-coala if you're interested in scientific work. Students are expected to work out a full project proposal in cooperation with us, especially the mentor. Any application without prior contribution to coala cannot be evaluated and will be rejected. We will help you by aiming your proposal to reasonable goals but we won't proofread it. (You can ask fellow students to do that!)
+Please also see https://github.com/coala/coala/wiki/Writing-a-Thesis-with-coala if you're interested in scientific work. Students are expected to work out a full project proposal in cooperation with us, especially the mentor. Any application without prior contribution to coala cannot be evaluated and will be rejected. We will help you by aiming 
+your proposal to reasonable goals but we won't proofread it. (You can ask fellow students to do that!)
 
 http://coala.io/newcomers will help you getting started with coala.
 
@@ -21,6 +22,7 @@ The following people will likely be mentoring GSoC in 2017:
 - [@jayvdb](https://github.com/jayvdb)
 - [@udayan12167](https://github.com/Udayan12167)
 - [@adtac](https://github.com/adtac)
+- [@srisankethu](https://github.com/srisankethu)
 - (Add your name here)
 
 If you have particular questions or problems with a mentor (or an admin), feel free to approach our GSoC administrators privately on [Gitter](https://gitter.im/coala/coala/gsoc) so we can help you resolving it. If you have problems contacting your mentors, contact us ASAP.
