@@ -171,8 +171,31 @@ Hence this project has two targets:
      - rest converted,  doc, test
  - coala uses aspects to determine bears
 
-## improve bears
+## Improve Bear Quality
 
-- find issues
-- fix one, + doc, test, merge
-- fix two more, + doc, test, merge
+This project is about improving the general quality of coala's bears.
+
+Especially the linter bears in coala are oftentimes not receiving enough love. They work but not necessarily on all platforms. They are documented, but not necessarily understandable. They are tested but lack corner cases or exploratory tests.
+
+Task of this project is to solve those issues for as many bears as possible and derive strategies to avoid those issues in the future.
+
+#### Requirements
+
+- The participant should have one bugfix patch to any bear accepted.
+- The participant should have understanding of the linter and test framework for bears.
+- The proposal should contain issues which are planned to be addressed, chosen (and potentially [filed](https://github.com/coala/coala-bears/issues/new)) by the student.
+
+#### Milestones
+
+##### GSoC 2017 Coding Starts
+
+ * For all issues, discusions about how to solve them properly and sustainably have to be resolved.
+ * Core changes and guidelines for enforcing higher bear quality are documented in [the coala repository](https://api.coala.io)
+
+##### GSoC 2017 Midterm
+
+ * A given set of issues defined in the proposal are resolved.
+
+##### GSoC 2017 Final
+
+ * A given set of issues defined in the proposal are resolved.
