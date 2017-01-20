@@ -16,6 +16,17 @@ A simple requirement for coala is to follow our Newcomers guide [here] (http://c
 
 #Tasks and features
 
+coala has many domains that it covers for students to work on. The students can start by familiarizing themselves to the coala workflow and opensource in general by solving issues which are trivial in their difficulty. Furthermore they can work on these repositories:
+
+- [coala](https://github.com/coala/coala): The core framework written in Python. It has issues ranging in variety from API changes, Bugfixes, and Documentation.
+- [coala-bears](https://github.com/coala/coala-bears): This contains the various bears that do code analysis. Students can work on implementing new bears, bugfixes, improving documentation.
+- Students who are interested in web development can work on various websites that coala has such as these projects [coala-html](https://github.com/coala/coala-html), [landing](https://gitlab.com/coala/landing), and [frontend](https://github.com/coala/landing-frontend).
+- Furthermore, coala has editor plugins that students can work on. coala currently supports [Atom](https://github.com/coala/coala-atom), [Emacs](https://github.com/coala/coala-emacs), [Eclipse](https://github.com/coala/coala-eclipse), [Vim](https://github.com/coala/coala-vim), [Gedit](https://github.com/coala/coala-gedit), [Sublime Text](https://github.com/coala/coala-sublime)
+- coala also has other tools that are dependencies which were coded in a generic manner that need work.
+- coala has many subtools like [coala-quickstart](https://github.com/coala/coala-quickstart), [docker-coala](https://github.com/coala/docker-coala-base), and [cib](https://gitlab.com/coala/cib).
+
+coala has some bigger project proposals that have been presented on the [projects](https://projects.coala.io) page that students can choose from.
+
 #Tags
 
 Python, HTML, CSS, JavaScript, code-analysis, Java, Documentation
