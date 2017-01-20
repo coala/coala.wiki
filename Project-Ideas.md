@@ -163,13 +163,45 @@ Hence this project has two targets:
 
 ***
 
-## aspects for bears
+## Convert Bears to Aspects
+
+This project is about annotating results of bears with "aspects" which are like categories allowing to group results.
+
+In the future, coala will choose the bears to run for the user based on what aspects of a programming language he wants to analyze.
+
+The aspects concept exists as [cEP-0005](https://coala.io/cep5) and it is already possible to define aspects. Also, bears can already return results which are properly annotated with aspects.
+
+#### Requirements
+
+- The participant should have one patch to any bear accepted.
+- The participant should have understanding of [cEP-0005](https://coala.io/cep5).
+- The proposal should contain bears which are planned to be addressed and a rough draft on which aspects will be needed and how they will be implemented.
+
+#### Milestones
+
+##### GSoC 2017 Coding Starts
+
+ * The names and settings of the needed aspects are drafted completely.
+
+##### GSoC 2017 Midterm
+
+- Half of the defined aspects are properly defined, documented and merged.
+- Half of the defined bears return results with aspects.
+
+##### GSoC 2017 Final
+
+- All of the defined aspects are properly defined, documented and merged.
+- All of the defined bears return results with aspects.
+
+## Use Aspects for Bear
 
  - convert number of bears
      - knows about aspects and which new needed
      - 1 or 2 converted
      - rest converted,  doc, test
  - coala uses aspects to determine bears
+
+***
 
 ## Improve Bear Quality
 
