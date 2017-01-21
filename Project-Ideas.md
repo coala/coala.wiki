@@ -111,6 +111,8 @@ Your project idea will be approved if:
 
 **Difficulty**: medium
 
+### Description
+
 Integrate the [`pyflakes`](https://pypi.python.org/pypi/pyflakes)-enhanced [AST](https://en.wikipedia.org/wiki/Abstract_syntax_tree) into coala so that bears can access it, and
 
 1. create two bear that wrap the flake8 AST plugins [`flake8-future-import`](https://github.com/xZise/flake8-future-import) and [`flake8-string-format`](https://github.com/xZise/flake8-string-format) using the pyflakes-enhanced AST.
@@ -125,6 +127,8 @@ Integrate the [`pyflakes`](https://pypi.python.org/pypi/pyflakes)-enhanced [AST]
 **Possible mentor(s)**: @udayan12167
 
 **Difficulty**: high
+
+### Description
 
 ANTLR (ANother Tool for Language Recognition) is a powerful parser generator for reading, processing, executing, or translating structured text or binary files. It's widely used to build languages, tools, and frameworks. From a grammar, ANTLR generates a parser that can build parse trees and also generates a listener interface (or visitor) that makes it easy to respond to the recognition of phrases of interest.
 
