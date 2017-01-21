@@ -109,17 +109,22 @@ Your project idea will be approved if:
 
 **Possible mentor(s)**: @jayvdb
 
+**Difficulty**: medium
+
 Integrate the [`pyflakes`](https://pypi.python.org/pypi/pyflakes)-enhanced [AST](https://en.wikipedia.org/wiki/Abstract_syntax_tree) into coala so that bears can access it, and
 
 1. create two bear that wrap the flake8 AST plugins [`flake8-future-import`](https://github.com/xZise/flake8-future-import) and [`flake8-string-format`](https://github.com/xZise/flake8-string-format) using the pyflakes-enhanced AST.
 
 2. create a native coala bear that uses the pyflakes-enhanced AST for reporting and auto fixing dead code.  The Python AST is an AST, however it contains a [parse tree](https://en.wikipedia.org/wiki/Parse_tree), and in most cases can be used to ["go backwards"](https://greentreesnakes.readthedocs.io/en/latest/tofrom.html#going-backwards) to generate revised source code using the [`meta`](https://pypi.python.org/pypi/meta) package.  Where the AST does not have sufficient information to be used for generating a new source file, the portions of dead code can be identified using the AST and then removed from the original source file.
 
-**Difficulty**: Medium
-
 ***
 
 ## Integrating Antlr v4 into coala
+
+
+**Possible mentor(s)**: @udayan12167
+
+**Difficulty**: high
 
 ANTLR (ANother Tool for Language Recognition) is a powerful parser generator for reading, processing, executing, or translating structured text or binary files. It's widely used to build languages, tools, and frameworks. From a grammar, ANTLR generates a parser that can build parse trees and also generates a listener interface (or visitor) that makes it easy to respond to the recognition of phrases of interest.
 
@@ -133,10 +138,6 @@ Hence this project has two targets:
 
 [ANTLR](https://github.com/antlr/antlr4)
 [ANTLR Grammars](https://github.com/antlr/grammars-v4)
-
-**Possible mentor(s)**: @udayan12167
-
-**Difficulty**: Hard
 
 ***
 
