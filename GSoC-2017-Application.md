@@ -71,5 +71,4 @@ No (selected)
 
 # Anything else we should know (optional)?
 
-Although coala is not directly part of GNOME we participated under their umbrella 2015. We successfully mentored two students. Both completed their projects and both are developers of coala and maintainers of sub-projects now. Additionally, one of them just became a team leader for coala. This was a great experience for all of us and although we aware of the time proper mentoring takes we are excited about and committed to it.
-In 2016, we mentored 8 students under the PSF umbrella. From those 8 two just recently became team leaders.
+Over the last two years we had 10 GSoC students, of which three are now coala team leaders. All projects have been successful so far but we will be stricter this year. Last year we were a sub-org for the psf but we outgrow that umbrella since then and for this year we plan to realize projects in cooperation with sub-orgs ourselves. Namely, rstcheck, vulture and GitMate.
