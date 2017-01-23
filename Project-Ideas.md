@@ -142,13 +142,3 @@ Hence this project has two targets:
 
 [ANTLR](https://github.com/antlr/antlr4)
 [ANTLR Grammars](https://github.com/antlr/grammars-v4)
-
-***
-
-## Use Aspects for Bear
-
- - convert number of bears
-     - knows about aspects and which new needed
-     - 1 or 2 converted
-     - rest converted,  doc, test
- - coala uses aspects to determine bears
