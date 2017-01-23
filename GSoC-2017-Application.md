@@ -29,13 +29,13 @@ In addition, we have Maximilian Scholz (sims1253 on Github) who is the org admin
 1. No project will be accepted until the student has submitted a proper contribution. This is important so that students are definitely aware of our review process and of the requirements to get a contribution accepted. Thus, ugly surprises on mentor or student side can be avoided.
 2. Weekly mentor/student meetings will be held to check the progress regularly and deal with problems early.
 3. We advise students to set several milestones to their project. If unforeseen problems occur, the mentor can evaluate if a change of the schedule is justified. If this is the case the plan can be changed accordingly and due to the milestones a meaningful contribution is still achievable. All changes will be presented on the projects page.
-4. The students blogs are aggregated on http://blog.coala.io/ so their progress is visible publicly. Blog posts are required every two weeks as this has proven to be useful for GNOME and the PSF.
+4. The students blogs are aggregated on http://blog.coala.io/ so their progress is visible publicly. Blog posts are required every week as this has proven to be useful for GNOME and the PSF.
 
 # How will you get your students involved in your community during GSoC?
 
 1. Most conversations happen in the community wide gitter channel. Students get a warm welcome and are immediately included. (That has already begun with quite a number of students who expressed interest in doing a GSoC with coala and they seem to love it.)
 2. Students will be invited to a conference during GSoC (for example GUADEC or EuroPython) to present their awesome work. This is a great opportunity for both parties and in our experience highly increases the motivation and fun.
-3. Biweekly blog posts are required and aggregated.
+3. Weekly blog posts are required and aggregated.
 4. All contributions will be automatically and immediately released as development versions which leads to high motivation.
 5. The coala team tweets about blog posts and great achievements from any contributor regularly at <https://twitter.com/coala_analyzer>.
 6. During last year's GSoC we organised online workshops, discussion and fun events like gaming evenings and the creation of our offtopic channel to include the students and add a more relaxed environment to grow in. This casual atmosphere was met keenly and we will definitely organise similar events again.
