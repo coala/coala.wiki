@@ -12,7 +12,7 @@ coala wants to achieve two goals by participating in the Google Summer of Code:
 
 # How many potential mentors have agreed to mentor this year?
 
-10?
+12
 
 In addition, we have Maximilian Scholz (sims1253 on Github) who is the org administrator and is paid for his admin work.
 
@@ -26,9 +26,9 @@ In addition, we have Maximilian Scholz (sims1253 on Github) who is the org admin
 
 # How will you help your students stay on schedule to complete their projects?
 
-1. No project will be accepted until the student has submitted a proper contribution. This is important as students are definitely aware of our review process and of the requirements to get a contribution accepted. Thus, ugly surprises on mentor or student side can be avoided.
-2. Weekly mentor/student meetings will be hold to check the progress regularly and deal with problems early.
-3. We advise students to set several milestones to their project. If unforeseen problems occur, the mentor can evaluate if a change of the schedule is rectified. If this is the case the plan can be changed accordingly and due to the milestones a meaningful contribution can be done.
+1. No project will be accepted until the student has submitted a proper contribution. This is important so that students are definitely aware of our review process and of the requirements to get a contribution accepted. Thus, ugly surprises on mentor or student side can be avoided.
+2. Weekly mentor/student meetings will be held to check the progress regularly and deal with problems early.
+3. We advise students to set several milestones to their project. If unforeseen problems occur, the mentor can evaluate if a change of the schedule is justified. If this is the case the plan can be changed accordingly and due to the milestones a meaningful contribution is still achievable. All changes will be presented on the projects page.
 4. The students blogs are aggregated on http://blog.coala.io/ so their progress is visible publicly. Blog posts are required every two weeks as this has proven to be useful for GNOME and the PSF.
 
 # How will you get your students involved in your community during GSoC?
@@ -38,7 +38,7 @@ In addition, we have Maximilian Scholz (sims1253 on Github) who is the org admin
 3. Biweekly blog posts are required and aggregated.
 4. All contributions will be automatically and immediately released as development versions which leads to high motivation.
 5. The coala team tweets about blog posts and great achievements from any contributor regularly at <https://twitter.com/coala_analyzer>.
-6. During last year's GSoC we organized online workshops, discussion and fun events like gaming evenings and the creation of our offtopic channel to include the students and add a more relaxed environment to grow in. This casual atmosphere was met keenly and we will definitely organize similar events again.
+6. During last year's GSoC we organised online workshops, discussion and fun events like gaming evenings and the creation of our offtopic channel to include the students and add a more relaxed environment to grow in. This casual atmosphere was met keenly and we will definitely organise similar events again.
 
 # How will you keep students involved with your community after GSoC?
 
@@ -72,4 +72,4 @@ No (selected)
 # Anything else we should know (optional)?
 
 Although coala is not directly part of GNOME we participated under their umbrella 2015. We successfully mentored two students. Both completed their projects and both are developers of coala and maintainers of sub-projects now. Additionally, one of them just became a team leader for coala. This was a great experience for all of us and although we aware of the time proper mentoring takes we are excited about and committed to it.
-In 2016, we mentored 8 students under the PSF umbrella. From those 8 two are active developers and maintainers of coala and just recently became team leaders.
+In 2016, we mentored 8 students under the PSF umbrella. From those 8 two just recently became team leaders.
