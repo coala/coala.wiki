@@ -1,3 +1,7 @@
+# We are centralizing our projects!
+
+Theses are projects. They are similar to GSoC or any other bigger projects and we think it's better to have them together at <https://projects.coala.io/> - help us by migrating those projects listed here and tag related other projects with the "Thesis" tag.
+
 # Introduction
 
 This document lists possible topics for theses related to the coala project.
