@@ -28,6 +28,14 @@ Every year, thousands of developers of free and open source software from all ov
 
 **Participants**: @jayvdb (and three others from @Wikimedia-ID team)
 
+# 18.03 2017 PyDelhi Conference
+
+**Date**: 18 March 2017
+
+**Location**: New Delhi
+
+**Participants**: @satwikkansal (planning for a proposal)
+
 ## CfP
 
 - December 20th, 2016: Deadline for submissions
