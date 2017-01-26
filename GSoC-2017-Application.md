@@ -12,9 +12,9 @@ coala wants to achieve two goals by participating in the Google Summer of Code:
 
 # How many potential mentors have agreed to mentor this year?
 
-12
+15-20
 
-In addition, we have Maximilian Scholz (sims1253 on Github) who is the org administrator and is paid for his admin work.
+We already have 13 confirmed, one definite mentor from jetbrains, sanketdg wants to join in for sure, probably maweki with a project with his university, probably jendrikseipp from vulture - we'll reach 15 for sure.
 
 # How will you keep mentors engaged with their students?
 
