@@ -71,4 +71,5 @@ No (selected)
 
 # Anything else we should know (optional)?
 
-Over the last two years we had 10 GSoC students, of which three are now coala team leaders. All projects have been successful so far but we will be stricter this year. Last year we were a sub-org for the PSF but we outgrow that umbrella since then and for this year we plan to realize projects in cooperation with sub-orgs ourselves. Namely, rstcheck, vulture and GitMate.
+Over the last two years we had 10 GSoC students, of which three are now coala team leaders. All projects have been successful so far but we plan to be stricter this year. Last year we were the largest sub-org for the PSF but we outgrew that umbrella since then and for this year we plan to realise projects in cooperation with sub-orgs ourselves, namely rstcheck, vulture, jetbrains and GitMate.
+To make sure things go smooth, Maximilian Scholz (sims1253 on Github) is paid to submit the admin team.
