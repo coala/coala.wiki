@@ -53,7 +53,7 @@ No (selected)
 
 # If your org has applied for GSoC before but not been accepted, select the years:
 
-None selected.
+2016
 
 # If you are a new organization to GSoC, is there a Google employee or previously participating organization who will vouch for you? If so, please enter their name, contact email, and relationship to your organization. (optional)
 
