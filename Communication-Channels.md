@@ -8,6 +8,7 @@ Channel Name|Purpose
 --- | ---
 [coala/coala](https://gitter.im/coala/coala) | Main Channel
 [coala/coala-bears](https://gitter.im/coala/coala-bears) | Any bear related discussions
+[coala/coala/gsoc](https://gitter.im/coala/coala/gsoc) | If you're interested in GSoC
 [coala/performance](https://gitter.im/coala/performance) | Profiling and performance optimizations!
 [coala/documentation](https://gitter.im/coala/documentation) | Documentation Channel
 [coala/conferences](https://gitter.im/coala/conferences) | For Conference-Happy People!
