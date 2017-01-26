@@ -10,7 +10,7 @@ coala
 - [Blogging for coala](https://github.com/coala-analyzer/coala/wiki/Planet-coala)
 - [Mailing Lists](https://github.com/coala-analyzer/coala/wiki/Mailing-Lists)
 - [Communication Channels](https://github.com/coala-analyzer/coala/wiki/Communication-Channels)
-- [Code of Conduct](https://github.com/coala/coala/wiki/Code-of-Conduct)
+- [Code of Conduct](http://coala.io/coc)
 
 ### Conferences
 
