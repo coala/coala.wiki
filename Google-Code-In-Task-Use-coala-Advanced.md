@@ -82,9 +82,6 @@ Create a `.coafile` with the automatically generated `.coafile` that
 appears near the top of your Travis-CI build log of the branch
 `coala-ci-v1` from the previous task.
 
-Edit `.coafile` to remove `coalaBear`.
-(see https://github.com/coala/coala-quickstart/issues/44)
-
 Create a `.travis.yml` which uses the new `.coafile` instead of
 generating the `.coafile`, using the sample provided in the
 [documentation](http://coala.readthedocs.io/en/latest/Users/Docker_Image.html#coala-on-travis-ci)
