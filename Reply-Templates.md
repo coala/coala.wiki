@@ -64,6 +64,13 @@ Cheers!
 
     Ping us on [our gitter channel](https://coala.io/chat) if you need help!
 
+## Merge Commit
+
+```
+Uh-oh! You have have the dreaded merge commit. This is probably because you pushed the rebase(update branch from master) button in github. This is not the proper way of doing this and will break many things. Please do an interactive rebase on the commit before the merge commit and remove the merge commit line(see http://stackoverflow.com/questions/17577409/git-remove-merge-commit-from-history). See https://api.coala.io/en/latest/Developers/Git_Basics.html#rebasing for the proper way to rebase.
+(it's okay, we all make mistakes in git ;) )
+```
+
 ## Do You Need Help
 
 ```
