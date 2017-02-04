@@ -36,7 +36,3 @@ martin.pitt@ubuntu.com
 ### Upstream integration
 
 - ideally get your tests into upstream so they test and don't break
-
-### QA
-
-- 
