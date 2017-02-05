@@ -135,3 +135,17 @@ martin.pitt@ubuntu.com
 - Add a comment mechanism to your docs to make it easy to add input but "hard"
   to get it into the real docs
 - Docs are conversation
+
+### QA
+
+- We have so many newcomers (feeling like an edu project) and are burning out
+  on answering questions about stuff that is in the docs.
+    - Get newcomer to answer the next question
+      (I helped you, now you help the next one)
+    - Get a deworded version of your guide so reading it is less work
+    - Encourage newcomers to help other newcomer to build the movement of
+      helping others outside of the dev team
+    - Don't jump in as the "expert" to fast
+    - Rotate mentor role to not burn out
+    ⁻ Add motivation (as in earned respect eg) for newcmoers to answer questions
+        - award a-/rewards for active helpers
