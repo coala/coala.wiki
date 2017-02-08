@@ -12,7 +12,7 @@ coala wants to achieve two goals by participating in the Google Summer of Code:
 
 # How many potential mentors have agreed to mentor this year?
 
-15-20
+20+
 
 We already have 13 confirmed, one definite mentor from jetbrains, sanketdg wants to join in for sure, probably maweki with a project with his university, probably jendrikseipp from vulture - we'll reach 15 for sure.
 
