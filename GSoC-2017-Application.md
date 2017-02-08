@@ -10,6 +10,10 @@ coala wants to achieve two goals by participating in the Google Summer of Code:
 
 2. Gaining more long term contributors.
 
+3. GSoC is part of coala's culture:
+A lot of coala's active contributors have participated in a GSoC with coala or at least applied for it and stayed regardless. Mentoring is widely accepted, especially by the old GSoC students, thus the high number of mentor signups.
+Finally we have a lot of newcomers interested in a GSoC, with roughly 5+ per week since the beginning of January.
+
 # How many potential mentors have agreed to mentor this year?
 
 20+
@@ -71,5 +75,5 @@ No (selected)
 
 # Anything else we should know (optional)?
 
-Over the last two years we had 10 GSoC students, of which three are now coala team leaders. All projects have been successful so far but we plan to be stricter this year. Last year we were the largest sub-org for the PSF but we outgrew that umbrella since then and for this year we plan to realise projects in cooperation with sub-orgs ourselves, namely rstcheck, vulture, jetbrains and GitMate.
-To make sure things go smooth, Maximilian Scholz (sims1253 on Github) is paid to submit the admin team.
+Over the last 2 years we had 10 GSoC students, of which three are now coala team leaders and five will mentor during this GSoC. All projects have been successful so far but we plan to be stricter this year. Last year we were the largest sub-org for the PSF but we outgrew that umbrella plan to realise projects in cooperation with sub-orgs ourselves, namely rstcheck, vulture, jetbrains and GitMate.
+To ensure things go smooth, Maximilian Scholz (sims1253 on Github) is paid to submit the admin team.
