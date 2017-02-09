@@ -2,7 +2,7 @@ This page is the GSoC organization application for coala. If you're looking towa
 
 # Why does your org want to participate in Google Summer of Code?
 
-coala wants to achieve two goals by participating in the Google Summer of Code:
+coala wants to achieve three goals by participating in the Google Summer of Code:
 
 1. Educating new students about open source and free software.
 
