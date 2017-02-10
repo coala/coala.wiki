@@ -1,3 +1,5 @@
+## This is our old page. If a link sent you here, we probably forgot to update it. New page is under http://projects.coala.io
+
 # Things to Know Before Applying
 
 Please also see https://github.com/coala/coala/wiki/Writing-a-Thesis-with-coala if you're interested in scientific work. Students are expected to work out a full project proposal in cooperation with us, especially the mentor. Any application without prior contribution to coala cannot be evaluated and will be rejected. We will help you by aiming 
