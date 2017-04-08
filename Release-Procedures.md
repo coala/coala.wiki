@@ -28,6 +28,6 @@ Then upload to pypi with `twine upload dist/*`.  It will prompt you for your pyp
 
 While in the default repository view, click the releases button which is next to the branches button. Once there, click the draft new release button and set the title to something that fits the pattern fo the previous releases. Copy and paste your release notes for that release into the release notes section. If the repository uses restructuredText for release notes, you will have to convert it to markdown. The tag should be set to full the release number and should be applied to the release tree __not__ master. Verify that the tag is not on master before submitting the release. We currently do not attach binaries or packages to our releases.
 
-## Apply the changes to master
+## Applying the changes to master
 
 The release notes should be cherry-picked to master after completing the release. Open a new pr and reack the commit yourself. If you made a major release, you should bump the master VERSION file to the next development version. Typically it looks like `0.x.0.dev99999999999999`. Congratulations, you just made a release to coala. Now spread the word by tweeting, announcing to main channel, etc.
