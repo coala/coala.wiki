@@ -1,7 +1,7 @@
 ## Prerequisites:
 
-- Permissions to the pypi repository of the project (ask sils if you don't have access)
-- Maintainer status (this is a maintainers only right as you will need to work with the main git repo directly)
+- Permissions in the pypi repository to upload new packages for coala's packages (ask sils if you don't have access)
+- Maintainer status (this is a maintainers only right as you will need to work with the main git repository directly)
 
 ## Minor release (e.g. 0.9.1 -> 0.9.2)
 
