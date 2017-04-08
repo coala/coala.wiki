@@ -3,13 +3,13 @@
 - Permissions in the pypi repository to upload new packages for coala's packages (ask sils if you don't have access)
 - Maintainer status (this is a maintainers only right as you will need to work with the main git repository directly)
 
-## Minor release (e.g. 0.9.1 -> 0.9.2)
+## Patch/Bugfix release (e.g. 0.9.1 -> 0.9.2)
 
-Checkout the base release branch for the release series you are working on. For example, if the 0.9 series needs a bugfix release, the correct branch to checkout would be `release/0.9`. After checking out the release branch, cherry-pick any commits necessary to make the release. The key to resolving the cherry-pick conflicts which will inevitably happen is to include the least amount of unrelated code for the fix. After verifying that the tree is ready for release, write the release notes and commit them. They must receive an ack like normal prs. Then bump the VERSION to the next minor version and commit that as `Release version x.y.z`. Then see the "uploading to pypi" section below.
+Checkout the base release branch for the release series you are working on. For example, if the 0.9 series needs a bugfix release, the correct branch to checkout would be `release/0.9`. After checking out the release branch, cherry-pick any commits necessary to make the release. The key to resolving the cherry-pick conflicts which will inevitably happen is to include the least amount of unrelated code for the fix. After verifying that the tree is ready for release, write the release notes and commit them. They must receive an ack like normal prs. Then bump the VERSION to the next patch version and commit that as `Release version x.y.z`. Then see the "uploading to pypi" section below.
 
-## Major release (e.g. 0.9.x -> 0.10.0)
+## Minor release (e.g. 0.9.x -> 0.10.0)
 
-Begin by freezing the commit tree one week before release by creating the `release/0.x` branch from master. This should be announced well in on the main gitter channel so developer have a chance to get the essential patches merged. After that is created, the release branch functions as a independent branch and does not track master. If essential bugfix commits need to be added during the freeze period, they should be cherry-pick from master. Use the freeze period to finish writing the release notes and prepare everything for release. The release notes must receive an ack! Once the release notes have been committed, bump the release branch's VERSION file to the next version commit that as `Release version x.y.0`. Then see the "uploading to pypi" section below.
+Begin by freezing the commit tree one week before release by creating the `release/0.x` branch from master. This should be announced well in on the main gitter channel so developer have a chance to get the essential patches merged. After that is created, the release branch functions as a independent branch and does not track master. If essential bugfix commits need to be added during the freeze period, they should be cherry-pick from master. Use the freeze period to finish writing the release notes and prepare everything for release. The release notes must receive an ack! Once the release notes have been committed, bump the release branch's VERSION file to the next minor version commit that as `Release version x.y.0`. Then see the "uploading to pypi" section below.
 
 ## Uploading to PYPI
 To prepare the project for uploading, run the commands below. You should probably do this is a clean virtual environment to avoid contaminating the released package.
