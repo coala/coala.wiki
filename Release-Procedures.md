@@ -16,8 +16,8 @@ To prepare the project for uploading, run the commands below. You should probabl
 
 ```
 pip3 install twine
-pip3 install -e .
 git clean -dfx
+pip3 install -e .
 ./setup.py docs
 ./setup.py sdist bdist_wheel
 ```
