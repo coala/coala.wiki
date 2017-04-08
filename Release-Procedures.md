@@ -1,6 +1,6 @@
 ## Prerequisites:
 
-- Permissions to the pypi repositroy of the project (ask sils if you don't have access)
+- Permissions to the pypi repository of the project (ask sils if you don't have access)
 - Maintainer status (this is a maintainers only right as you will need to work with the main git repo directly)
 
 ## Minor release (e.g. 0.9.1 -> 0.9.2)
