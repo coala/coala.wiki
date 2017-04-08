@@ -1,6 +1,7 @@
-Note: This is a maintainers only right
+## Prerequisites:
 
-First you must obtain permissions from sils for the pypi project you are releasing to.
+- Permissions to the pypi repositroy of the project (ask sils if you don't have access)
+- Maintainer status (this is a maintainers only right as you will need to work with the main git repo directly)
 
 ## Minor release (e.g. 0.9.1 -> 0.9.2)
 
