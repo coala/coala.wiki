@@ -32,6 +32,7 @@ coala
 - [Membership Agreement](https://github.com/coala-analyzer/coala/wiki/Membership-Agreement)
 - [Managing Assets](https://github.com/coala-analyzer/coala/wiki/Managing-Assets)
 - [Fundraising](https://github.com/coala-analyzer/coala/wiki/Fundraising)
+- [Release Procedures](https://github.com/coala/coala/wiki/Release-Procedures)
 - [Reply Templates](https://github.com/coala-analyzer/coala/wiki/Reply-Templates)
 
 ### Scientific work
