@@ -30,4 +30,4 @@ While in the default repository view, click the releases button which is next to
 
 ## Apply the changes to master
 
-The release notes should be cherry-picked to master after completing the release. Open a new pr and reack the commit yourself. IF you made a major release, you should bump the master VERSION file to the next development version. typically it looks like `0.x.0.dev99999999999999`. Congratulations, you just made a release to coala. Now spread the word by tweeting, announcing to main channel, etc.
+The release notes should be cherry-picked to master after completing the release. Open a new pr and reack the commit yourself. IF you made a major release, you should bump the master VERSION file to the next development version. Typically it looks like `0.x.0.dev99999999999999`. Congratulations, you just made a release to coala. Now spread the word by tweeting, announcing to main channel, etc.
