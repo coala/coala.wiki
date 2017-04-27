@@ -5,7 +5,7 @@
 
 ## Patch/Bugfix release (e.g. 0.9.1 -> 0.9.2)
 
-Checkout the base release branch for the release series you are working on. For example, if the 0.9 series needs a bugfix release, the correct branch to checkout would be `release/0.9`. After checking out the release branch, cherry-pick any commits necessary to make the release. The key to resolving the cherry-pick conflicts which will inevitably happen is to include the least amount of unrelated code for the fix. After verifying that the tree is ready for release, write the release notes and commit them. They must receive an ack like normal prs. Then bump the VERSION to the next patch version and commit that as `Release version x.y.z`. Then see the "uploading to pypi" section below.
+Checkout the base release branch for the release series you are working on. For example, if the 0.9 series needs a bugfix release, the correct branch to checkout would be `release/0.9`. After checking out the release branch, cherry-pick any commits necessary to make the release. Conflicts may happen during the cherry-picking process, revolve them using the least amount of extra code as possible. Next the release notes should be written and snet in for review. They must receive an ack like normal prs. Finally, bump the VERSION file to the next patch version and commit that as `Release version x.y.z`. Then see the "uploading to pypi" section below.
 
 ## Minor release (e.g. 0.9.x -> 0.10.0)
 
