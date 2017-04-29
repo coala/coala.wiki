@@ -1,4 +1,4 @@
-This page is the GSoC organization application for coala. If you're looking towards applying for a GSoC at coala please look at https://github.com/coala-analyzer/coala/wiki/Project-Ideas !
+This page is the GSoC organization application for coala. If you're looking towards applying for a GSoC at coala please look at https://github.com/coala/coala/wiki/Project-Ideas !
 
 # Why does your org want to participate in Google Summer of Code?
 
