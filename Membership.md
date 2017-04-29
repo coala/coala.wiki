@@ -1,7 +1,7 @@
-Every contributor with write access to the coala-analyzer repositories is a full member of the coala group.
+Every contributor with write access to the coala repositories is a full member of the coala group.
 With this membership the contributor gets some abilities.
 To get write access the member must agree to the conditions at
-<https://github.com/coala-analyzer/coala/wiki/Membership-Agreement>.
+<https://github.com/coala/coala/wiki/Membership-Agreement>.
 
 # Including New Members
 
