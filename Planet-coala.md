@@ -1,4 +1,4 @@
-[Planet coala](http://planet.coala-analyzer.org/) is an aggregator of blog posts for *coala analyzer*. Posts are often posted here from members among our community that are sharing experiences with us and their lives in the open source community.
+[Planet coala](http://blog.coala.io) is an aggregator of blog posts for *coala analyzer*. Posts are often posted here from members among our community that are sharing experiences with us and their lives in the open source community.
 
 ### Why Planet coala?
 
