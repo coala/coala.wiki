@@ -4,7 +4,7 @@
  * Command rultor to merge stuff.
  * Label and assign PRs and issues and so on.
 
-As a coala maintainer we try to provide you some advantages, see https://github.com/coala-analyzer/coala/wiki/Membership for more information.
+As a coala maintainer we try to provide you some advantages, see https://github.com/coala/coala/wiki/Membership for more information.
 
 We'd like you to acknowledge the following things if you are willing to help us in that position:
 
