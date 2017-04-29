@@ -6,7 +6,7 @@ Because this is how we share our experiences. This is how we show our feelings t
 
 ### Who created Planet coala?
 
-[Lasse Schuirmann](https://github.com/sils1297) created it last year, to bring a little story telling in this community.
+[Lasse Schuirmann](https://github.com/sils) created it last year, to bring a little story telling in this community.
 
 # What do we want from you
 
@@ -14,7 +14,7 @@ There are a few guidelines on how to be part of Planet coala.
 
 The **first** guideline and most important one requires you to have a blog with at least a few posts. You will not be rejected if you don't, but this way we can evaluate the quality of your posts and form an opinion about your blog.
 
-The **second** guideline asks of you to be part of the coala community. Supposing you are not, you can ask for an invitation on our public and active [gitter channel](https://gitter.im/coala-analyzer/coala) and one of our admins will throw one for you.
+The **second** guideline asks of you to be part of the coala community. Supposing you are not, you can ask for an invitation on our public and active [gitter channel](https://gitter.im/coala/coala) and one of our admins will throw one for you.
 
 The only rule is for the posts to be in **english**. We have people in our community from throughout the globe and this would make it easier for everyone to understand.
 
