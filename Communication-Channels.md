@@ -34,4 +34,4 @@ Channel Name|Purpose
 
 ## Mumble Server
 
-We have a mumble server where you can hang out and VoiP with other coalaians! To use it, you need to install the mumble client and [connect to our server](mumble://mumble.coala.io/?version=1.2)
+We have a mumble server where you can hang out and VoiP with other coalaians! To use it, you need to install the mumble client and connect to mumble.coala.io.
