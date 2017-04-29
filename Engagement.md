@@ -9,7 +9,7 @@ Also, you can meet people in informal places and introduce them to coala, help t
 
 ## Writing a blog
 
-We have a blog at http://planet.coala-analyzer.org/. It would be good to have more content in it, more articles about coala. If people would read our articles, they may start using coala.
+We have a blog at http://blog.coala.io. It would be good to have more content in it, more articles about coala. If people would read our articles, they may start using coala.
 Here is a small list of things that you can write about (by no means extensive):
 
 * Use cases of coala in your own projects.
