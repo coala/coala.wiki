@@ -26,7 +26,7 @@ an out-of-the-box analysis functionality for many popular languages in
 addition to some generically applicable algorithms.
 
 A list of all
-available bears can be found [here](https://github.com/coala-analyzer/coala-bears/wiki/Available-bears)
-and all supported languages [here](https://github.com/coala-analyzer/coala-bears/wiki/Supported-languages).
+available bears can be found [here](http://coala.io/#!/languages)
+and all supported languages [here](http://coala.io/#!/languages).
 
 Newcomers can get started [here](https://coala.io/newcomer).
