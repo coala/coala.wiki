@@ -24,6 +24,7 @@ coala
 - [GSoC 2016 Application](https://github.com/coala/coala/wiki/GSoC-2016-Application)
   - [GSoC 2016 Application Feedback](https://github.com/coala/coala/wiki/GSoC-2016-Application-Feedback)
   - [GSoC 2016 Application Profile](https://github.com/coala/coala/wiki/GSoC-2016-Application-Profile)
+- [GSoC 2017 Application](https://github.com/coala/coala/wiki/GSoC-2017-Application)
 - [Google Code In (GCI)](https://github.com/coala/coala/wiki/Google-Code-In)
 
 ### Maintainer's Corner
