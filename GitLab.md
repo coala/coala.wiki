@@ -1,4 +1,4 @@
-GitLab is a code hosting program. https://gitlab.com has the enterprise version, free for all to use. It's basically a self-hostable, full fledged github.
+GitHub is a Git repository hosting service. https://gitlab.com has the enterprise version, free for all to use.  GitHub provides a Web-based graphical interface,  It also provides access control and several collaboration features. such as a wikis and basic task management tools for every project.
 
 ## Questions
 
@@ -6,30 +6,28 @@ I wonder how well done the mattermost integration is and if GitLab plans somethi
 
 ## Why we want GitLab
 
-### GitLab has an awesome integration continuous integration system
+###  GitHub is a website and service that we hear geeks rave about all the time.
 
-Based of Docker, you can basically create your own - very flexible - ci system.
-
-There's also no need to wait for builds, gitlab spawns new workers as needed
-
-**Update:** Seems they plan to limit build minutes. That'll be impractical for us unless they grant us extra which we can't know.
-
-### GitLab has a rebase button
+They provide a centralized, cloud-based location to store, share, publish, test, and collaborate on web development projects. Git revolutionized version control—crucial when you have more than one developer working on a project.
+### GitLab has a rebase button.
 
 This is easier for newcomers (vs. `git rebase ...`)
 
 ## Why we don't want GitLab
 
 - GitLab seems to have a bit of a slower web interface
-- GitHub is more popular and has a bigger user base.
+-  Complex information model.
 - GitLab doesnt have user search by full name, which makes it hard to match GitLab users with GitHub users
-- Gitter support is not as good ([auth](https://github.com/gitterHQ/gitter/issues/1429) & [links](https://github.com/gitterHQ/gitter/issues/1445)).
-- GitLab seems slower and regularly suffers from performance issues and downtimes
+.- GitLab seems slower and regularly suffers from performance issues and downtimes
 - It looses commit based reviews (https://gitlab.com/gitlab-org/gitlab-ee/issues/1166)
-* It lacks rultor support (https://github.com/yegor256/rultor/issues/836)
+* Crappy documentation...
+@The man pages are one almighty “fuck you”. They describe the commands from the perspective of a computer scientist, not a user. Case in point:
 
+git-push – Update remote refs along with associated objects
+ry
+Here’s a description for humans: git-push – Upload changes from your local repository into a remote repository,,,
+- Leaky abstraction.....
+-. Simple tasks need so many commands...
 ## Opinions
 
-`@adtac`: I don't really see a significant problem with Github. IMO it's not worth the effort and possible loss of visibility (given that Github is much more popular than Gitlab).
-
-`@jiteshpabla` The cons seem to outweigh the pros by a huge margin. And the popularity of Github is much more as compared to Gitlab (agreeing with `@adtac`).
+@At last They provide a centralized, cloud-based location to store, share, publish, test, and collaborate on web development projects. Git revolutionized version control—crucial when you have more than one developer working on a project. and  "GitHub isn’t just for developers"..
