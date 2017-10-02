@@ -25,4 +25,4 @@ Bence Nagy                     |[underyx](https://github.com/underyx)           
 Ngoulla Asnel Christian        |[AsnelChristian](https://github.com/AsnelChristian)     |[@SobAsnel](https://twitter.com/SobAsnel)
 Meet Mangukiya                 |[meetmangukiya](https://github.com/meetmangukiya)       |[@meetmangukiya98](https://twitter.com/meetmangukiya98)
 Muhammad Kaisar Arkhan         |[yukiisbored](https://github.com/yukiisbored)           |[@yuki\_is\_bored](https://twitter.com/yuki\_is\_bored)
-Satwik Kansal                  |[satwikkansal](https://github.com/satwikkansal)         |[@satwikkansal][https://twitter.com/satwikkansal]
+Satwik Kansal                  |[satwikkansal](https://github.com/satwikkansal)         |[@satwikkansal](https://twitter.com/satwikkansal)
