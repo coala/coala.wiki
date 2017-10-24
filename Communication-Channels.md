@@ -23,6 +23,10 @@ Channel Name|Purpose
 
 If you prefer using IRC, you can use the [Gitter IRC bridge](http://irc.gitter.im/) or use the `#coala`, `#coala-offtopic` and `#coala-gsoc` channels on freenode which are mirrored to their respective Gitter channels.
 
+## Telegram
+
+Most of the coala gitter channels are accessible on Telegram also with a bidirectional bridge.  Ask on gitter to be added to those rooms.
+
 ## Private Gitter Channels
 
 If you think you should be on one of those lists, please request an invitation for it.
@@ -33,6 +37,16 @@ Channel Name|Purpose
 [coala/coala/gsoc-students](https://gitter.im/coala/coala/gsoc-students) | For Private GSoC Student/Mentor Discussions
 [coala/coala/gsoc-mentors](https://gitter.im/coala/coala/gsoc-mentors) | Private GSoC Mentor Only Communication
 
-## Mumble Server
+## Other
+
+### Stack Overflow
+
+Post questions with the [coala](http://stackoverflow.com/questions/tagged/coala) tag.
+
+### Google+
+
+[Here](https://plus.google.com/communities/110223386465813667851) is our G+ community.
+
+### Mumble Server
 
 We have a mumble server where you can hang out and VoiP with other coalaians! To use it, you need to install the mumble client and connect to mumble.coala.io.
