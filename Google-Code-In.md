@@ -6,7 +6,10 @@ coala is a language independent code analysis toolkit. To know more about coala,
 
 ### Claiming a task
 
-You can select any of the tasks listed [here](https://github.com/coala/coala/wiki/Google-Code-In#tasks). A participant can claim 1 task at a time and each participant can complete a maximum of 2 issues tagged "newcomer" as per contest rules. Choose wisely!
+You can select any of the tasks listed [here](https://github.com/coala/coala/wiki/Google-Code-In#tasks). A participant can claim 1 task at a time and each participant can complete a maximum of 2 issues tagged "newcomer" as per contest rules.Choose wisely!
+
+#### Note:
+If you are a `GCI` participant then claim task only after November 27,2017 i.e. From November 28. If you do the task before November 28 then you can't do them during Contest period of `GCI`
 
 ### Ask for help
 
