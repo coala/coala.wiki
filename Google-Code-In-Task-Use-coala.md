@@ -52,7 +52,7 @@ Find a GitHub repository that meets all these criteria:
 [GitHub Advanced Search](https://help.github.com/articles/advanced-search/)
 can be used to help select a repository that meets those criteria.
 
-To filter out repositories that do not met the first two requirements, combine
+To filter out repositories that do not meet the first two requirements, combine
 
 1. [`stars:>99`](https://github.com/search?o=desc&q=stars%3A%3E%3D99&ref=searchresults&s=updated&type=Repositories&utf8=%E2%9C%93), and
 2. [`pushed:>2016-09-30`](https://github.com/search?utf8=%E2%9C%93&q=pushed%3A%3E2016-09-30&type=Repositories&ref=searchresults)
@@ -83,7 +83,7 @@ to one that you like.  Currently the breakdown is:
 | HTML        | 407
 
 However, you can also find many other languages manually, by adding
-the `language` search term term, such as
+the `language` search term, such as
 [Pascal](https://github.com/search?q=stars%3A%3E%3D100+pushed%3A%3E2016-09-30+forks%3A%3E%3D100+language%3APascal&ref=searchresults&type=Repositories&utf8=%E2%9C%93).
 
 Another optional additional search term is [`size:5000..10000`](https://github.com/search?o=asc&q=stars%3A%3E%3D100+pushed%3A%3E2016-09-30+forks%3A%3E%3D100+size%3A5000..10000&ref=searchresults&s=forks&type=Repositories&utf8=%E2%9C%93)
