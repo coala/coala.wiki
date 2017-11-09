@@ -1,3 +1,8 @@
+#### Note:
+If you are a `GCI` participant then claim task only after November 27,2017 i.e. From November 28. If you do the task before November 28 then you can't do them during Contest period of `GCI`.
+
+---
+
 Google Code-in is a contest to introduce pre-university students (ages 13-17) to the world of open source. Students must complete tasks, one at a time. It is sponsored and run by Google. coala is participating in Google Code-in 2017 as an independent organization. Check out the contest rules [here](https://developers.google.com/open-source/gci/resources/contest-rules).
 
 ### Getting started
@@ -6,10 +11,7 @@ coala is a language independent code analysis toolkit. To know more about coala,
 
 ### Claiming a task
 
-You can select any of the tasks listed [here](https://github.com/coala/coala/wiki/Google-Code-In#tasks). A participant can claim 1 task at a time and each participant can complete a maximum of 2 issues tagged "newcomer" as per contest rules.Choose wisely!
-
-#### Note:
-If you are a `GCI` participant then claim task only after November 27,2017 i.e. From November 28. If you do the task before November 28 then you can't do them during Contest period of `GCI`
+You can select any of the tasks listed [here](https://github.com/coala/coala/wiki/Google-Code-In#tasks). A participant can claim 1 task at a time and each participant can complete a maximum of 2 issues tagged "newcomer" as per contest rules. Choose wisely!
 
 ### Ask for help
 
