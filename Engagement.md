@@ -1,4 +1,4 @@
-This is how you can help spread the word about coala. Initiatives can be tracked and documented at <https://github.com/coala-analyzer/engagement/>.
+This is how you can help spread the word about coala. Initiatives can be tracked and documented at <https://github.com/coala/meta>.
 
 ## Local coala groups
 
@@ -25,4 +25,4 @@ Also, any other videos would be cool. Your creativity is the limit.
 
 ## Share
 
-Even small things like posting on your wall in Facebook or making a tweet about coala could make a difference. Here is our [Twitter profile](https://twitter.com/coala_analyzer), if you want to reach out.
+Even small things like posting on your wall in Facebook or making a tweet about coala could make a difference. Here is our [Twitter profile](https://twitter.com/coala_io), if you want to reach out.
