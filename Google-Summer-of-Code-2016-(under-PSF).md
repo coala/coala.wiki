@@ -1,5 +1,3 @@
-# Google Summer of Code 2015 (under GNOME)
-
 ## coala: Automatic settings guessing
 
  * **Student**: @hypothesist
