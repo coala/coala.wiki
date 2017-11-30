@@ -26,7 +26,7 @@ coala
   - [GSoC 2016 Application Profile](https://github.com/coala/coala/wiki/GSoC-2016-Application-Profile)
 
 ### GCI
-- [2017 Guidelines](https://github.com/coala/coala/wiki/Google-Code-In-2017)
+- [2017 Guidelines](https://github.com/coala/coala/wiki/Google-Code-In)
 - [2016 Guidelines](https://github.com/coala/coala/wiki/Google-Code-In)
 
 ### Maintainer's Corner
