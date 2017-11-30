@@ -28,7 +28,7 @@ coala
 
 ### GCI
 - [Google Code In (GCI)](https://github.com/coala/coala/wiki/Google-Code-In)
-- [Google Code-In 2017](https://github.com/coala/coala/wiki/Google-Code-In-2017)
+  - [2017 Guidelines](https://github.com/coala/coala/wiki/Google-Code-In-2017)
 
 ### Maintainer's Corner
 
