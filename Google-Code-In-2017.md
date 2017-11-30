@@ -1,0 +1,27 @@
+# About
+Welcome to GCI with the coala organization. GCI is a competition run by goole to intrude studenets age 13-18 to code at opensource organizations. The complete rules and eligibility requirements can be found [here](https://developers.google.com/open-source/gci/resources/contest-rules). This year, coala is participating as an independent organization with our suborgs.
+
+coala (always spelled with a lowercase c!) is a language independent code analysis toolkit, unifying many different linters and tools for checking code into a single interface. More information about coala can be found on the [FAQ](http://docs.coala.io/en/latest/Help/FAQ.html). 
+
+## Getting Started
+1. Join our [Zulip instance](https://coala.zulipchat.com/#narrow/stream/gci/topic/hello) and say hello. Most GCI communication and help (especially with mentors) will be occurring here.
+2. Be sure to check this [channel](https://coala.zulipchat.com/#narrow/stream/gci/topic/Introduction.20(for.20students) for any important announcements.
+3. Do the `Join coala chat and set up your accounts` task. We require all students to complete this task before doing anything else for us. If you have already hit your beginner task limit, do it anyways and submit to information to a mentor. If we don't have completion of this task on record, we will not be able to credit your tasks to you.
+4. Complete task from our GCI lists.
+
+## Advice
+- **Pace yourself**:  We recommend that you choose tasks with progressively harder difficulty levels. Usually, jumping directly to a high difficulty level task after getting started will only lead to frustration. Our organization has very strict code review and commit message guidelines which may be new to you.
+- Do the `CI` task series (`ci1`, `ci2`) to get familiar with coala. These tasks guide you through implementing coala on repositories, showing you what it can actually do. We highly recommend that you try this task series.
+- Make use of your mentors. We are happy to help you through problems that you might experience. IT is very import that you ask if you are unsure about something as it will make the process easier for everyone.
+
+## Suborgs and sister organizations
+This year, we are proud to be working with:
+[insert suborgs here!]
+
+## Resources
+- coala Github organization: https://github.com/coala
+- coala Gitlab organization: https://gitlab.com/coala
+- coala developer docs: https://api.coala.io
+- coala user docs: https://docs.coala.io
+- GCI Zulip channel: https://coala.zulipchat.com/#narrow/stream/gci
+- GCI gitter channel: https://gitter.im/coala/gci
