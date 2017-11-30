@@ -1,5 +1,5 @@
 # About
-Welcome to GCI with the coala organization. GCI is a competition run by goole to intrude studenets age 13-18 to code at opensource organizations. The complete rules and eligibility requirements can be found [here](https://developers.google.com/open-source/gci/resources/contest-rules). This year, coala is participating as an independent organization with our suborgs.
+Welcome to GCI with the coala organization. GCI is a competition run by google to intruduce students age 13-18 to code at open source organizations. The complete rules and eligibility requirements can be found [here](https://developers.google.com/open-source/gci/resources/contest-rules). This year, coala is participating as an independent organization with our suborgs.
 
 coala (always spelled with a lowercase c!) is a language independent code analysis toolkit, unifying many different linters and tools for checking code into a single interface. More information about coala can be found on the [FAQ](http://docs.coala.io/en/latest/Help/FAQ.html). 
 
@@ -10,7 +10,7 @@ coala (always spelled with a lowercase c!) is a language independent code analys
 4. Complete tasks from our GCI lists and have fun!
 
 ## Advice
-- **Pace yourself**:  We recommend that you choose tasks with progressively harder difficulty levels. Usually, jumping directly to a high difficulty level task after getting started will only lead to frustration. Our organization has very strict code review and commit message guidelines which may be new to you.
+- **Pace yourself**:  We recommend that you choose tasks with progressively harder difficulty levels. Usually, jumping directly to a high difficulty level task after getting started will only lead to frustration. Our organization has very strict code review and commit message procedures which may be new to you.
 - Do the `CI` task series (`ci1`, `ci2`) to get familiar with coala. These tasks guide you through implementing coala on repositories, showing you what it can actually do. We highly recommend that you try this task series.
 - Make use of your mentors. We are happy to help you through problems that you might experience. IT is very import that you ask if you are unsure about something as it will make the process easier for everyone.
 
