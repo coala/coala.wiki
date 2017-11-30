@@ -6,7 +6,6 @@ coala
 - [FAQ](https://github.com/coala/coala/wiki/FAQ)
 - [Vision * Mission](https://github.com/coala/coala/wiki/VISION-&-MISSION)
 - [Engagement](https://github.com/coala/coala/wiki/Engagement)
-  - [Google Code-In](https://github.com/coala/coala/wiki/Google-Code-In)
 - [Blogging for coala](https://github.com/coala/coala/wiki/Planet-coala)
 - [Mailing Lists](https://github.com/coala/coala/wiki/Mailing-Lists)
 - [Communication Channels](https://github.com/coala/coala/wiki/Communication-Channels)
