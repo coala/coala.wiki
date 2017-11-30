@@ -29,4 +29,4 @@ Be sure to give them some love too!
 - coala developer docs: https://api.coala.io
 - coala user docs: https://docs.coala.io
 - GCI Zulip channel: https://coala.zulipchat.com/#narrow/stream/gci
-- GCI gitter channel: https://gitter.im/coala/gci
+- GCI Gitter channel: https://gitter.im/coala/gci
