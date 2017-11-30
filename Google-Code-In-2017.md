@@ -18,7 +18,8 @@ coala (always spelled with a lowercase c!) is a language independent code analys
 
 ## Suborgs and sister organizations
 This year, we are proud to be working with:
-[insert suborgs here!]
+- Linterhub [link]
+- tldr pages [link]
 
 ## Resources
 - coala Github organization: https://github.com/coala
