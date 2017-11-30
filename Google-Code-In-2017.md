@@ -7,12 +7,14 @@ coala (always spelled with a lowercase c!) is a language independent code analys
 1. Join our [Zulip instance](https://coala.zulipchat.com/#narrow/stream/gci/topic/hello) and say hello. Most GCI communication and help (especially with mentors) will be occurring here.
 2. Be sure to check this [channel](https://coala.zulipchat.com/#narrow/stream/gci/topic/Introduction.20(for.20students) for any important announcements.
 3. Do the `Join coala chat and set up your accounts` task. We require all students to complete this task before doing anything else for us. If you have already hit your beginner task limit, do it anyways and submit to information to a mentor. If we don't have completion of this task on record, we will not be able to credit your tasks to you.
-4. Complete tasks from our GCI lists and have fun!
+4. Read our [newcomer's guide](http://api.coala.io/en/latest/Developers/Newcomers_Guide.html). All of the information about setting up a development environment for coala can be found here. You can disregard the sections about the newcomer process as that will not be relevant.
+5. Complete tasks from our GCI lists and have fun!
 
 ## Advice
 - **Pace yourself**:  We recommend that you choose tasks with progressively harder difficulty levels. Usually, jumping directly to a high difficulty level task after getting started will only lead to frustration. Our organization has very strict code review and commit message procedures which may be new to you.
 - Do the `CI` task series (`ci1`, `ci2`) to get familiar with coala. These tasks guide you through implementing coala on repositories, showing you what it can actually do. We highly recommend that you try this task series.
 - Make use of your mentors. We are happy to help you through problems that you might experience. IT is very import that you ask if you are unsure about something as it will make the process easier for everyone.
+- Check the developer docs. Often many questions about our workflow can be answered here.
 
 ## Suborgs and sister organizations
 This year, we are proud to be working with:
