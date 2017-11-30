@@ -18,8 +18,11 @@ coala (always spelled with a lowercase c!) is a language independent code analys
 
 ## Suborgs and sister organizations
 This year, we are proud to be working with:
+- Autoflake https://github.com/myint/autoflake
 - Linterhub https://github.com/repometric/linterhub-docker
+- Pyflakes https://github.com/megies/pyflakes
 - TLDR pages https://tldr.sh
+- Vulture https://github.com/jendrikseipp/vulture
 
 Be sure to give them some love too!
 
