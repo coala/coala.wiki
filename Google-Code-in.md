@@ -24,8 +24,8 @@ This year, we are proud to be working with:
 Be sure to give them some love too!
 
 ## Resources
-- coala Github organization: https://github.com/coala
-- coala Gitlab organization: https://gitlab.com/coala
+- coala GitHub organization: https://github.com/coala
+- coala GitLab organization: https://gitlab.com/coala
 - coala developer docs: https://api.coala.io
 - coala user docs: https://docs.coala.io
 - GCI Zulip channel: https://coala.zulipchat.com/#narrow/stream/gci
