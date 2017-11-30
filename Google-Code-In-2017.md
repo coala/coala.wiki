@@ -1,7 +1,7 @@
 # About
-Welcome to GCI with the coala organization. GCI is a competition run by google to intruduce students age 13-18 to code at open source organizations. The complete rules and eligibility requirements can be found [here](https://developers.google.com/open-source/gci/resources/contest-rules). This year, coala is participating as an independent organization with our suborgs.
+Welcome to GCI with the coala organization. GCI is a competition run by Google to introduce students age 13-18 to coding with open source organizations. The complete rules and eligibility requirements can be found [here](https://developers.google.com/open-source/gci/resources/contest-rules). This year, coala is participating as an independent organization.
 
-coala (always spelled with a lowercase c!) is a language independent code analysis toolkit, unifying many different linters and tools for checking code into a single interface. More information about coala can be found on the [FAQ](http://docs.coala.io/en/latest/Help/FAQ.html). 
+coala (always spelled with a lowercase c!) is a language independent code analysis toolkit, unifying many different linters into a single concise interface. More information about coala can be found on the [FAQ](http://docs.coala.io/en/latest/Help/FAQ.html).
 
 ## Getting Started
 1. Join our [Zulip instance](https://coala.zulipchat.com/#narrow/stream/gci/topic/hello) and say hello. Most GCI communication and help (especially with mentors) will be occurring here.
