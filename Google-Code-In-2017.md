@@ -19,7 +19,7 @@ coala (always spelled with a lowercase c!) is a language independent code analys
 ## Suborgs and sister organizations
 This year, we are proud to be working with:
 - Linterhub [link]
-- tldr pages http://tldr.sh
+- TLDR pages http://tldr.sh
 
 Be sure to give them some love too!
 
