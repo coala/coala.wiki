@@ -18,8 +18,8 @@ coala (always spelled with a lowercase c!) is a language independent code analys
 
 ## Suborgs and sister organizations
 This year, we are proud to be working with:
-- Linterhub [link]
-- TLDR pages http://tldr.sh
+- Linterhub https://github.com/repometric/linterhub-docker
+- TLDR pages https://tldr.sh
 
 Be sure to give them some love too!
 
