@@ -13,7 +13,7 @@ coala (always spelled with a lowercase c!) is a language independent code analys
 ## Advice
 - **Pace yourself**:  We recommend that you choose tasks with progressively harder difficulty levels. Usually, jumping directly to a high difficulty level task after getting started will only lead to frustration. Our organization has very strict code review and commit message procedures which may be new to you.
 - Do the `CI` task series (`ci1`, `ci2`) to get familiar with coala. These tasks guide you through implementing coala on repositories, showing you what it can actually do. We highly recommend that you try this task series.
-- Make use of your mentors. We are happy to help you through problems that you might experience. IT is very import that you ask if you are unsure about something as it will make the process easier for everyone.
+- Make use of your mentors. We are happy to help you through problems that you might experience. It is very important that you ask if you are unsure about something as it will make the process easier for everyone.
 - Check the developer docs. Often many questions about our workflow can be answered here.
 
 ## Suborgs and sister organizations
