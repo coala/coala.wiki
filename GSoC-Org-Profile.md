@@ -49,3 +49,17 @@ Guidance for applying to coala can be found in our [FAQ](http://projects.coala.i
 # Proposal tags (5)
 
 gitmate, corobo, coala, integration, linter
+
+# Contact
+
+Chat: http://coala.io/chat
+
+Mailing list: https://github.com/coala/coala/wiki/Mailing-Lists
+
+Email: N/A
+
+G+: https://plus.google.com/communities/110223386465813667851
+
+Twitter: http://twitter.com/coala_io
+
+Blog: https://blog.coala.io/
