@@ -18,7 +18,7 @@ This has always been a major goal of the coala community, and is part of the mis
 
 # How will you keep mentors engaged with their students?
 
-1. coala has a strict review process. The mentor is required to fully review the contributions of his student and guide him until it's ready to be merged. Without the contribution merged the student cannot pass the GSoC.
+1. coala has a strict review process. The mentor is required to fully review the contributions of their student and guide them until it's ready to be merged. Without the contribution merged the student cannot pass the GSoC.
 2. We require mentors to hold weekly meetings with the students to check the progress.
 3. We require mentors to hold regular meetings with the administrators to check the progress and make sure they are communicating with their student properly.
 4. Students will be made aware that at any point in time administrators are available to deal with any mentor related problems they have.
