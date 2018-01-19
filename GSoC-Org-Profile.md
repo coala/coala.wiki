@@ -41,3 +41,11 @@ You can easily write your own bears. coala is written with ease of extension in 
 # For Newcomers
 
 coala offers a great newcomer experience with an in depth step by step guide for your first contribution, extensive documentation of the whole workflow and fast and easy communication over the gitter channel.
+
+# Application instructions (1500 chars)
+
+Guidance for applying to coala can be found in our [FAQ](http://projects.coala.io/#/faq) and dedicated [gsoc](https://gitter.im/coala/coala/gsoc) gitter room.
+
+# Proposal tags (5)
+
+gitmate, corobo, coala, integration, linter
