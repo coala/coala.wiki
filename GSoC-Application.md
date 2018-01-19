@@ -1,6 +1,6 @@
 This page is the GSoC organization application for coala. If you're looking towards applying for a GSoC at coala please look at <http://projects.coala.io/>!
 
-# Why does your org want to participate in Google Summer of Code?
+# Why does your org want to participate in Google Summer of Code (1000 chars)?
 
 coala wants to achieve three goals by participating in the Google Summer of Code:
 
@@ -16,7 +16,7 @@ This has always been a major goal of the coala community, and is part of the mis
 
 20+
 
-# How will you keep mentors engaged with their students?
+# How will you keep mentors engaged with their students (1000 chars)?
 
 1. coala has a strict review process. The mentor is required to fully review the contributions of their student and guide them until it's ready to be merged. Without the contribution merged the student cannot pass the GSoC.
 2. We require mentors to hold weekly meetings with the students to check the progress.
@@ -24,14 +24,14 @@ This has always been a major goal of the coala community, and is part of the mis
 4. Students will be made aware that at any point in time administrators are available to deal with any mentor related problems they have.
 5. The coala project is still at a size where a lot of communication happens centrally. It is possible for the student to engage the most relevant people of the community (almost all are mentors) and the other way round.
 
-# How will you help your students stay on schedule to complete their projects?
+# How will you help your students stay on schedule to complete their projects (1000 chars)?
 
 1. No project is accepted unless the student has submitted a contribution showing relevant competency and a high level of interest in the project. This also ensures students are acutely aware of our stringent review process and commit requirements. No ugly surprises.
 2. Weekly mentor/student meetings will be held to check the progress regularly and deal with problems early.
 3. We require students to set public milestones for their project, using GitLab Milestones (e.g. https://gitlab.com/coala/GSoC-2017/milestones?sort=due_date_desc&state=closed), with burndown graphs. If unforeseen problems occur, the mentor can evaluate if a change of the schedule is justified. If this is the case the plan can be changed accordingly and due to the milestones a meaningful contribution is still achievable.
 4. The students blogs are aggregated on http://blog.coala.io so their progress is visible publicly. Blog posts are requested weekly, and required before each milestone.
 
-# How will you get your students involved in your community during GSoC?
+# How will you get your students involved in your community during GSoC (1000 chars)?
 
 1. Most conversations happen in the community wide gitter channel. Students get a warm welcome and are immediately included.
 2. Students are invited to a conference (for example GUADEC or EuroPython) to present their awesome work, and assistance provided. This is a great opportunity for both parties and in our experience highly increases the motivation and fun.
@@ -40,7 +40,7 @@ This has always been a major goal of the coala community, and is part of the mis
 5. The coala team tweets about blog posts and great achievements from any contributor regularly at twitter.com/coala_io
 6. We organise online workshops, discussion and fun events like gaming evenings and the creation of our offtopic channel to include the students and add a more relaxed environment to grow in.
 
-# How will you keep students involved with your community after GSoC?
+# How will you keep students involved with your community after GSoC (1000 chars)?
 
 1. The students blogs are continued to be aggregated on http://blog.coala.io. Great achievements will always be shown publicly.
 2. Mentors and students are encouraged to continue working together.
