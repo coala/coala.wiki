@@ -16,8 +16,6 @@ This has always been a major goal of the coala community, and is part of the mis
 
 20+
 
-We already have 13 confirmed, one definite mentor from jetbrains, sanketdg wants to join in for sure, probably maweki with a project with his university, probably jendrikseipp from vulture - we'll reach 15 for sure.
-
 # How will you keep mentors engaged with their students?
 
 1. coala has a strict review process. The mentor is required to fully review the contributions of his student and guide him until it's ready to be merged. Without the contribution merged the student cannot pass the GSoC.
