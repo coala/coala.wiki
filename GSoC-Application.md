@@ -49,27 +49,32 @@ This has always been a major goal of the coala community, and is part of the mis
 
 # Has your org been accepted as a mentoring org in Google Summer of Code before?
 
-No (selected)
+Yes
 
-# If your org has applied for GSoC before but not been accepted, select the years:
+# Which years did your org participate in GSoC?
+
+2015, 2016, 2017
+
+For each year your organization has participated, provide the counts of successful and total students. (e.g. 2016: 3/4)
+
+- 2015(Gnome): 2/2
+- 2016(PSF): 8/8
+- 2017(coala): 9/10
+
+If your org has applied for GSoC before but not been accepted, select the years:
 
 2016
-
-# If you are a new organization to GSoC, is there a Google employee or previously participating organization who will vouch for you? If so, please enter their name, contact email, and relationship to your organization. (optional)
-
-Alexandre Franke <afranke@gnome.org>, current GSoC administrator for GNOME and GSoC administrator together with our current GSoC co-administrator (Lasse Schuirmann) for GNOME in previous years.
-
-Terri Oda, terri on freenode, and James Lopeman, meflin on freenode, current GSoC administrators for the Python Software Foundation.
-
-# Are you part of a foundation/umbrella organization?
-
-No (selected)
 
 # What year was your project started?
 
 2013
 
-# Anything else we should know (optional)?
+# Where does your source code live?
 
-Over the last 2 years we had 10 GSoC students, of which three are now coala team leaders and five will mentor during this GSoC. All projects have been successful so far but we plan to be stricter this year. Last year we were the largest sub-org for the PSF but we outgrew that umbrella plan to realise projects in cooperation with sub-orgs ourselves, namely rstcheck, vulture, jetbrains and GitMate.
-To ensure things go smooth, Maximilian Scholz (sims1253 on Github) is paid to submit the admin team.
+https://github.com/coala ; https://gitlab.com/coala
+
+# Anything else we should know (optional; 500 chars) ?
+
+Over the last 3 years coala has had 20 GSoC students, of which most are now coala team leaders and will mentor during this GSoC.  All projects except one project has been successful.
+
+coala has participated in Google Code-in twice, first under the FOSSASIA umbrella, and as a mentoring organisation in 2017.  Out of this, we have four high school students who are core highly active members of our team, of which one is a maintainer, and there are several more who are regular contributors.
