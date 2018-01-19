@@ -26,10 +26,10 @@ This has always been a major goal of the coala community, and is part of the mis
 
 # How will you help your students stay on schedule to complete their projects?
 
-1. No project will be accepted until the student has submitted a proper contribution. This is important so that students are definitely aware of our review process and of the requirements to get a contribution accepted. Thus, ugly surprises on mentor or student side can be avoided.
+1. No project is accepted unless the student has submitted a contribution showing relevant competency and a high level of interest in the project. This also ensures students are acutely aware of our stringent review process and commit requirements. No ugly surprises.
 2. Weekly mentor/student meetings will be held to check the progress regularly and deal with problems early.
-3. We advise students to set several milestones to their project. If unforeseen problems occur, the mentor can evaluate if a change of the schedule is justified. If this is the case the plan can be changed accordingly and due to the milestones a meaningful contribution is still achievable. All changes will be presented on the projects page.
-4. The students blogs are aggregated on http://blog.coala.io/ so their progress is visible publicly. Blog posts are required every week as this has proven to be useful for GNOME and the PSF.
+3. We require students to set public milestones for their project, using GitLab Milestones (e.g. https://gitlab.com/coala/GSoC-2017/milestones?sort=due_date_desc&state=closed), with burndown graphs. If unforeseen problems occur, the mentor can evaluate if a change of the schedule is justified. If this is the case the plan can be changed accordingly and due to the milestones a meaningful contribution is still achievable.
+4. The students blogs are aggregated on http://blog.coala.io so their progress is visible publicly. Blog posts are requested weekly, and required before each milestone.
 
 # How will you get your students involved in your community during GSoC?
 
