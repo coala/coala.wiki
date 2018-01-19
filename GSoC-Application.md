@@ -42,10 +42,10 @@ This has always been a major goal of the coala community, and is part of the mis
 
 # How will you keep students involved with your community after GSoC?
 
-1. The students blogs are continued to be aggregated on <http://blog.coala.io>. Great achievements will always be shown publicly.
+1. The students blogs are continued to be aggregated on http://blog.coala.io. Great achievements will always be shown publicly.
 2. Mentors and students are encouraged to continue working together.
-3. Students are encouraged and if possible funded to visit conferences to represent coala (we actually have this case right now with a few GSoC students which have funding - thanks to Google)
-4. coala provides several topics that are relevant for research. The coala community has worked together with universities in the past and supports students writing a coala related thesis through code reviews and other assistance. See <https://coala.io/thesis#benefits> for more information.
+3. Students are encouraged and if possible funded to visit conferences to represent coala (we actually have this case right now with a few GSoC students which have funding - thanks to Google and other coala sponsors)
+4. coala provides several topics that are relevant for research. The coala community has worked together with universities in the past and supports students writing a coala related thesis through code reviews and other assistance. See http://coala.io/thesis#benefits for more information.
 
 # Has your org been accepted as a mentoring org in Google Summer of Code before?
 
