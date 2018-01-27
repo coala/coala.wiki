@@ -10,7 +10,7 @@ We'd like you to acknowledge the following things if you are willing to help us 
 
   * You will not merge stuff that is not reviewed properly by the nonauthor of the commits.
   * You're authorized to review stuff, in the beginning we'd love it if you consult us so you get a little review training.
-  * You will not push on master branches. Only rultor should do that. (Except for a new repository when we setup rultor.)
+  * You will not push on master branches. Only GitMate should do that. (Except for a new repository when we setup rultor.)
   * You will never force push on master branches.
   * You will never press the shiny green merge button.
   * You will never press the shiny green merge button.
