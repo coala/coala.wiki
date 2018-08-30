@@ -26,3 +26,4 @@ Ngoulla Asnel Christian        |[AsnelChristian](https://github.com/AsnelChristi
 Meet Mangukiya                 |[meetmangukiya](https://github.com/meetmangukiya)       |[@meetmangukiya98](https://twitter.com/meetmangukiya98)
 Muhammad Kaisar Arkhan         |[yukiisbored](https://github.com/yukiisbored)           |[@yuki\_is\_bored](https://twitter.com/yuki\_is\_bored)
 Satwik Kansal                  |[satwikkansal](https://github.com/satwikkansal)         |[@satwikkansal](https://twitter.com/satwikkansal)
+Naveen Kumar Sangi             |[nkprince007](https://github.com/nkprince007)           |[@nkprince007](https://twitter.com/nkprince007)
