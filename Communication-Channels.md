@@ -8,6 +8,11 @@ Channel Name|Purpose
 --- | ---
 [coala/coala](https://gitter.im/coala/coala) | Main Channel
 [coala/coala-bears](https://gitter.im/coala/coala-bears) | Any bear related discussions
+[coala/editor-plugins](https://gitter.im/coala/editor-plugins) | coala editor plugins, code, brackets, gedit, vim, etc
+[coala/depman](https://gitter.im/coala/depman) | Any dependency management related discussions
+[coala/ast](https://gitter.im/coala/ast) | Any AST (Abstract Syntax Tree) related discussions
+[coala/aspects](https://gitter.im/coala/aspects) | Any non AST discussions about languages and coala aspects
+[coala/community](https://gitter.im/coala/conferences) | For our Community engagement repositories!
 [coala/gci](https://gitter.im/coala/gci) | If you're participating in Google Code-in
 [coala/coala/gsoc](https://gitter.im/coala/coala/gsoc) | If you're interested in GSoC
 [coala/performance](https://gitter.im/coala/performance) | Profiling and performance optimizations!
@@ -17,7 +22,7 @@ Channel Name|Purpose
 [coala/coala/artwork-corner](https://gitter.im/coala/coala/artwork-corner) | Artwork related discussions
 [coala/coala/offtopic](https://gitter.im/coala/coala/offtopic) | Anything fun! Our gaming sessions start here.
 [coala/freelancers](https://gitter.im/coala/freelancers) | Join if you are or looking for becoming a Freelancer!
-[coala/cobot-test](https://gitter.im/coala/cobot-test) | cobot testing channel. Use `cobot help` here to get more information about what you can do with it!
+[coala/cobot-test](https://gitter.im/coala/cobot-test) | corobo and cobot testing channel. Use `corobo help` here to get more information about what you can do with it!
 
 ## IRC Mirrors
 
