@@ -32,6 +32,10 @@ If you prefer using IRC, you can use the [Gitter IRC bridge](http://irc.gitter.i
 
 Most of the coala gitter channels are accessible on Telegram also with a bidirectional bridge.  Ask on gitter to be added to those rooms.
 
+## Zulip
+
+There is a non-bridged Zulip instance at https://coala.zulipchat.com/ , which is used for Google Code-in mentoring.  It has many of the same rooms as on Gitter, called streams.
+
 ## Private Gitter Channels
 
 If you think you should be on one of those lists, please request an invitation for it.
