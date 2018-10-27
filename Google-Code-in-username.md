@@ -20,10 +20,11 @@ Or use these Python tools to generate a username
 - https://github.com/awesmubarak/username_generator_cli
 - https://github.com/dorzel/username-generator
 - https://github.com/vardrop/gen-pkmn-name
+- https://github.com/EugeneDanini/nickname-generator (quite basic, but ideal for building your own algorithm)
 
 And more tools can be found at https://github.com/topics/username-generator
 
-### Check if it is available globally.
+### Check if it is available globally
 
 coala has created a username availability checker which you can use at https://username-check.herokuapp.com/ .  The source code is at https://github.com/manu-chroma/username-availability-checker/ .
 
@@ -67,3 +68,9 @@ Choose "Reporter" access level in the form.
 If dont have a consistent username, your request will be discarded.
 
 If your username is OK, an administrator will approve your GitLab request within a day, and they will also add you to the coala newcomer team on GitHub.
+
+## Create an avatar
+
+There are many avatar creation tools which will help you quickly create a distinctive unique avatar.
+
+Here is a Python tool you can use: https://github.com/maethor/avatar-generator (Use the git version, not the PyPi release, which is a bit old).
