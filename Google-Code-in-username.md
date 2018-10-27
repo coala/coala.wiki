@@ -26,7 +26,7 @@ And more tools can be found at https://github.com/topics/username-generator
 
 ### Check if it is available globally
 
-coala has created a username availability checker which you can use at https://username-check.herokuapp.com/ .  The source code is at https://github.com/manu-chroma/username-availability-checker/ .
+During Google Code-in 2017, students like you helped to build a username availability checker which you can use at https://username-check.herokuapp.com/ .  The source code is at https://github.com/manu-chroma/username-availability-checker/ .  You can read a blog post about it at https://opensource.googleblog.com/2018/03/my-first-open-source-project-and-google.html
 
 With that tool, you can investigate whether someone else is already using the username you would like to use.
 
