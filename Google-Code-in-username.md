@@ -20,6 +20,8 @@ Or use these Python tools to generate a username
 - https://github.com/dorzel/username-generator
 - https://github.com/vardrop/gen-pkmn-name
 
+And more tools can be found at https://github.com/topics/username-generator
+
 ### Check if it is available globally.
 
 coala has created a username availability checker which you can use at https://username-check.herokuapp.com/ .  The source code is at https://github.com/manu-chroma/username-availability-checker/ .
