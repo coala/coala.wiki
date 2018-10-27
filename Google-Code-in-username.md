@@ -60,7 +60,7 @@ There is even an "offtopic" stream where you can chat about anything at all, com
 
 ## Request 'newcomer' status
 
-You can become a 'newcomer' in coala org by Requesting access on GitLab at https://gitlab.com/groups/coala/roles/newcomers/-/group_members .
+You can become a 'newcomer' in coala org by Requesting access on GitLab at https://gitlab.com/groups/coala/roles/newcomers/ .
 
 Choose "Reporter" access level in the form.
 
