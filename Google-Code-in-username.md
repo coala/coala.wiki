@@ -17,6 +17,7 @@ If you cant think of something which isnt your real name, try an online username
 - https://username-generator.appspot.com/ (https://github.com/PurpleBooth/username-generator)
 
 Or use these Python tools to generate a username
+- https://github.com/awesmubarak/username_generator_cli
 - https://github.com/dorzel/username-generator
 - https://github.com/vardrop/gen-pkmn-name
 
