@@ -17,6 +17,12 @@ as a Pull Request, and fixing the code until it is merged by the coala developer
 
 Here's an example of a bear that already has an asciinema: <https://github.com/coala/bear-docs/blob/master/docs/CSecurityBear.rst#demo>.
 
+> Note:
+>
+> Submitting your change as a Pull Request(PR) requires a GitHub account. If you have not
+> created one yet, follow the [Google Code-In
+> username](https://github.com/coala/coala/wiki/Google-Code-in-Username) guide.
+
 ## Objective
 
 This task assists participants to learn about running code analysis and making an asciinema,
