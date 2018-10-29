@@ -46,16 +46,6 @@ If someone is working on it, go back to the previous section.
 
 If nobody is working on it, skip the next section.
 
-### Create an issue in coala-bears repository
-
-1. Click on [new issue](https://github.com/coala/coala-bears/issues/new)
-2. Title: "BearName: add asciinema"
-3. Add and modify the following template body for the issue:
-
-```
-The coala bear [BearName] does not have an asciinema.
-````
-
 ### GitHub issue assignment
 
 Follow [the newcomer's guide to Step 3](http://docs.coala.io/en/latest/Developers/Newcomers_Guide.html#step-3-picking-up-an-issue)
