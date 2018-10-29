@@ -32,6 +32,8 @@ It is very useful if users can see it in action before having to install coala o
 
 ## Selecting a Bear
 
+If you task has a bear already selected for you, skip this section, and continue at "Installation".
+
 You can select any bear which is missing an asciinema. You will find all the bears in the [coala-bears repository](http://github.com/coala/coala-bears/). If you want to know if a bear has an asciinema or not, search for `ASCIINEMA_URL` in the bear's source code. For example, [Vulture bear](https://github.com/coala/coala-bears/blob/master/bears/python/VultureBear.py) has an [asciinema](https://github.com/coala/coala-bears/blob/master/bears/python/VultureBear.py#L19) while [Radon bear](https://github.com/coala/coala-bears/blob/master/bears/python/RadonBear.py) does not have an asciinema.
 
 ### Search for an existing issue in the coala-bears repository
