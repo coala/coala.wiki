@@ -2,7 +2,7 @@
 
 This is a [coala GCI](https://github.com/coala/coala/wiki/Google-Code-In) repeatable "easy" task.
 
-**If you use windows, this task may get [very complicated](https://github.com/asciinema/asciinema/issues/150). We recommend to start with something else or to get a linux system for this task if possible.**
+**If you use windows, this task may get [very complicated](https://github.com/asciinema/asciinema/issues/150). We recommend to start with something else or to get a Linux system for this task if possible.**
 
 ## Task
 
@@ -12,7 +12,7 @@ You will have to setup and install coala so that you can run code analysis with 
 You will pick a coala bear (a "bear" is a code analysis routine in coala),
 run it on sample code and publish an asciinema.
 
-This activity requires submitting your a small change to the coala/coala-bears repository
+This activity requires submitting a small change to the coala/coala-bears repository
 as a Pull Request, and fixing the code until it is merged by the coala developers.
 
 Here's an example of a bear that already has an asciinema: <https://github.com/coala/bear-docs/blob/master/docs/CSecurityBear.rst#demo>.
@@ -40,7 +40,7 @@ You can select any bear which is missing an asciinema. You will find all the bea
 
 If you can find an asciinema issue or pull request for the bear that
 you have found that is missing an asciinema, check if someone is already
-working on that asciiname.
+working on that asciinema.
 
 If someone is working on it, go back to the previous section.
 
@@ -58,7 +58,7 @@ The coala bear [BearName] does not have an asciinema.
 
 ### GitHub issue assignment
 
-Follow [the newcomers guide to Step 3](http://docs.coala.io/en/latest/Developers/Newcomers_Guide.html#step-3-picking-up-an-issue)
+Follow [the newcomer's guide to Step 3](http://docs.coala.io/en/latest/Developers/Newcomers_Guide.html#step-3-picking-up-an-issue)
 to be assigned the issue you have created.
 
 ## Installation
@@ -69,7 +69,26 @@ Follow our guide on [Installing coala](http://docs.coala.io/en/latest/Users/Inst
 
 ### Installing asciinema
 
-Follow asciinema's [Installation Guide](https://asciinema.org/docs/installation) to install asciinema on your operating system.
+Follow asciinema's [Installation Guide](https://asciinema.org/docs/installation) to install asciinema on your operating system. Create your [asciinema profile](https://asciinema.org/login/new).
+
+After successful installation and creating your profile, run following command
+on your terminal:
+> $ asciinema auth
+
+It will generate a unique URL; for example,
+> $ asciinema auth
+>
+> Open the following URL in a web browser to link your install ID with your
+> asciinema.org user account:
+>
+> https://asciinema.org/connect/75630f03-6715-408x-xxxx-xxxxxxxxxxxx
+> 
+> This will associate all recordings uploaded from this machine (past and future
+> ones) to your account, and allow you to manage them (change title/theme, delete)
+> at asciinema.org.
+
+Go to the generated URL and it will connect your computer with your asciinema profile.
+That's it. :smile:
 
 ### Installing bear dependencies
 
@@ -88,6 +107,16 @@ from the bear [unit tests](https://github.com/coala/coala-bears/blob/master/test
 
 The erroneous source code is often in a variable called `bad_file`, such as
 [here](https://github.com/coala/coala-bears/blob/master/tests/go/GoErrCheckBearTest.py).
+
+> Note:
+> 
+> The python file with the Bear's tests contains code samples. For a proper asciinema
+> you'll have to create the code samples for that language for which the Bear is
+> written and put them in their respective language extension files, and run the
+> Bear on those.
+>
+> For example, if the Bear is written for C-language, you have to create samples for C
+> language and put them into `.c` file and then run the Bear on that file.
 
 ## Adding the asciinema to the bear
 
