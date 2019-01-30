@@ -6,7 +6,7 @@ coala wants to achieve three goals by participating in the Google Summer of Code
 
 1. Educating new students about open source and free software.
 
-This has always been a major goal of the coala community, and is part of the mission of the coala Association e.V. established in 2017.  We are continuously improving our newcomer experience, added automation to be able to scale our project and maintain quick response times with growing newcomer numbers.  Our core developers spend a major portion of their time educating newcomers and empowering new developers to become mentors.
+   This has always been a major goal of the coala community, and is part of the mission of the coala Association  e.V. established in 2017. We are continuously improving our newcomer experience, added automation to be able to scale our project and maintain quick response times with growing newcomer numbers.  Our core developers spend a major portion of their time educating newcomers and empowering new developers to become mentors.
 
 2. Gaining more long term contributors, for coala and for the linter projects that are part of our extended community.
 
@@ -57,9 +57,10 @@ Yes
 
 For each year your organization has participated, provide the counts of successful and total students. (e.g. 2016: 3/4)
 
-- 2015(Gnome): 2/2
-- 2016(PSF): 8/8
-- 2017(coala): 9/10
+- 2015 (Gnome): 2/2
+- 2016 (PSF): 8/8
+- 2017 (coala): 9/10
+- 2018 (coala): ?/?
 
 If your org has applied for GSoC before but not been accepted, select the years:
 
