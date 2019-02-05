@@ -60,7 +60,7 @@ For each year your organization has participated, provide the counts of successf
 - 2015 (Gnome): 2/2
 - 2016 (PSF): 8/8
 - 2017 (coala): 9/10
-- 2018 (coala): ?/?
+- 2018 (coala): 14/18
 
 If your org has applied for GSoC before but not been accepted, select the years:
 
